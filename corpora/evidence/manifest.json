@@ -6,28 +6,50 @@
   ],
   "connector_version": "3.0.0",
   "last_run": {
-    "timestamp": "2026-11-30T20:31:32.713Z",
+    "timestamp": "2026-11-30T20:33:06.557Z",
     "status": "partial",
     "params": {
       "mechanism": "RR-25",
       "terms": ""
     },
     "records_fetched": 369,
-    "files_written": 0,
-    "duration_s": 0.13,
-    "error": "upstream API quota requires a later continuation; logical run RR-25-mx3q2dou checkpointed at query 2/1050",
+    "files_written": 1,
+    "duration_s": 49.12,
+    "error": "search openalex canon \"recognition versus recall memory\": api.openalex.org upstream cooldown is 12593s; checkpoint and resume later · search openalex canon \"recognition versus recall memory\": api.openalex.org upstream cooldown is 12508s; checkpoint and resume later",
     "warnings": {
-      "resume_required": true
+      "low_novelty": true
     },
     "cost": {
-      "api_calls": 1,
-      "duration_s": 0.13,
+      "api_calls": 49,
+      "duration_s": 49.12,
       "tokens_in": null,
       "tokens_out": null,
       "estimated_usd": 0
     }
   },
   "run_history": [
+    {
+      "timestamp": "2026-11-30T20:33:06.557Z",
+      "status": "partial",
+      "params": {
+        "mechanism": "RR-25",
+        "terms": ""
+      },
+      "records_fetched": 369,
+      "files_written": 1,
+      "duration_s": 49.12,
+      "error": "search openalex canon \"recognition versus recall memory\": api.openalex.org upstream cooldown is 12593s; checkpoint and resume later · search openalex canon \"recognition versus recall memory\": api.openalex.org upstream cooldown is 12508s; checkpoint and resume later",
+      "warnings": {
+        "low_novelty": true
+      },
+      "cost": {
+        "api_calls": 49,
+        "duration_s": 49.12,
+        "tokens_in": null,
+        "tokens_out": null,
+        "estimated_usd": 0
+      }
+    },
     {
       "timestamp": "2026-11-30T20:31:32.713Z",
       "status": "partial",
@@ -430,27 +452,6 @@
         "tokens_out": null,
         "estimated_usd": 0
       }
-    },
-    {
-      "timestamp": "2026-11-30T19:50:04.384Z",
-      "status": "success",
-      "params": {
-        "mechanism": "RR-25",
-        "terms": ""
-      },
-      "records_fetched": 369,
-      "files_written": 1,
-      "duration_s": 45.62,
-      "warnings": {
-        "low_novelty": true
-      },
-      "cost": {
-        "api_calls": 46,
-        "duration_s": 45.62,
-        "tokens_in": null,
-        "tokens_out": null,
-        "estimated_usd": 0
-      }
     }
   ],
   "data_files": [
@@ -709,7 +710,7 @@
     {
       "path": "RR-25.json",
       "records": 369,
-      "bytes": 1730530,
+      "bytes": 1732372,
       "categories": {
         "foundational": 13,
         "meta-analysis": 12,
