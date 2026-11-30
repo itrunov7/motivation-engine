@@ -6,28 +6,50 @@
   ],
   "connector_version": "3.0.0",
   "last_run": {
-    "timestamp": "2026-11-30T22:06:32.765Z",
+    "timestamp": "2026-11-30T22:08:18.091Z",
     "status": "partial",
     "params": {
       "mechanism": "RR-25",
       "terms": ""
     },
     "records_fetched": 369,
-    "files_written": 0,
-    "duration_s": 0.21,
-    "error": "upstream API quota requires a later continuation; logical run RR-25-mx3tie6d checkpointed at query 1/1050",
+    "files_written": 1,
+    "duration_s": 54.06,
+    "error": "search openalex canon \"recognition versus recall memory\": api.openalex.org upstream cooldown is 6808s; checkpoint and resume later",
     "warnings": {
-      "resume_required": true
+      "low_novelty": true
     },
     "cost": {
-      "api_calls": 1,
-      "duration_s": 0.21,
+      "api_calls": 51,
+      "duration_s": 54.06,
       "tokens_in": null,
       "tokens_out": null,
       "estimated_usd": 0
     }
   },
   "run_history": [
+    {
+      "timestamp": "2026-11-30T22:08:18.091Z",
+      "status": "partial",
+      "params": {
+        "mechanism": "RR-25",
+        "terms": ""
+      },
+      "records_fetched": 369,
+      "files_written": 1,
+      "duration_s": 54.06,
+      "error": "search openalex canon \"recognition versus recall memory\": api.openalex.org upstream cooldown is 6808s; checkpoint and resume later",
+      "warnings": {
+        "low_novelty": true
+      },
+      "cost": {
+        "api_calls": 51,
+        "duration_s": 54.06,
+        "tokens_in": null,
+        "tokens_out": null,
+        "estimated_usd": 0
+      }
+    },
     {
       "timestamp": "2026-11-30T22:06:32.765Z",
       "status": "partial",
@@ -430,27 +452,6 @@
         "tokens_out": null,
         "estimated_usd": 0
       }
-    },
-    {
-      "timestamp": "2026-11-30T21:21:46.949Z",
-      "status": "success",
-      "params": {
-        "mechanism": "RR-25",
-        "terms": ""
-      },
-      "records_fetched": 369,
-      "files_written": 1,
-      "duration_s": 45.29,
-      "warnings": {
-        "low_novelty": true
-      },
-      "cost": {
-        "api_calls": 46,
-        "duration_s": 45.29,
-        "tokens_in": null,
-        "tokens_out": null,
-        "estimated_usd": 0
-      }
     }
   ],
   "data_files": [
@@ -709,7 +710,7 @@
     {
       "path": "RR-25.json",
       "records": 369,
-      "bytes": 1730566,
+      "bytes": 1731711,
       "categories": {
         "foundational": 13,
         "meta-analysis": 12,
