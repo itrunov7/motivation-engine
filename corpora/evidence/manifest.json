@@ -6,7 +6,7 @@
   ],
   "connector_version": "3.0.0",
   "last_run": {
-    "timestamp": "2026-12-01T02:26:18.931Z",
+    "timestamp": "2026-12-01T02:28:45.568Z",
     "status": "success",
     "params": {
       "mechanism": "RR-25",
@@ -14,19 +14,40 @@
     },
     "records_fetched": 383,
     "files_written": 1,
-    "duration_s": 47.52,
+    "duration_s": 47.3,
     "warnings": {
       "low_novelty": true
     },
     "cost": {
       "api_calls": 48,
-      "duration_s": 47.52,
+      "duration_s": 47.3,
       "tokens_in": null,
       "tokens_out": null,
       "estimated_usd": 0
     }
   },
   "run_history": [
+    {
+      "timestamp": "2026-12-01T02:28:45.568Z",
+      "status": "success",
+      "params": {
+        "mechanism": "RR-25",
+        "terms": ""
+      },
+      "records_fetched": 383,
+      "files_written": 1,
+      "duration_s": 47.3,
+      "warnings": {
+        "low_novelty": true
+      },
+      "cost": {
+        "api_calls": 48,
+        "duration_s": 47.3,
+        "tokens_in": null,
+        "tokens_out": null,
+        "estimated_usd": 0
+      }
+    },
     {
       "timestamp": "2026-12-01T02:26:18.931Z",
       "status": "success",
@@ -431,28 +452,6 @@
       "cost": {
         "api_calls": 71,
         "duration_s": 762.71,
-        "tokens_in": null,
-        "tokens_out": null,
-        "estimated_usd": 0
-      }
-    },
-    {
-      "timestamp": "2026-12-01T01:01:02.227Z",
-      "status": "partial",
-      "params": {
-        "mechanism": "RR-25",
-        "terms": ""
-      },
-      "records_fetched": 376,
-      "files_written": 1,
-      "duration_s": 292.12,
-      "error": "search openalex canon \"recognition versus recall memory\": Request failed after 3 attempts: HTTP 503 Service Unavailable for api.openalex.org/works",
-      "warnings": {
-        "low_novelty": true
-      },
-      "cost": {
-        "api_calls": 56,
-        "duration_s": 292.12,
         "tokens_in": null,
         "tokens_out": null,
         "estimated_usd": 0
