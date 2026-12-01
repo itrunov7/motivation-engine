@@ -6,27 +6,50 @@
   ],
   "connector_version": "3.0.0",
   "last_run": {
-    "timestamp": "2026-12-01T13:02:26.559Z",
-    "status": "success",
+    "timestamp": "2026-12-01T13:05:58.988Z",
+    "status": "partial",
     "params": {
       "mechanism": "RR-25",
       "terms": ""
     },
     "records_fetched": 384,
     "files_written": 1,
-    "duration_s": 119.47,
+    "duration_s": 430.54,
+    "error": "search openalex canon \"recognition versus recall memory\": Request failed after 3 attempts: HTTP 429 Too Many Requests for api.openalex.org/works · search openalex canon \"recognition versus recall memory\": Request failed after 3 attempts: HTTP 429 Too Many Requests for api.openalex.org/works · search openalex recent \"recognition versus recall memory\": Request failed after 3 attempts: HTTP 429 Too Many Requests for api.openalex.org/works · search openalex application \"recognition versus recall memory applied intervention\": Request failed after 3 attempts: HTTP 429 Too Many Requests for api.openalex.org/works",
     "warnings": {
       "low_novelty": true
     },
     "cost": {
-      "api_calls": 50,
-      "duration_s": 119.47,
+      "api_calls": 64,
+      "duration_s": 430.54,
       "tokens_in": null,
       "tokens_out": null,
       "estimated_usd": 0
     }
   },
   "run_history": [
+    {
+      "timestamp": "2026-12-01T13:05:58.988Z",
+      "status": "partial",
+      "params": {
+        "mechanism": "RR-25",
+        "terms": ""
+      },
+      "records_fetched": 384,
+      "files_written": 1,
+      "duration_s": 430.54,
+      "error": "search openalex canon \"recognition versus recall memory\": Request failed after 3 attempts: HTTP 429 Too Many Requests for api.openalex.org/works · search openalex canon \"recognition versus recall memory\": Request failed after 3 attempts: HTTP 429 Too Many Requests for api.openalex.org/works · search openalex recent \"recognition versus recall memory\": Request failed after 3 attempts: HTTP 429 Too Many Requests for api.openalex.org/works · search openalex application \"recognition versus recall memory applied intervention\": Request failed after 3 attempts: HTTP 429 Too Many Requests for api.openalex.org/works",
+      "warnings": {
+        "low_novelty": true
+      },
+      "cost": {
+        "api_calls": 64,
+        "duration_s": 430.54,
+        "tokens_in": null,
+        "tokens_out": null,
+        "estimated_usd": 0
+      }
+    },
     {
       "timestamp": "2026-12-01T13:02:26.559Z",
       "status": "success",
@@ -433,27 +456,6 @@
         "tokens_out": null,
         "estimated_usd": 0
       }
-    },
-    {
-      "timestamp": "2026-12-01T11:58:29.976Z",
-      "status": "success",
-      "params": {
-        "mechanism": "RR-25",
-        "terms": ""
-      },
-      "records_fetched": 383,
-      "files_written": 1,
-      "duration_s": 63.83,
-      "warnings": {
-        "low_novelty": true
-      },
-      "cost": {
-        "api_calls": 49,
-        "duration_s": 63.83,
-        "tokens_in": null,
-        "tokens_out": null,
-        "estimated_usd": 0
-      }
     }
   ],
   "data_files": [
@@ -712,7 +714,7 @@
     {
       "path": "RR-25.json",
       "records": 384,
-      "bytes": 1833654,
+      "bytes": 1836577,
       "categories": {
         "foundational": 13,
         "meta-analysis": 14,
