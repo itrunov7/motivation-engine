@@ -1,6 +1,6 @@
 {
   "mechanism_id": "RR-25",
-  "fetched_at": "2026-12-01T12:24:40.723Z",
+  "fetched_at": "2026-12-01T12:27:47.504Z",
   "terms_source": "record",
   "terms": [
     "recognition versus recall memory",
@@ -63,12 +63,12 @@
       "bucket": "relevance",
       "kind": "search",
       "requested": 25,
-      "returned": 25,
-      "unique_returned": 25,
+      "returned": 0,
+      "unique_returned": 0,
       "records_added": 0,
       "novelty_rate": 0,
       "rolling_novelty_rate": null,
-      "upstream_total_results": 14908
+      "upstream_total_results": null
     },
     {
       "query_id": "graph:backward-reference:W7238075441",
@@ -172,7 +172,7 @@
       "unique_returned": 0,
       "records_added": 0,
       "novelty_rate": 0,
-      "rolling_novelty_rate": 0,
+      "rolling_novelty_rate": null,
       "upstream_total_results": null
     },
     {
@@ -474,6 +474,21 @@
       "novelty_rate": 0,
       "rolling_novelty_rate": 0,
       "upstream_total_results": null
+    },
+    {
+      "query_id": "graph:forward-citation:W7167808384",
+      "api": "openalex",
+      "angle": "canon",
+      "term": "Examination of Retention and Recall of Polytheistic Versus Monotheistic Religious Concepts",
+      "bucket": "recency",
+      "kind": "forward-citation",
+      "requested": 25,
+      "returned": 0,
+      "unique_returned": 0,
+      "records_added": 0,
+      "novelty_rate": 0,
+      "rolling_novelty_rate": 0,
+      "upstream_total_results": null
     }
   ],
   "coverage_report": {
@@ -520,8 +535,8 @@
       {
         "angle": "recent",
         "queries": 1,
-        "returned": 25,
-        "unique_records": 25
+        "returned": 0,
+        "unique_records": 0
       }
     ],
     "source_spread": [
@@ -534,16 +549,16 @@
       {
         "api": "semantic-scholar",
         "queries": 1,
-        "returned": 25,
-        "unique_records": 25
+        "returned": 0,
+        "unique_records": 0
       }
     ],
-    "recent_records": 35,
-    "recency_rate": 0.493,
+    "recent_records": 25,
+    "recency_rate": 0.5,
     "novelty": {
       "previous_corpus_records": 384,
-      "unique_records": 71,
-      "already_in_corpus": 71,
+      "unique_records": 50,
+      "already_in_corpus": 50,
       "new_records": 0,
       "novelty_rate": 0,
       "low_novelty": true,
@@ -580,18 +595,6 @@
       },
       {
         "query_index": 3,
-        "query_id": "search:relevance:semantic-scholar:recent:p1:recognition versus recall memory",
-        "bucket": "relevance",
-        "kind": "search",
-        "returned": 25,
-        "unique_returned": 25,
-        "records_added": 0,
-        "novelty_rate": 0,
-        "rolling_novelty_rate": null,
-        "cumulative_records": 384
-      },
-      {
-        "query_index": 4,
         "query_id": "graph:backward-reference:W7238075441",
         "bucket": "citation",
         "kind": "backward-reference",
@@ -603,7 +606,7 @@
         "cumulative_records": 384
       },
       {
-        "query_index": 5,
+        "query_index": 4,
         "query_id": "graph:backward-reference:W2100377190",
         "bucket": "citation",
         "kind": "backward-reference",
@@ -615,7 +618,7 @@
         "cumulative_records": 384
       },
       {
-        "query_index": 6,
+        "query_index": 5,
         "query_id": "graph:forward-citation:W2100377190",
         "bucket": "recency",
         "kind": "forward-citation",
@@ -627,7 +630,7 @@
         "cumulative_records": 384
       },
       {
-        "query_index": 7,
+        "query_index": 6,
         "query_id": "graph:backward-reference:W2132361590",
         "bucket": "citation",
         "kind": "backward-reference",
@@ -639,7 +642,7 @@
         "cumulative_records": 384
       },
       {
-        "query_index": 8,
+        "query_index": 7,
         "query_id": "graph:forward-citation:W2132361590",
         "bucket": "recency",
         "kind": "forward-citation",
@@ -651,7 +654,7 @@
         "cumulative_records": 384
       },
       {
-        "query_index": 9,
+        "query_index": 8,
         "query_id": "graph:backward-reference:W2163072248",
         "bucket": "citation",
         "kind": "backward-reference",
@@ -663,7 +666,7 @@
         "cumulative_records": 384
       },
       {
-        "query_index": 10,
+        "query_index": 9,
         "query_id": "graph:forward-citation:W2163072248",
         "bucket": "recency",
         "kind": "forward-citation",
@@ -671,11 +674,11 @@
         "unique_returned": 0,
         "records_added": 0,
         "novelty_rate": 0,
-        "rolling_novelty_rate": 0,
+        "rolling_novelty_rate": null,
         "cumulative_records": 384
       },
       {
-        "query_index": 11,
+        "query_index": 10,
         "query_id": "graph:backward-reference:W2047226578",
         "bucket": "citation",
         "kind": "backward-reference",
@@ -687,7 +690,7 @@
         "cumulative_records": 384
       },
       {
-        "query_index": 12,
+        "query_index": 11,
         "query_id": "graph:forward-citation:W2047226578",
         "bucket": "recency",
         "kind": "forward-citation",
@@ -699,7 +702,7 @@
         "cumulative_records": 384
       },
       {
-        "query_index": 13,
+        "query_index": 12,
         "query_id": "graph:backward-reference:W2114174143",
         "bucket": "citation",
         "kind": "backward-reference",
@@ -711,7 +714,7 @@
         "cumulative_records": 384
       },
       {
-        "query_index": 14,
+        "query_index": 13,
         "query_id": "graph:forward-citation:W2114174143",
         "bucket": "recency",
         "kind": "forward-citation",
@@ -723,7 +726,7 @@
         "cumulative_records": 384
       },
       {
-        "query_index": 15,
+        "query_index": 14,
         "query_id": "graph:backward-reference:W2063581074",
         "bucket": "citation",
         "kind": "backward-reference",
@@ -735,7 +738,7 @@
         "cumulative_records": 384
       },
       {
-        "query_index": 16,
+        "query_index": 15,
         "query_id": "graph:forward-citation:W2063581074",
         "bucket": "recency",
         "kind": "forward-citation",
@@ -747,7 +750,7 @@
         "cumulative_records": 384
       },
       {
-        "query_index": 17,
+        "query_index": 16,
         "query_id": "graph:backward-reference:W2983912827",
         "bucket": "citation",
         "kind": "backward-reference",
@@ -759,7 +762,7 @@
         "cumulative_records": 384
       },
       {
-        "query_index": 18,
+        "query_index": 17,
         "query_id": "graph:forward-citation:W2983912827",
         "bucket": "recency",
         "kind": "forward-citation",
@@ -771,7 +774,7 @@
         "cumulative_records": 384
       },
       {
-        "query_index": 19,
+        "query_index": 18,
         "query_id": "graph:backward-reference:W4212765464",
         "bucket": "citation",
         "kind": "backward-reference",
@@ -783,7 +786,7 @@
         "cumulative_records": 384
       },
       {
-        "query_index": 20,
+        "query_index": 19,
         "query_id": "graph:forward-citation:W4212765464",
         "bucket": "recency",
         "kind": "forward-citation",
@@ -795,7 +798,7 @@
         "cumulative_records": 384
       },
       {
-        "query_index": 21,
+        "query_index": 20,
         "query_id": "graph:forward-citation:W7238075441",
         "bucket": "recency",
         "kind": "forward-citation",
@@ -807,7 +810,7 @@
         "cumulative_records": 384
       },
       {
-        "query_index": 22,
+        "query_index": 21,
         "query_id": "graph:backward-reference:W7223168660",
         "bucket": "citation",
         "kind": "backward-reference",
@@ -819,7 +822,7 @@
         "cumulative_records": 384
       },
       {
-        "query_index": 23,
+        "query_index": 22,
         "query_id": "graph:forward-citation:W7223168660",
         "bucket": "recency",
         "kind": "forward-citation",
@@ -831,7 +834,7 @@
         "cumulative_records": 384
       },
       {
-        "query_index": 24,
+        "query_index": 23,
         "query_id": "graph:backward-reference:W7214710613",
         "bucket": "citation",
         "kind": "backward-reference",
@@ -843,7 +846,7 @@
         "cumulative_records": 384
       },
       {
-        "query_index": 25,
+        "query_index": 24,
         "query_id": "graph:forward-citation:W7214710613",
         "bucket": "recency",
         "kind": "forward-citation",
@@ -855,7 +858,7 @@
         "cumulative_records": 384
       },
       {
-        "query_index": 26,
+        "query_index": 25,
         "query_id": "graph:backward-reference:W7204470447",
         "bucket": "citation",
         "kind": "backward-reference",
@@ -867,7 +870,7 @@
         "cumulative_records": 384
       },
       {
-        "query_index": 27,
+        "query_index": 26,
         "query_id": "graph:forward-citation:W7204470447",
         "bucket": "recency",
         "kind": "forward-citation",
@@ -879,7 +882,7 @@
         "cumulative_records": 384
       },
       {
-        "query_index": 28,
+        "query_index": 27,
         "query_id": "graph:backward-reference:W7169851714",
         "bucket": "citation",
         "kind": "backward-reference",
@@ -891,7 +894,7 @@
         "cumulative_records": 384
       },
       {
-        "query_index": 29,
+        "query_index": 28,
         "query_id": "graph:forward-citation:W7169851714",
         "bucket": "recency",
         "kind": "forward-citation",
@@ -903,12 +906,24 @@
         "cumulative_records": 384
       },
       {
-        "query_index": 30,
+        "query_index": 29,
         "query_id": "graph:backward-reference:W7167808384",
         "bucket": "citation",
         "kind": "backward-reference",
         "returned": 1,
         "unique_returned": 1,
+        "records_added": 0,
+        "novelty_rate": 0,
+        "rolling_novelty_rate": 0,
+        "cumulative_records": 384
+      },
+      {
+        "query_index": 30,
+        "query_id": "graph:forward-citation:W7167808384",
+        "bucket": "recency",
+        "kind": "forward-citation",
+        "returned": 0,
+        "unique_returned": 0,
         "records_added": 0,
         "novelty_rate": 0,
         "rolling_novelty_rate": 0,
@@ -929,12 +944,12 @@
     "topical_confirmation_rate": 0.3,
     "graph_anchors_expanded": 14,
     "field_union_estimate": {
-      "estimate": 14699,
+      "estimate": 619,
       "method": "sample_overlap_adjusted_union",
-      "measured_queries": 2,
-      "total_search_queries": 3,
-      "summed_upstream_results": 15527,
-      "observed_sample_multiplicity": 1.0563
+      "measured_queries": 1,
+      "total_search_queries": 2,
+      "summed_upstream_results": 619,
+      "observed_sample_multiplicity": 1
     },
     "saturation_reached": true,
     "stop_reason": "saturation",
