@@ -1,6 +1,6 @@
 {
   "mechanism_id": "RR-25",
-  "fetched_at": "2026-12-01T13:16:46.686Z",
+  "fetched_at": "2026-12-01T13:20:13.525Z",
   "terms_source": "record",
   "terms": [
     "recognition versus recall memory",
@@ -33,12 +33,12 @@
       "bucket": "recency",
       "kind": "search",
       "requested": 25,
-      "returned": 25,
-      "unique_returned": 25,
+      "returned": 0,
+      "unique_returned": 0,
       "records_added": 0,
       "novelty_rate": 0,
       "rolling_novelty_rate": null,
-      "upstream_total_results": 619
+      "upstream_total_results": null
     },
     {
       "query_id": "search:citation:openalex:canon:p1:recognition versus recall memory",
@@ -48,12 +48,12 @@
       "bucket": "citation",
       "kind": "search",
       "requested": 25,
-      "returned": 0,
-      "unique_returned": 0,
+      "returned": 25,
+      "unique_returned": 25,
       "records_added": 0,
       "novelty_rate": 0,
       "rolling_novelty_rate": null,
-      "upstream_total_results": null
+      "upstream_total_results": 619
     },
     {
       "query_id": "graph:backward-reference:W2169424774",
@@ -515,7 +515,7 @@
         "angle": "canon",
         "queries": 3,
         "returned": 50,
-        "unique_records": 50
+        "unique_records": 47
       }
     ],
     "source_spread": [
@@ -523,15 +523,15 @@
         "api": "openalex",
         "queries": 3,
         "returned": 50,
-        "unique_records": 50
+        "unique_records": 47
       }
     ],
-    "recent_records": 29,
-    "recency_rate": 0.58,
+    "recent_records": 4,
+    "recency_rate": 0.0851,
     "novelty": {
       "previous_corpus_records": 384,
-      "unique_records": 50,
-      "already_in_corpus": 50,
+      "unique_records": 47,
+      "already_in_corpus": 47,
       "new_records": 0,
       "novelty_rate": 0,
       "low_novelty": true,
@@ -556,8 +556,8 @@
       },
       {
         "query_index": 2,
-        "query_id": "search:recency:openalex:canon:p1:recognition versus recall memory",
-        "bucket": "recency",
+        "query_id": "search:citation:openalex:canon:p1:recognition versus recall memory",
+        "bucket": "citation",
         "kind": "search",
         "returned": 25,
         "unique_returned": 25,
