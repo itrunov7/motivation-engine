@@ -1,6 +1,6 @@
 {
   "mechanism_id": "RR-25",
-  "fetched_at": "2026-12-01T02:16:43.139Z",
+  "fetched_at": "2026-12-01T02:24:57.663Z",
   "terms_source": "record",
   "terms": [
     "recognition versus recall memory",
@@ -18,12 +18,12 @@
       "bucket": "relevance",
       "kind": "search",
       "requested": 25,
-      "returned": 25,
-      "unique_returned": 25,
+      "returned": 0,
+      "unique_returned": 0,
       "records_added": 0,
       "novelty_rate": 0,
       "rolling_novelty_rate": null,
-      "upstream_total_results": 618
+      "upstream_total_results": null
     },
     {
       "query_id": "search:recency:openalex:canon:p1:recognition versus recall memory",
@@ -56,12 +56,27 @@
       "upstream_total_results": null
     },
     {
-      "query_id": "graph:backward-reference:W2169424774",
+      "query_id": "search:relevance:semantic-scholar:recent:p1:recognition versus recall memory",
+      "api": "semantic-scholar",
+      "angle": "recent",
+      "term": "recognition versus recall memory",
+      "bucket": "relevance",
+      "kind": "search",
+      "requested": 25,
+      "returned": 25,
+      "unique_returned": 25,
+      "records_added": 0,
+      "novelty_rate": 0,
+      "rolling_novelty_rate": null,
+      "upstream_total_results": 14907
+    },
+    {
+      "query_id": "search:recency:openalex:recent:p1:recognition versus recall memory",
       "api": "openalex",
-      "angle": "canon",
-      "term": "Visual Memory in Unilateral Spatial Neglect: Immediate Recall versus Delayed Recognition",
-      "bucket": "citation",
-      "kind": "backward-reference",
+      "angle": "recent",
+      "term": "recognition versus recall memory",
+      "bucket": "recency",
+      "kind": "search",
       "requested": 25,
       "returned": 0,
       "unique_returned": 0,
@@ -71,12 +86,12 @@
       "upstream_total_results": null
     },
     {
-      "query_id": "graph:forward-citation:W2169424774",
+      "query_id": "search:citation:openalex:recent:p1:recognition versus recall memory",
       "api": "openalex",
-      "angle": "canon",
-      "term": "Visual Memory in Unilateral Spatial Neglect: Immediate Recall versus Delayed Recognition",
-      "bucket": "recency",
-      "kind": "forward-citation",
+      "angle": "recent",
+      "term": "recognition versus recall memory",
+      "bucket": "citation",
+      "kind": "search",
       "requested": 25,
       "returned": 0,
       "unique_returned": 0,
@@ -86,250 +101,145 @@
       "upstream_total_results": null
     },
     {
-      "query_id": "graph:backward-reference:W2162062761",
+      "query_id": "search:relevance:openalex:application:p1:recognition versus recall memory applied intervention",
       "api": "openalex",
-      "angle": "canon",
-      "term": "Effects of repeated collaborative retrieval on individual memory vary as a function of recall versus recognition tasks",
-      "bucket": "citation",
-      "kind": "backward-reference",
+      "angle": "application",
+      "term": "recognition versus recall memory applied intervention",
+      "bucket": "relevance",
+      "kind": "search",
       "requested": 25,
-      "returned": 2,
-      "unique_returned": 2,
+      "returned": 19,
+      "unique_returned": 19,
       "records_added": 0,
       "novelty_rate": 0,
       "rolling_novelty_rate": null,
-      "upstream_total_results": null
+      "upstream_total_results": 19
     },
     {
-      "query_id": "graph:forward-citation:W2162062761",
+      "query_id": "search:recency:openalex:application:p1:recognition versus recall memory applied intervention",
       "api": "openalex",
-      "angle": "canon",
-      "term": "Effects of repeated collaborative retrieval on individual memory vary as a function of recall versus recognition tasks",
+      "angle": "application",
+      "term": "recognition versus recall memory applied intervention",
       "bucket": "recency",
-      "kind": "forward-citation",
+      "kind": "search",
       "requested": 25,
-      "returned": 0,
-      "unique_returned": 0,
+      "returned": 19,
+      "unique_returned": 19,
       "records_added": 0,
       "novelty_rate": 0,
       "rolling_novelty_rate": null,
-      "upstream_total_results": null
+      "upstream_total_results": 19
     },
     {
-      "query_id": "graph:backward-reference:W2068424080",
+      "query_id": "search:citation:openalex:application:p1:recognition versus recall memory applied intervention",
       "api": "openalex",
-      "angle": "canon",
-      "term": "Children's Memory for Picture versus Word Responses in Paired Associates: Recall and Recognition Tests",
+      "angle": "application",
+      "term": "recognition versus recall memory applied intervention",
       "bucket": "citation",
-      "kind": "backward-reference",
+      "kind": "search",
       "requested": 25,
-      "returned": 0,
-      "unique_returned": 0,
+      "returned": 19,
+      "unique_returned": 19,
       "records_added": 0,
       "novelty_rate": 0,
       "rolling_novelty_rate": null,
-      "upstream_total_results": null
+      "upstream_total_results": 19
     },
     {
-      "query_id": "graph:forward-citation:W2068424080",
-      "api": "openalex",
-      "angle": "canon",
-      "term": "Children's Memory for Picture versus Word Responses in Paired Associates: Recall and Recognition Tests",
-      "bucket": "recency",
-      "kind": "forward-citation",
+      "query_id": "search:relevance:semantic-scholar:critique:p1:recognition versus recall memory critique criticism",
+      "api": "semantic-scholar",
+      "angle": "critique",
+      "term": "recognition versus recall memory critique criticism",
+      "bucket": "relevance",
+      "kind": "search",
       "requested": 25,
-      "returned": 1,
-      "unique_returned": 1,
+      "returned": 25,
+      "unique_returned": 25,
       "records_added": 0,
       "novelty_rate": 0,
       "rolling_novelty_rate": null,
-      "upstream_total_results": null
+      "upstream_total_results": 659
     },
     {
-      "query_id": "graph:backward-reference:W4380893782",
+      "query_id": "search:recency:openalex:critique:p1:recognition versus recall memory critique criticism",
       "api": "openalex",
-      "angle": "canon",
-      "term": "Free recall versus combined cued recall and recognition to detect true memory impairment on the Montreal Cognitive Assessment",
-      "bucket": "citation",
-      "kind": "backward-reference",
-      "requested": 25,
-      "returned": 0,
-      "unique_returned": 0,
-      "records_added": 0,
-      "novelty_rate": 0,
-      "rolling_novelty_rate": null,
-      "upstream_total_results": null
-    },
-    {
-      "query_id": "graph:forward-citation:W4380893782",
-      "api": "openalex",
-      "angle": "canon",
-      "term": "Free recall versus combined cued recall and recognition to detect true memory impairment on the Montreal Cognitive Assessment",
+      "angle": "critique",
+      "term": "recognition versus recall memory critique criticism",
       "bucket": "recency",
-      "kind": "forward-citation",
-      "requested": 25,
-      "returned": 0,
-      "unique_returned": 0,
-      "records_added": 0,
-      "novelty_rate": 0,
-      "rolling_novelty_rate": null,
-      "upstream_total_results": null
-    },
-    {
-      "query_id": "graph:backward-reference:W3107744300",
-      "api": "openalex",
-      "angle": "canon",
-      "term": "Enhanced memory for sentences read aloud conversationally versus clearly: Evidence from sentence recognition memory and recall",
-      "bucket": "citation",
-      "kind": "backward-reference",
-      "requested": 25,
-      "returned": 0,
-      "unique_returned": 0,
-      "records_added": 0,
-      "novelty_rate": 0,
-      "rolling_novelty_rate": 0,
-      "upstream_total_results": null
-    },
-    {
-      "query_id": "graph:forward-citation:W3107744300",
-      "api": "openalex",
-      "angle": "canon",
-      "term": "Enhanced memory for sentences read aloud conversationally versus clearly: Evidence from sentence recognition memory and recall",
-      "bucket": "recency",
-      "kind": "forward-citation",
-      "requested": 25,
-      "returned": 0,
-      "unique_returned": 0,
-      "records_added": 0,
-      "novelty_rate": 0,
-      "rolling_novelty_rate": 0,
-      "upstream_total_results": null
-    },
-    {
-      "query_id": "graph:backward-reference:W3119756513",
-      "api": "openalex",
-      "angle": "canon",
-      "term": "A Comparative Analysis of Psychometric Properties of Memory Tasks and Their Relationships with Higher-Order Thinking Skills: Recognition Versus Recall",
-      "bucket": "citation",
-      "kind": "backward-reference",
-      "requested": 25,
-      "returned": 1,
-      "unique_returned": 1,
-      "records_added": 0,
-      "novelty_rate": 0,
-      "rolling_novelty_rate": 0,
-      "upstream_total_results": null
-    },
-    {
-      "query_id": "graph:forward-citation:W3119756513",
-      "api": "openalex",
-      "angle": "canon",
-      "term": "A Comparative Analysis of Psychometric Properties of Memory Tasks and Their Relationships with Higher-Order Thinking Skills: Recognition Versus Recall",
-      "bucket": "recency",
-      "kind": "forward-citation",
-      "requested": 25,
-      "returned": 0,
-      "unique_returned": 0,
-      "records_added": 0,
-      "novelty_rate": 0,
-      "rolling_novelty_rate": 0,
-      "upstream_total_results": null
-    },
-    {
-      "query_id": "graph:backward-reference:W4313312338",
-      "api": "openalex",
-      "angle": "canon",
-      "term": "Clinical value of the Montreal Cognitive Assessment free recall condition alone versus cued recall and recognition conditions to detect true memory impairment",
-      "bucket": "citation",
-      "kind": "backward-reference",
-      "requested": 25,
-      "returned": 4,
-      "unique_returned": 4,
-      "records_added": 0,
-      "novelty_rate": 0,
-      "rolling_novelty_rate": 0,
-      "upstream_total_results": null
-    },
-    {
-      "query_id": "graph:forward-citation:W4313312338",
-      "api": "openalex",
-      "angle": "canon",
-      "term": "Clinical value of the Montreal Cognitive Assessment free recall condition alone versus cued recall and recognition conditions to detect true memory impairment",
-      "bucket": "recency",
-      "kind": "forward-citation",
-      "requested": 25,
-      "returned": 0,
-      "unique_returned": 0,
-      "records_added": 0,
-      "novelty_rate": 0,
-      "rolling_novelty_rate": 0,
-      "upstream_total_results": null
-    },
-    {
-      "query_id": "graph:backward-reference:W176103531",
-      "api": "openalex",
-      "angle": "canon",
-      "term": "Recognition versus Recall",
-      "bucket": "citation",
-      "kind": "backward-reference",
-      "requested": 25,
-      "returned": 0,
-      "unique_returned": 0,
-      "records_added": 0,
-      "novelty_rate": 0,
-      "rolling_novelty_rate": 0,
-      "upstream_total_results": null
-    },
-    {
-      "query_id": "graph:forward-citation:W176103531",
-      "api": "openalex",
-      "angle": "canon",
-      "term": "Recognition versus Recall",
-      "bucket": "recency",
-      "kind": "forward-citation",
-      "requested": 25,
-      "returned": 1,
-      "unique_returned": 1,
-      "records_added": 0,
-      "novelty_rate": 0,
-      "rolling_novelty_rate": 0,
-      "upstream_total_results": null
-    },
-    {
-      "query_id": "graph:backward-reference:W2178637311",
-      "api": "openalex",
-      "angle": "canon",
-      "term": "PRESERVED RECALL VERSUS IMPAIRED RECOGNITION: A CASE STUDY",
-      "bucket": "citation",
-      "kind": "backward-reference",
-      "requested": 25,
-      "returned": 0,
-      "unique_returned": 0,
-      "records_added": 0,
-      "novelty_rate": 0,
-      "rolling_novelty_rate": 0,
-      "upstream_total_results": null
-    },
-    {
-      "query_id": "graph:forward-citation:W2178637311",
-      "api": "openalex",
-      "angle": "canon",
-      "term": "PRESERVED RECALL VERSUS IMPAIRED RECOGNITION: A CASE STUDY",
-      "bucket": "recency",
-      "kind": "forward-citation",
+      "kind": "search",
       "requested": 25,
       "returned": 3,
       "unique_returned": 3,
       "records_added": 0,
       "novelty_rate": 0,
-      "rolling_novelty_rate": 0,
-      "upstream_total_results": null
+      "rolling_novelty_rate": null,
+      "upstream_total_results": 3
     },
     {
-      "query_id": "graph:backward-reference:W4387440511",
+      "query_id": "search:citation:openalex:critique:p1:recognition versus recall memory critique criticism",
       "api": "openalex",
-      "angle": "canon",
-      "term": "B - 75 Recall Versus Recognition? A Systematic Review and Meta-Analysis of Recall Versus Recognition Testing to Differentiate Diagnostic Groups",
+      "angle": "critique",
+      "term": "recognition versus recall memory critique criticism",
+      "bucket": "citation",
+      "kind": "search",
+      "requested": 25,
+      "returned": 3,
+      "unique_returned": 3,
+      "records_added": 0,
+      "novelty_rate": 0,
+      "rolling_novelty_rate": null,
+      "upstream_total_results": 3
+    },
+    {
+      "query_id": "search:relevance:openalex:replication:p1:recognition versus recall memory replication",
+      "api": "openalex",
+      "angle": "replication",
+      "term": "recognition versus recall memory replication",
+      "bucket": "relevance",
+      "kind": "search",
+      "requested": 25,
+      "returned": 25,
+      "unique_returned": 23,
+      "records_added": 0,
+      "novelty_rate": 0,
+      "rolling_novelty_rate": null,
+      "upstream_total_results": 56
+    },
+    {
+      "query_id": "search:recency:openalex:replication:p1:recognition versus recall memory replication",
+      "api": "openalex",
+      "angle": "replication",
+      "term": "recognition versus recall memory replication",
+      "bucket": "recency",
+      "kind": "search",
+      "requested": 25,
+      "returned": 25,
+      "unique_returned": 23,
+      "records_added": 0,
+      "novelty_rate": 0,
+      "rolling_novelty_rate": null,
+      "upstream_total_results": 56
+    },
+    {
+      "query_id": "search:citation:openalex:replication:p1:recognition versus recall memory replication",
+      "api": "openalex",
+      "angle": "replication",
+      "term": "recognition versus recall memory replication",
+      "bucket": "citation",
+      "kind": "search",
+      "requested": 25,
+      "returned": 25,
+      "unique_returned": 25,
+      "records_added": 0,
+      "novelty_rate": 0,
+      "rolling_novelty_rate": 0,
+      "upstream_total_results": 56
+    },
+    {
+      "query_id": "graph:backward-reference:W2068424080",
+      "api": "openalex",
+      "angle": "replication",
+      "term": "Children's Memory for Picture versus Word Responses in Paired Associates: Recall and Recognition Tests",
       "bucket": "citation",
       "kind": "backward-reference",
       "requested": 25,
@@ -341,10 +251,25 @@
       "upstream_total_results": null
     },
     {
-      "query_id": "graph:forward-citation:W4387440511",
+      "query_id": "graph:backward-reference:W7170118287",
       "api": "openalex",
-      "angle": "canon",
-      "term": "B - 75 Recall Versus Recognition? A Systematic Review and Meta-Analysis of Recall Versus Recognition Testing to Differentiate Diagnostic Groups",
+      "angle": "replication",
+      "term": "Disentangling storage from retrieval in associative long-term memory : aging- and working memory-related differences and measurement issues",
+      "bucket": "citation",
+      "kind": "backward-reference",
+      "requested": 25,
+      "returned": 0,
+      "unique_returned": 0,
+      "records_added": 0,
+      "novelty_rate": 0,
+      "rolling_novelty_rate": 0,
+      "upstream_total_results": null
+    },
+    {
+      "query_id": "graph:forward-citation:W7170118287",
+      "api": "openalex",
+      "angle": "replication",
+      "term": "Disentangling storage from retrieval in associative long-term memory : aging- and working memory-related differences and measurement issues",
       "bucket": "recency",
       "kind": "forward-citation",
       "requested": 25,
@@ -356,12 +281,12 @@
       "upstream_total_results": null
     },
     {
-      "query_id": "graph:backward-reference:W1980554723",
+      "query_id": "graph:forward-citation:W2068424080",
       "api": "openalex",
-      "angle": "canon",
-      "term": "BRIEF REPORT Bilinguals' recall and recognition of emotion words",
-      "bucket": "citation",
-      "kind": "backward-reference",
+      "angle": "replication",
+      "term": "Children's Memory for Picture versus Word Responses in Paired Associates: Recall and Recognition Tests",
+      "bucket": "recency",
+      "kind": "forward-citation",
       "requested": 25,
       "returned": 1,
       "unique_returned": 1,
@@ -371,10 +296,25 @@
       "upstream_total_results": null
     },
     {
-      "query_id": "graph:forward-citation:W1980554723",
+      "query_id": "graph:backward-reference:W2058249424",
       "api": "openalex",
-      "angle": "canon",
-      "term": "BRIEF REPORT Bilinguals' recall and recognition of emotion words",
+      "angle": "replication",
+      "term": "The effect of semantic relatedness on immediate serial recall and serial recognition",
+      "bucket": "citation",
+      "kind": "backward-reference",
+      "requested": 25,
+      "returned": 5,
+      "unique_returned": 5,
+      "records_added": 0,
+      "novelty_rate": 0,
+      "rolling_novelty_rate": 0,
+      "upstream_total_results": null
+    },
+    {
+      "query_id": "graph:forward-citation:W2058249424",
+      "api": "openalex",
+      "angle": "replication",
+      "term": "The effect of semantic relatedness on immediate serial recall and serial recognition",
       "bucket": "recency",
       "kind": "forward-citation",
       "requested": 25,
@@ -386,10 +326,10 @@
       "upstream_total_results": null
     },
     {
-      "query_id": "graph:backward-reference:W2103896122",
+      "query_id": "graph:backward-reference:W7112383828",
       "api": "openalex",
-      "angle": "canon",
-      "term": "Involvement With the Media: Recall Versus Recognition of Election Information",
+      "angle": "replication",
+      "term": "Collaborative facilitation and social contagion revisited: Collaborative free recall in a recognition-based memory paradigm",
       "bucket": "citation",
       "kind": "backward-reference",
       "requested": 25,
@@ -401,10 +341,10 @@
       "upstream_total_results": null
     },
     {
-      "query_id": "graph:forward-citation:W2103896122",
+      "query_id": "graph:forward-citation:W7112383828",
       "api": "openalex",
-      "angle": "canon",
-      "term": "Involvement With the Media: Recall Versus Recognition of Election Information",
+      "angle": "replication",
+      "term": "Collaborative facilitation and social contagion revisited: Collaborative free recall in a recognition-based memory paradigm",
       "bucket": "recency",
       "kind": "forward-citation",
       "requested": 25,
@@ -416,27 +356,12 @@
       "upstream_total_results": null
     },
     {
-      "query_id": "graph:backward-reference:W2100377190",
+      "query_id": "graph:backward-reference:W2526861931",
       "api": "openalex",
-      "angle": "canon",
-      "term": "Modeling hippocampal and neocortical contributions to recognition memory: A complementary-learning-systems approach.",
+      "angle": "replication",
+      "term": "Item noise versus context noise: using the list length effect to investigate the source of interference in recognition memory.",
       "bucket": "citation",
       "kind": "backward-reference",
-      "requested": 25,
-      "returned": 0,
-      "unique_returned": 0,
-      "records_added": 0,
-      "novelty_rate": 0,
-      "rolling_novelty_rate": 0,
-      "upstream_total_results": null
-    },
-    {
-      "query_id": "graph:forward-citation:W2100377190",
-      "api": "openalex",
-      "angle": "canon",
-      "term": "Modeling hippocampal and neocortical contributions to recognition memory: A complementary-learning-systems approach.",
-      "bucket": "recency",
-      "kind": "forward-citation",
       "requested": 25,
       "returned": 2,
       "unique_returned": 2,
@@ -446,25 +371,10 @@
       "upstream_total_results": null
     },
     {
-      "query_id": "graph:backward-reference:W2565060173",
+      "query_id": "graph:forward-citation:W2526861931",
       "api": "openalex",
-      "angle": "canon",
-      "term": "Advertising Recognition and Recall by Age--Including Teens",
-      "bucket": "citation",
-      "kind": "backward-reference",
-      "requested": 25,
-      "returned": 0,
-      "unique_returned": 0,
-      "records_added": 0,
-      "novelty_rate": 0,
-      "rolling_novelty_rate": 0,
-      "upstream_total_results": null
-    },
-    {
-      "query_id": "graph:forward-citation:W2565060173",
-      "api": "openalex",
-      "angle": "canon",
-      "term": "Advertising Recognition and Recall by Age--Including Teens",
+      "angle": "replication",
+      "term": "Item noise versus context noise: using the list length effect to investigate the source of interference in recognition memory.",
       "bucket": "recency",
       "kind": "forward-citation",
       "requested": 25,
@@ -476,10 +386,10 @@
       "upstream_total_results": null
     },
     {
-      "query_id": "graph:backward-reference:W2015026115",
+      "query_id": "graph:backward-reference:W7124281703",
       "api": "openalex",
-      "angle": "canon",
-      "term": "Mixed- versus strong right-handedness is associated with biases towards \"remember\" versus \"know\" judgements in recognition memory: Role of interhemispheric interaction",
+      "angle": "replication",
+      "term": "Linking Eyewitness Recognition Memory to Identification Accuracy using Item Response Theory",
       "bucket": "citation",
       "kind": "backward-reference",
       "requested": 25,
@@ -489,6 +399,246 @@
       "novelty_rate": 0,
       "rolling_novelty_rate": 0,
       "upstream_total_results": null
+    },
+    {
+      "query_id": "graph:forward-citation:W7124281703",
+      "api": "openalex",
+      "angle": "replication",
+      "term": "Linking Eyewitness Recognition Memory to Identification Accuracy using Item Response Theory",
+      "bucket": "recency",
+      "kind": "forward-citation",
+      "requested": 25,
+      "returned": 0,
+      "unique_returned": 0,
+      "records_added": 0,
+      "novelty_rate": 0,
+      "rolling_novelty_rate": 0,
+      "upstream_total_results": null
+    },
+    {
+      "query_id": "graph:backward-reference:W7214710613",
+      "api": "openalex",
+      "angle": "replication",
+      "term": "Misinformation resistance in memory reports of one instance of a repeated event: Post-warnings reduce misinformation endorsement in recognition",
+      "bucket": "citation",
+      "kind": "backward-reference",
+      "requested": 25,
+      "returned": 1,
+      "unique_returned": 1,
+      "records_added": 0,
+      "novelty_rate": 0,
+      "rolling_novelty_rate": 0,
+      "upstream_total_results": null
+    },
+    {
+      "query_id": "graph:forward-citation:W7214710613",
+      "api": "openalex",
+      "angle": "replication",
+      "term": "Misinformation resistance in memory reports of one instance of a repeated event: Post-warnings reduce misinformation endorsement in recognition",
+      "bucket": "recency",
+      "kind": "forward-citation",
+      "requested": 25,
+      "returned": 0,
+      "unique_returned": 0,
+      "records_added": 0,
+      "novelty_rate": 0,
+      "rolling_novelty_rate": 0,
+      "upstream_total_results": null
+    },
+    {
+      "query_id": "graph:backward-reference:W1635562193",
+      "api": "openalex",
+      "angle": "replication",
+      "term": "Category cued recall evokes a generate-recognize retrieval process.",
+      "bucket": "citation",
+      "kind": "backward-reference",
+      "requested": 25,
+      "returned": 1,
+      "unique_returned": 1,
+      "records_added": 1,
+      "novelty_rate": 1,
+      "rolling_novelty_rate": 0.1,
+      "upstream_total_results": null
+    },
+    {
+      "query_id": "graph:forward-citation:W1635562193",
+      "api": "openalex",
+      "angle": "replication",
+      "term": "Category cued recall evokes a generate-recognize retrieval process.",
+      "bucket": "recency",
+      "kind": "forward-citation",
+      "requested": 25,
+      "returned": 1,
+      "unique_returned": 1,
+      "records_added": 1,
+      "novelty_rate": 1,
+      "rolling_novelty_rate": 0.2,
+      "upstream_total_results": null
+    },
+    {
+      "query_id": "search:relevance:semantic-scholar:boundary:p1:recognition versus recall memory boundary conditions moderators",
+      "api": "semantic-scholar",
+      "angle": "boundary",
+      "term": "recognition versus recall memory boundary conditions moderators",
+      "bucket": "relevance",
+      "kind": "search",
+      "requested": 25,
+      "returned": 25,
+      "unique_returned": 24,
+      "records_added": 0,
+      "novelty_rate": 0,
+      "rolling_novelty_rate": 0.2,
+      "upstream_total_results": 156
+    },
+    {
+      "query_id": "search:recency:openalex:boundary:p1:recognition versus recall memory boundary conditions moderators",
+      "api": "openalex",
+      "angle": "boundary",
+      "term": "recognition versus recall memory boundary conditions moderators",
+      "bucket": "recency",
+      "kind": "search",
+      "requested": 25,
+      "returned": 1,
+      "unique_returned": 1,
+      "records_added": 0,
+      "novelty_rate": 0,
+      "rolling_novelty_rate": 0.2,
+      "upstream_total_results": 1
+    },
+    {
+      "query_id": "search:citation:openalex:boundary:p1:recognition versus recall memory boundary conditions moderators",
+      "api": "openalex",
+      "angle": "boundary",
+      "term": "recognition versus recall memory boundary conditions moderators",
+      "bucket": "citation",
+      "kind": "search",
+      "requested": 25,
+      "returned": 1,
+      "unique_returned": 1,
+      "records_added": 0,
+      "novelty_rate": 0,
+      "rolling_novelty_rate": 0.2,
+      "upstream_total_results": 1
+    },
+    {
+      "query_id": "search:relevance:openalex:cross-domain:p1:recognition versus recall memory cross-domain generalization",
+      "api": "openalex",
+      "angle": "cross-domain",
+      "term": "recognition versus recall memory cross-domain generalization",
+      "bucket": "relevance",
+      "kind": "search",
+      "requested": 25,
+      "returned": 0,
+      "unique_returned": 0,
+      "records_added": 0,
+      "novelty_rate": 0,
+      "rolling_novelty_rate": 0.2,
+      "upstream_total_results": 0
+    },
+    {
+      "query_id": "graph:backward-reference:W7204470447",
+      "api": "openalex",
+      "angle": "boundary",
+      "term": "Retrieval-Enhanced Suggestibility in Forensic Contexts: A meta-analysis of practice effects on eyewitness memory contamination",
+      "bucket": "citation",
+      "kind": "backward-reference",
+      "requested": 25,
+      "returned": 3,
+      "unique_returned": 3,
+      "records_added": 0,
+      "novelty_rate": 0,
+      "rolling_novelty_rate": 0.2,
+      "upstream_total_results": null
+    },
+    {
+      "query_id": "graph:forward-citation:W7204470447",
+      "api": "openalex",
+      "angle": "boundary",
+      "term": "Retrieval-Enhanced Suggestibility in Forensic Contexts: A meta-analysis of practice effects on eyewitness memory contamination",
+      "bucket": "recency",
+      "kind": "forward-citation",
+      "requested": 25,
+      "returned": 0,
+      "unique_returned": 0,
+      "records_added": 0,
+      "novelty_rate": 0,
+      "rolling_novelty_rate": 0.2,
+      "upstream_total_results": null
+    },
+    {
+      "query_id": "search:recency:openalex:cross-domain:p1:recognition versus recall memory cross-domain generalization",
+      "api": "openalex",
+      "angle": "cross-domain",
+      "term": "recognition versus recall memory cross-domain generalization",
+      "bucket": "recency",
+      "kind": "search",
+      "requested": 25,
+      "returned": 0,
+      "unique_returned": 0,
+      "records_added": 0,
+      "novelty_rate": 0,
+      "rolling_novelty_rate": 0.2,
+      "upstream_total_results": 0
+    },
+    {
+      "query_id": "search:citation:openalex:cross-domain:p1:recognition versus recall memory cross-domain generalization",
+      "api": "openalex",
+      "angle": "cross-domain",
+      "term": "recognition versus recall memory cross-domain generalization",
+      "bucket": "citation",
+      "kind": "search",
+      "requested": 25,
+      "returned": 0,
+      "unique_returned": 0,
+      "records_added": 0,
+      "novelty_rate": 0,
+      "rolling_novelty_rate": 0.2,
+      "upstream_total_results": 0
+    },
+    {
+      "query_id": "search:relevance:semantic-scholar:canon:p1:recognition memory advantage retrieval",
+      "api": "semantic-scholar",
+      "angle": "canon",
+      "term": "recognition memory advantage retrieval",
+      "bucket": "relevance",
+      "kind": "search",
+      "requested": 25,
+      "returned": 0,
+      "unique_returned": 0,
+      "records_added": 0,
+      "novelty_rate": 0,
+      "rolling_novelty_rate": null,
+      "upstream_total_results": null
+    },
+    {
+      "query_id": "search:recency:openalex:canon:p1:recognition memory advantage retrieval",
+      "api": "openalex",
+      "angle": "canon",
+      "term": "recognition memory advantage retrieval",
+      "bucket": "recency",
+      "kind": "search",
+      "requested": 25,
+      "returned": 25,
+      "unique_returned": 24,
+      "records_added": 4,
+      "novelty_rate": 0.1667,
+      "rolling_novelty_rate": 0.1167,
+      "upstream_total_results": 339
+    },
+    {
+      "query_id": "search:citation:openalex:canon:p1:recognition memory advantage retrieval",
+      "api": "openalex",
+      "angle": "canon",
+      "term": "recognition memory advantage retrieval",
+      "bucket": "citation",
+      "kind": "search",
+      "requested": 25,
+      "returned": 25,
+      "unique_returned": 25,
+      "records_added": 1,
+      "novelty_rate": 0.04,
+      "rolling_novelty_rate": 0.0207,
+      "upstream_total_results": 339
     }
   ],
   "coverage_report": {
@@ -522,44 +672,86 @@
     "meta-analysis": 14,
     "replication": 64,
     "dissent": 87,
-    "recent": 160
+    "recent": 165
   },
   "diversity_report": {
     "viewpoint_spread": [
       {
         "angle": "canon",
+        "queries": 6,
+        "returned": 50,
+        "unique_records": 49
+      },
+      {
+        "angle": "recent",
         "queries": 3,
         "returned": 25,
         "unique_records": 25
+      },
+      {
+        "angle": "application",
+        "queries": 3,
+        "returned": 57,
+        "unique_records": 19
+      },
+      {
+        "angle": "critique",
+        "queries": 3,
+        "returned": 31,
+        "unique_records": 28
+      },
+      {
+        "angle": "replication",
+        "queries": 3,
+        "returned": 75,
+        "unique_records": 46
+      },
+      {
+        "angle": "boundary",
+        "queries": 3,
+        "returned": 27,
+        "unique_records": 24
+      },
+      {
+        "angle": "cross-domain",
+        "queries": 3,
+        "returned": 0,
+        "unique_records": 0
       }
     ],
     "source_spread": [
       {
         "api": "openalex",
-        "queries": 3,
-        "returned": 25,
-        "unique_records": 25
+        "queries": 20,
+        "returned": 190,
+        "unique_records": 109
+      },
+      {
+        "api": "semantic-scholar",
+        "queries": 4,
+        "returned": 75,
+        "unique_records": 47
       }
     ],
-    "recent_records": 4,
-    "recency_rate": 0.16,
+    "recent_records": 75,
+    "recency_rate": 0.4967,
     "novelty": {
       "previous_corpus_records": 376,
-      "unique_records": 25,
-      "already_in_corpus": 25,
-      "new_records": 0,
-      "novelty_rate": 0,
+      "unique_records": 151,
+      "already_in_corpus": 146,
+      "new_records": 5,
+      "novelty_rate": 0.0331,
       "low_novelty": true,
       "known_share_threshold": 0.8
     }
   },
   "saturation_report": {
-    "queries_issued": 30,
-    "records_added": 0,
+    "queries_issued": 36,
+    "records_added": 7,
     "novelty_curve": [
       {
         "query_index": 1,
-        "query_id": "search:relevance:openalex:canon:p1:recognition versus recall memory",
+        "query_id": "search:relevance:semantic-scholar:recent:p1:recognition versus recall memory",
         "bucket": "relevance",
         "kind": "search",
         "returned": 25,
@@ -571,11 +763,11 @@
       },
       {
         "query_index": 2,
-        "query_id": "graph:backward-reference:W2169424774",
-        "bucket": "citation",
-        "kind": "backward-reference",
-        "returned": 0,
-        "unique_returned": 0,
+        "query_id": "search:relevance:openalex:application:p1:recognition versus recall memory applied intervention",
+        "bucket": "relevance",
+        "kind": "search",
+        "returned": 19,
+        "unique_returned": 19,
         "records_added": 0,
         "novelty_rate": 0,
         "rolling_novelty_rate": null,
@@ -583,11 +775,11 @@
       },
       {
         "query_index": 3,
-        "query_id": "graph:forward-citation:W2169424774",
+        "query_id": "search:recency:openalex:application:p1:recognition versus recall memory applied intervention",
         "bucket": "recency",
-        "kind": "forward-citation",
-        "returned": 0,
-        "unique_returned": 0,
+        "kind": "search",
+        "returned": 19,
+        "unique_returned": 19,
         "records_added": 0,
         "novelty_rate": 0,
         "rolling_novelty_rate": null,
@@ -595,11 +787,11 @@
       },
       {
         "query_index": 4,
-        "query_id": "graph:backward-reference:W2162062761",
+        "query_id": "search:citation:openalex:application:p1:recognition versus recall memory applied intervention",
         "bucket": "citation",
-        "kind": "backward-reference",
-        "returned": 2,
-        "unique_returned": 2,
+        "kind": "search",
+        "returned": 19,
+        "unique_returned": 19,
         "records_added": 0,
         "novelty_rate": 0,
         "rolling_novelty_rate": null,
@@ -607,11 +799,11 @@
       },
       {
         "query_index": 5,
-        "query_id": "graph:forward-citation:W2162062761",
-        "bucket": "recency",
-        "kind": "forward-citation",
-        "returned": 0,
-        "unique_returned": 0,
+        "query_id": "search:relevance:semantic-scholar:critique:p1:recognition versus recall memory critique criticism",
+        "bucket": "relevance",
+        "kind": "search",
+        "returned": 25,
+        "unique_returned": 25,
         "records_added": 0,
         "novelty_rate": 0,
         "rolling_novelty_rate": null,
@@ -619,11 +811,11 @@
       },
       {
         "query_index": 6,
-        "query_id": "graph:backward-reference:W2068424080",
-        "bucket": "citation",
-        "kind": "backward-reference",
-        "returned": 0,
-        "unique_returned": 0,
+        "query_id": "search:recency:openalex:critique:p1:recognition versus recall memory critique criticism",
+        "bucket": "recency",
+        "kind": "search",
+        "returned": 3,
+        "unique_returned": 3,
         "records_added": 0,
         "novelty_rate": 0,
         "rolling_novelty_rate": null,
@@ -631,11 +823,11 @@
       },
       {
         "query_index": 7,
-        "query_id": "graph:forward-citation:W2068424080",
-        "bucket": "recency",
-        "kind": "forward-citation",
-        "returned": 1,
-        "unique_returned": 1,
+        "query_id": "search:citation:openalex:critique:p1:recognition versus recall memory critique criticism",
+        "bucket": "citation",
+        "kind": "search",
+        "returned": 3,
+        "unique_returned": 3,
         "records_added": 0,
         "novelty_rate": 0,
         "rolling_novelty_rate": null,
@@ -643,11 +835,11 @@
       },
       {
         "query_index": 8,
-        "query_id": "graph:backward-reference:W4380893782",
-        "bucket": "citation",
-        "kind": "backward-reference",
-        "returned": 0,
-        "unique_returned": 0,
+        "query_id": "search:relevance:openalex:replication:p1:recognition versus recall memory replication",
+        "bucket": "relevance",
+        "kind": "search",
+        "returned": 25,
+        "unique_returned": 23,
         "records_added": 0,
         "novelty_rate": 0,
         "rolling_novelty_rate": null,
@@ -655,11 +847,11 @@
       },
       {
         "query_index": 9,
-        "query_id": "graph:forward-citation:W4380893782",
+        "query_id": "search:recency:openalex:replication:p1:recognition versus recall memory replication",
         "bucket": "recency",
-        "kind": "forward-citation",
-        "returned": 0,
-        "unique_returned": 0,
+        "kind": "search",
+        "returned": 25,
+        "unique_returned": 23,
         "records_added": 0,
         "novelty_rate": 0,
         "rolling_novelty_rate": null,
@@ -667,11 +859,11 @@
       },
       {
         "query_index": 10,
-        "query_id": "graph:backward-reference:W3107744300",
+        "query_id": "search:citation:openalex:replication:p1:recognition versus recall memory replication",
         "bucket": "citation",
-        "kind": "backward-reference",
-        "returned": 0,
-        "unique_returned": 0,
+        "kind": "search",
+        "returned": 25,
+        "unique_returned": 25,
         "records_added": 0,
         "novelty_rate": 0,
         "rolling_novelty_rate": 0,
@@ -679,9 +871,9 @@
       },
       {
         "query_index": 11,
-        "query_id": "graph:forward-citation:W3107744300",
-        "bucket": "recency",
-        "kind": "forward-citation",
+        "query_id": "graph:backward-reference:W2068424080",
+        "bucket": "citation",
+        "kind": "backward-reference",
         "returned": 0,
         "unique_returned": 0,
         "records_added": 0,
@@ -691,11 +883,11 @@
       },
       {
         "query_index": 12,
-        "query_id": "graph:backward-reference:W3119756513",
+        "query_id": "graph:backward-reference:W7170118287",
         "bucket": "citation",
         "kind": "backward-reference",
-        "returned": 1,
-        "unique_returned": 1,
+        "returned": 0,
+        "unique_returned": 0,
         "records_added": 0,
         "novelty_rate": 0,
         "rolling_novelty_rate": 0,
@@ -703,7 +895,7 @@
       },
       {
         "query_index": 13,
-        "query_id": "graph:forward-citation:W3119756513",
+        "query_id": "graph:forward-citation:W7170118287",
         "bucket": "recency",
         "kind": "forward-citation",
         "returned": 0,
@@ -715,43 +907,7 @@
       },
       {
         "query_index": 14,
-        "query_id": "graph:backward-reference:W4313312338",
-        "bucket": "citation",
-        "kind": "backward-reference",
-        "returned": 4,
-        "unique_returned": 4,
-        "records_added": 0,
-        "novelty_rate": 0,
-        "rolling_novelty_rate": 0,
-        "cumulative_records": 376
-      },
-      {
-        "query_index": 15,
-        "query_id": "graph:forward-citation:W4313312338",
-        "bucket": "recency",
-        "kind": "forward-citation",
-        "returned": 0,
-        "unique_returned": 0,
-        "records_added": 0,
-        "novelty_rate": 0,
-        "rolling_novelty_rate": 0,
-        "cumulative_records": 376
-      },
-      {
-        "query_index": 16,
-        "query_id": "graph:backward-reference:W176103531",
-        "bucket": "citation",
-        "kind": "backward-reference",
-        "returned": 0,
-        "unique_returned": 0,
-        "records_added": 0,
-        "novelty_rate": 0,
-        "rolling_novelty_rate": 0,
-        "cumulative_records": 376
-      },
-      {
-        "query_index": 17,
-        "query_id": "graph:forward-citation:W176103531",
+        "query_id": "graph:forward-citation:W2068424080",
         "bucket": "recency",
         "kind": "forward-citation",
         "returned": 1,
@@ -762,10 +918,46 @@
         "cumulative_records": 376
       },
       {
-        "query_index": 18,
-        "query_id": "graph:backward-reference:W2178637311",
+        "query_index": 15,
+        "query_id": "graph:backward-reference:W2058249424",
         "bucket": "citation",
         "kind": "backward-reference",
+        "returned": 5,
+        "unique_returned": 5,
+        "records_added": 0,
+        "novelty_rate": 0,
+        "rolling_novelty_rate": 0,
+        "cumulative_records": 376
+      },
+      {
+        "query_index": 16,
+        "query_id": "graph:forward-citation:W2058249424",
+        "bucket": "recency",
+        "kind": "forward-citation",
+        "returned": 1,
+        "unique_returned": 1,
+        "records_added": 0,
+        "novelty_rate": 0,
+        "rolling_novelty_rate": 0,
+        "cumulative_records": 376
+      },
+      {
+        "query_index": 17,
+        "query_id": "graph:backward-reference:W7112383828",
+        "bucket": "citation",
+        "kind": "backward-reference",
+        "returned": 0,
+        "unique_returned": 0,
+        "records_added": 0,
+        "novelty_rate": 0,
+        "rolling_novelty_rate": 0,
+        "cumulative_records": 376
+      },
+      {
+        "query_index": 18,
+        "query_id": "graph:forward-citation:W7112383828",
+        "bucket": "recency",
+        "kind": "forward-citation",
         "returned": 0,
         "unique_returned": 0,
         "records_added": 0,
@@ -775,11 +967,11 @@
       },
       {
         "query_index": 19,
-        "query_id": "graph:forward-citation:W2178637311",
-        "bucket": "recency",
-        "kind": "forward-citation",
-        "returned": 3,
-        "unique_returned": 3,
+        "query_id": "graph:backward-reference:W2526861931",
+        "bucket": "citation",
+        "kind": "backward-reference",
+        "returned": 2,
+        "unique_returned": 2,
         "records_added": 0,
         "novelty_rate": 0,
         "rolling_novelty_rate": 0,
@@ -787,9 +979,9 @@
       },
       {
         "query_index": 20,
-        "query_id": "graph:backward-reference:W4387440511",
-        "bucket": "citation",
-        "kind": "backward-reference",
+        "query_id": "graph:forward-citation:W2526861931",
+        "bucket": "recency",
+        "kind": "forward-citation",
         "returned": 0,
         "unique_returned": 0,
         "records_added": 0,
@@ -799,9 +991,9 @@
       },
       {
         "query_index": 21,
-        "query_id": "graph:forward-citation:W4387440511",
-        "bucket": "recency",
-        "kind": "forward-citation",
+        "query_id": "graph:backward-reference:W7124281703",
+        "bucket": "citation",
+        "kind": "backward-reference",
         "returned": 0,
         "unique_returned": 0,
         "records_added": 0,
@@ -811,11 +1003,11 @@
       },
       {
         "query_index": 22,
-        "query_id": "graph:backward-reference:W1980554723",
-        "bucket": "citation",
-        "kind": "backward-reference",
-        "returned": 1,
-        "unique_returned": 1,
+        "query_id": "graph:forward-citation:W7124281703",
+        "bucket": "recency",
+        "kind": "forward-citation",
+        "returned": 0,
+        "unique_returned": 0,
         "records_added": 0,
         "novelty_rate": 0,
         "rolling_novelty_rate": 0,
@@ -823,9 +1015,9 @@
       },
       {
         "query_index": 23,
-        "query_id": "graph:forward-citation:W1980554723",
-        "bucket": "recency",
-        "kind": "forward-citation",
+        "query_id": "graph:backward-reference:W7214710613",
+        "bucket": "citation",
+        "kind": "backward-reference",
         "returned": 1,
         "unique_returned": 1,
         "records_added": 0,
@@ -835,9 +1027,9 @@
       },
       {
         "query_index": 24,
-        "query_id": "graph:backward-reference:W2103896122",
-        "bucket": "citation",
-        "kind": "backward-reference",
+        "query_id": "graph:forward-citation:W7214710613",
+        "bucket": "recency",
+        "kind": "forward-citation",
         "returned": 0,
         "unique_returned": 0,
         "records_added": 0,
@@ -847,97 +1039,169 @@
       },
       {
         "query_index": 25,
-        "query_id": "graph:forward-citation:W2103896122",
-        "bucket": "recency",
-        "kind": "forward-citation",
-        "returned": 0,
-        "unique_returned": 0,
-        "records_added": 0,
-        "novelty_rate": 0,
-        "rolling_novelty_rate": 0,
-        "cumulative_records": 376
+        "query_id": "graph:backward-reference:W1635562193",
+        "bucket": "citation",
+        "kind": "backward-reference",
+        "returned": 1,
+        "unique_returned": 1,
+        "records_added": 1,
+        "novelty_rate": 1,
+        "rolling_novelty_rate": 0.1,
+        "cumulative_records": 377
       },
       {
         "query_index": 26,
-        "query_id": "graph:backward-reference:W2100377190",
-        "bucket": "citation",
-        "kind": "backward-reference",
-        "returned": 0,
-        "unique_returned": 0,
-        "records_added": 0,
-        "novelty_rate": 0,
-        "rolling_novelty_rate": 0,
-        "cumulative_records": 376
+        "query_id": "graph:forward-citation:W1635562193",
+        "bucket": "recency",
+        "kind": "forward-citation",
+        "returned": 1,
+        "unique_returned": 1,
+        "records_added": 1,
+        "novelty_rate": 1,
+        "rolling_novelty_rate": 0.2,
+        "cumulative_records": 378
       },
       {
         "query_index": 27,
-        "query_id": "graph:forward-citation:W2100377190",
-        "bucket": "recency",
-        "kind": "forward-citation",
-        "returned": 2,
-        "unique_returned": 2,
+        "query_id": "search:relevance:semantic-scholar:boundary:p1:recognition versus recall memory boundary conditions moderators",
+        "bucket": "relevance",
+        "kind": "search",
+        "returned": 25,
+        "unique_returned": 24,
         "records_added": 0,
         "novelty_rate": 0,
-        "rolling_novelty_rate": 0,
-        "cumulative_records": 376
+        "rolling_novelty_rate": 0.2,
+        "cumulative_records": 378
       },
       {
         "query_index": 28,
-        "query_id": "graph:backward-reference:W2565060173",
+        "query_id": "search:recency:openalex:boundary:p1:recognition versus recall memory boundary conditions moderators",
+        "bucket": "recency",
+        "kind": "search",
+        "returned": 1,
+        "unique_returned": 1,
+        "records_added": 0,
+        "novelty_rate": 0,
+        "rolling_novelty_rate": 0.2,
+        "cumulative_records": 378
+      },
+      {
+        "query_index": 29,
+        "query_id": "search:citation:openalex:boundary:p1:recognition versus recall memory boundary conditions moderators",
         "bucket": "citation",
-        "kind": "backward-reference",
+        "kind": "search",
+        "returned": 1,
+        "unique_returned": 1,
+        "records_added": 0,
+        "novelty_rate": 0,
+        "rolling_novelty_rate": 0.2,
+        "cumulative_records": 378
+      },
+      {
+        "query_index": 30,
+        "query_id": "search:relevance:openalex:cross-domain:p1:recognition versus recall memory cross-domain generalization",
+        "bucket": "relevance",
+        "kind": "search",
         "returned": 0,
         "unique_returned": 0,
         "records_added": 0,
         "novelty_rate": 0,
-        "rolling_novelty_rate": 0,
-        "cumulative_records": 376
+        "rolling_novelty_rate": 0.2,
+        "cumulative_records": 378
       },
       {
-        "query_index": 29,
-        "query_id": "graph:forward-citation:W2565060173",
+        "query_index": 31,
+        "query_id": "graph:backward-reference:W7204470447",
+        "bucket": "citation",
+        "kind": "backward-reference",
+        "returned": 3,
+        "unique_returned": 3,
+        "records_added": 0,
+        "novelty_rate": 0,
+        "rolling_novelty_rate": 0.2,
+        "cumulative_records": 378
+      },
+      {
+        "query_index": 32,
+        "query_id": "graph:forward-citation:W7204470447",
         "bucket": "recency",
         "kind": "forward-citation",
         "returned": 0,
         "unique_returned": 0,
         "records_added": 0,
         "novelty_rate": 0,
-        "rolling_novelty_rate": 0,
-        "cumulative_records": 376
+        "rolling_novelty_rate": 0.2,
+        "cumulative_records": 378
       },
       {
-        "query_index": 30,
-        "query_id": "graph:backward-reference:W2015026115",
-        "bucket": "citation",
-        "kind": "backward-reference",
+        "query_index": 33,
+        "query_id": "search:recency:openalex:cross-domain:p1:recognition versus recall memory cross-domain generalization",
+        "bucket": "recency",
+        "kind": "search",
         "returned": 0,
         "unique_returned": 0,
         "records_added": 0,
         "novelty_rate": 0,
-        "rolling_novelty_rate": 0,
-        "cumulative_records": 376
+        "rolling_novelty_rate": 0.2,
+        "cumulative_records": 378
+      },
+      {
+        "query_index": 34,
+        "query_id": "search:citation:openalex:cross-domain:p1:recognition versus recall memory cross-domain generalization",
+        "bucket": "citation",
+        "kind": "search",
+        "returned": 0,
+        "unique_returned": 0,
+        "records_added": 0,
+        "novelty_rate": 0,
+        "rolling_novelty_rate": 0.2,
+        "cumulative_records": 378
+      },
+      {
+        "query_index": 35,
+        "query_id": "search:recency:openalex:canon:p1:recognition memory advantage retrieval",
+        "bucket": "recency",
+        "kind": "search",
+        "returned": 25,
+        "unique_returned": 24,
+        "records_added": 4,
+        "novelty_rate": 0.1667,
+        "rolling_novelty_rate": 0.1167,
+        "cumulative_records": 382
+      },
+      {
+        "query_index": 36,
+        "query_id": "search:citation:openalex:canon:p1:recognition memory advantage retrieval",
+        "bucket": "citation",
+        "kind": "search",
+        "returned": 25,
+        "unique_returned": 25,
+        "records_added": 1,
+        "novelty_rate": 0.04,
+        "rolling_novelty_rate": 0.0207,
+        "cumulative_records": 383
       }
     ],
     "window_queries": 10,
     "novelty_threshold": 0.05,
     "minimum_queries": 30,
     "retrieval_counts": {
-      "relevance": 1,
-      "recency": 1,
-      "citation": 1
+      "relevance": 8,
+      "recency": 8,
+      "citation": 8
     },
-    "topical_candidates": 23,
-    "topical_confirmed": 20,
-    "topical_rejected": 3,
-    "topical_confirmation_rate": 0.8696,
-    "graph_anchors_expanded": 15,
+    "topical_candidates": 178,
+    "topical_confirmed": 18,
+    "topical_rejected": 160,
+    "topical_confirmation_rate": 0.1011,
+    "graph_anchors_expanded": 9,
     "field_union_estimate": {
-      "estimate": 618,
+      "estimate": 12693,
       "method": "sample_overlap_adjusted_union",
-      "measured_queries": 1,
-      "total_search_queries": 1,
-      "summed_upstream_results": 618,
-      "observed_sample_multiplicity": 1
+      "measured_queries": 9,
+      "total_search_queries": 18,
+      "summed_upstream_results": 16140,
+      "observed_sample_multiplicity": 1.2715
     },
     "saturation_reached": true,
     "stop_reason": "saturation",
@@ -1085,11 +1349,11 @@
       "year": 2017,
       "venue": "IEEE Journal of Selected Topics in Signal Processing",
       "doi": "10.1109/jstsp.2017.2764438",
-      "citations": 797,
+      "citations": 918,
       "abstract": "Automatic affect recognition is a challenging task due to the various modalities emotions can be expressed with. Applications can be found in many domains including multimedia retrieval and human-computer interaction. In recent years, deep neural networks have been used with great success in determining emotional states. Inspired by this success, we propose an emotion recognition system using auditory and visual modalities. To capture the emotional content for various styles of speaking, robust features need to be extracted. To this purpose, we utilize a convolutional neural network (CNN) to extract features from the speech, while for the visual modality a deep residual network of 50 layers is used. In addition to the importance of feature extraction, a machine learning algorithm needs also to be insensitive to outliers while being able to model the context. To tackle this problem, long short-term memory networks are utilized. The system is then trained in an end-to-end fashion where-by also taking advantage of the correlations of each of the streams-we manage to significantly outperform, in terms of concordance correlation coefficient, traditional approaches based on auditory and visual handcrafted features for the prediction of spontaneous and natural emotions on the RECOLA database of the AVEC 2016 research challenge on emotion recognition.",
       "openalex_id": "W2610961739",
       "openalex_type": "article",
-      "referenced_works_count": 55,
+      "referenced_works_count": 51,
       "categories": [],
       "source_api": "openalex",
       "search_angles": [
@@ -1097,6 +1361,32 @@
         "recent"
       ],
       "record_id": "cr_6c4b3366f5d9560d3c7aa166"
+    },
+    {
+      "title": "The pharmacology, neuroanatomy and neurogenetics of one-trial object recognition in rodents",
+      "authors": [
+        "Ekrem Dere",
+        "Joseph P. Huston",
+        "Maria A. de Souza Silva"
+      ],
+      "year": 2007,
+      "venue": "Neuroscience & Biobehavioral Reviews",
+      "doi": "10.1016/j.neubiorev.2007.01.005",
+      "citations": 788,
+      "abstract": null,
+      "openalex_id": "W1980944036",
+      "openalex_type": "review",
+      "referenced_works_count": 231,
+      "categories": [
+        "foundational",
+        "meta-analysis"
+      ],
+      "source_api": "openalex",
+      "search_angles": [
+        "canon",
+        "recent"
+      ],
+      "record_id": "cr_959a2f87bbc7f916835ff3ce"
     },
     {
       "title": "Consensus Statement on Concussion in Sport—the 4th International Conference on Concussion in Sport Held in Zurich, November 2012",
@@ -1197,32 +1487,6 @@
         "W2132361590"
       ],
       "record_id": "cr_43c379a18a1e59964e92d422"
-    },
-    {
-      "title": "The pharmacology, neuroanatomy and neurogenetics of one-trial object recognition in rodents",
-      "authors": [
-        "Ekrem Dere",
-        "Joseph P. Huston",
-        "Maria A. de Souza Silva"
-      ],
-      "year": 2007,
-      "venue": "Neuroscience & Biobehavioral Reviews",
-      "doi": "10.1016/j.neubiorev.2007.01.005",
-      "citations": 700,
-      "abstract": null,
-      "openalex_id": "W1980944036",
-      "openalex_type": "review",
-      "referenced_works_count": 233,
-      "categories": [
-        "foundational",
-        "meta-analysis"
-      ],
-      "source_api": "openalex",
-      "search_angles": [
-        "canon",
-        "recent"
-      ],
-      "record_id": "cr_959a2f87bbc7f916835ff3ce"
     },
     {
       "title": "Episodic memory, perceptual memory, and their interaction: Foundations for a theory of posttraumatic stress disorder.",
@@ -1422,6 +1686,49 @@
       "record_id": "cr_f881ca2f788603e03930f043"
     },
     {
+      "title": "Organizational factors in memory",
+      "authors": [
+        "Gordon H. Bower"
+      ],
+      "year": 1970,
+      "venue": "Cognitive Psychology",
+      "doi": "10.1016/0010-0285(70)90003-4",
+      "citations": 400,
+      "abstract": null,
+      "openalex_id": "W2035520097",
+      "openalex_type": "article",
+      "referenced_works_count": 26,
+      "categories": [],
+      "source_api": "openalex",
+      "search_angles": [
+        "canon",
+        "recent"
+      ],
+      "record_id": "cr_d8d636991ab0d43309a1e7e9"
+    },
+    {
+      "title": "Sensory and cognitive contributions of color to the recognition of natural scenes",
+      "authors": [
+        "Karl R. Gegenfurtner",
+        "Jochem W. Rieger"
+      ],
+      "year": 2000,
+      "venue": "Current Biology",
+      "doi": "10.1016/s0960-9822(00)00563-7",
+      "citations": 388,
+      "abstract": null,
+      "openalex_id": "W2107722806",
+      "openalex_type": "article",
+      "referenced_works_count": 20,
+      "categories": [],
+      "source_api": "openalex",
+      "search_angles": [
+        "canon",
+        "recent"
+      ],
+      "record_id": "cr_0e2d652df8c23236bedb3fad"
+    },
+    {
       "title": "Complementary Learning Systems",
       "authors": [
         "Randall C. O’Reilly",
@@ -1474,27 +1781,6 @@
       "record_id": "cr_d237613e34e719dc816ab2ce"
     },
     {
-      "title": "Organizational factors in memory",
-      "authors": [
-        "Gordon H. Bower"
-      ],
-      "year": 1970,
-      "venue": "Cognitive Psychology",
-      "doi": "10.1016/0010-0285(70)90003-4",
-      "citations": 340,
-      "abstract": null,
-      "openalex_id": "W2035520097",
-      "openalex_type": "article",
-      "referenced_works_count": 36,
-      "categories": [],
-      "source_api": "openalex",
-      "search_angles": [
-        "canon",
-        "recent"
-      ],
-      "record_id": "cr_d8d636991ab0d43309a1e7e9"
-    },
-    {
       "title": "A disproportionate role for the fornix and mammillary bodies in recall versus recognition memory",
       "authors": [
         "Dimitris Tsivilis",
@@ -1521,28 +1807,6 @@
         "critique"
       ],
       "record_id": "cr_96ae1aba03320814aee05e00"
-    },
-    {
-      "title": "Sensory and cognitive contributions of color to the recognition of natural scenes",
-      "authors": [
-        "Karl R. Gegenfurtner",
-        "Jochem W. Rieger"
-      ],
-      "year": 2000,
-      "venue": "Current Biology",
-      "doi": "10.1016/s0960-9822(00)00563-7",
-      "citations": 334,
-      "abstract": null,
-      "openalex_id": "W2107722806",
-      "openalex_type": "article",
-      "referenced_works_count": 28,
-      "categories": [],
-      "source_api": "openalex",
-      "search_angles": [
-        "canon",
-        "recent"
-      ],
-      "record_id": "cr_0e2d652df8c23236bedb3fad"
     },
     {
       "title": "User Control and Structural Isomorphism or Disorientation and Cognitive Load? Learning From the Web Versus Print",
@@ -1721,6 +1985,27 @@
         "recent"
       ],
       "record_id": "cr_95a3b6d288f893d01157d02b"
+    },
+    {
+      "title": "Practical digital libraries books, bytes, and bucks",
+      "authors": [
+        "Michael Lesk"
+      ],
+      "year": 1997,
+      "venue": null,
+      "doi": null,
+      "citations": 254,
+      "abstract": "Practical Digital Libraries Contents Practical Digital Libraries: Books, Bytes, and Bucks by Michael Lesk Preface 1 Evolution of Libraries 1.1 Why Digital Libraries? 1.2 History and Change 1.3 Advantages of Digital Libraries 1.4 Rise of Printing and Libraries 1.5 Vannevar Bush 1.6 Computer Technology 1.6.1 Processors 1.6.2 Memory Technology 1.6.3 Software 1.7 Information and Software 1.8 Summary 2 Text Access Methods 2.1 Computer Typesetting and Online Databases 2.2 Text Formats 2.3 Linear Text Searching 2.4 Inverted Files 2.5 Hash Coding 2.6 Other Text Search Issues 2.7 Thesauri 2.8 Document Conversion 2.9 Summary 3 Images of Pages 3.1 Scanning and Fax Machines 3.2 Image Formats for Scanned Printed Pages 3.3 Display Requirements 3.4 PostScript, Acrobat, and Reprinting 3.5 Indexing Images of Pages 3.6 Shared Text/Image Systems 3.7 Image Storage vs. Book Storage 3.8 Summary 4 Multimedia Storage and Access 4.1 Sound Formats: Vinyl, Tape, and CD 4.2 Pictures: GIF and JPEG 4.3 Automatic Speech Recognition 4.4 Moving Images: MPEG and Motion JPEG 4.5 Indexing Images: Motion Segmentation 4.6 Summary 5 Knowledge Representation Methods 5.1 Library Classification 5.2 Indexing Words and Thesauri 5.3 Artificial Intelligence Structures 5.4 Hypertext 5.5 Vector Models 5.6 History-Based Information Resources 5.7 New Information Techniques 5.8 Summary 6 Distribution 6.1 Physical Objects: Books and CD-ROMs 6.2 Computer Network Technologies 6.2.1 Packets vs. Circuits 6.2.2 Stars vs. Buses 6.2.3 Ethernet 6.2.4 Arpanet and Addressing 6.3 Security on the Net 6.4 Cryptography 6.5 Summary 7 Usability and Retrieval Evaluation 7.1 General Human Factors Considerations 7.2 Text Displays: Fonts and Highlighting 7.3 Image Displays and Compression Systems 7.3.1 Text 7.3.2 Speech 7.3.3 Images 7.4 Interface Methods: Menus and Keywords 7.5 Access Methods 7.6 Retrieval Evaluation 7.7 Summary 8 Collections and Preservation 8.1 Traditional Paper Collections 8.2 Traditional Preservation Problems: Acid Paper and Perfect Binding 8.3 Digitizing Special Collections and Archives 8.4 Sharing of Collections among Libraries 8.5 New Kinds of Material and Their Durability 8.6 Summary and Responsibilities to the Future 9 Economics 9.1 Traditional Economics and Economies of Scale 9.2 Scholarly Publications Today 9.3 Models for Library Funding 9.4 Paying for Electronic Information 9.5 Access versus Ownership 9.6 Importance of Administrative Costs 9.7 Electronic Commerce 9.8 The Future of Quality Information 9.9 Summary 10 Intellectual Property Rights 10.1 History of Copyright Law 10.2 History of Patent Law 10.3 Other Legal Risks 10.4 National Information Infrastructure Dangers 10.5 Intellectual Property Protection 10.5.1 Fractional Access 10.5.2 Control of Interface 10.5.3 Hardware Locks (Dongles) 10.5.4 Repositories 10.5.5 Steganography 10.5.6 Cryptolopes, or Secret Envelopes 10.5.7 Special Hardware 10.5.8 Economic Approaches 10.5.9 Flickering 10.6 Summary: Future Research and Law 11 International Activities 11.1 Information Policy, Not Industrial Policy 11.2 United States 11.2.1 University of California at Berkeley 11.2.2 University of Michigan 11.2.3 University of Illinois 11.2.4 Stanford University 11.2.5 University of California at Santa Barbara 11.2.6 Carnegie Mellon University 11.2.7 Other U.S. Projects 11.3 United Kingdom 11.4 France 11.5 Other EU Efforts 11.6 Japan 11.7 Australia 11.8 Elsewhere 11.9 International Cooperation 11.10 Summary 12 Future: Ubiquity, Diversity, Creativity, and Public Policy 12.1 Dream to Be Realized 12.2 Future Roles in Information Handling 12.3 Effect of Digital Technology on Universities 12.4 Society and Creativity 12.5 Public Policy Questions 12.6 Projections References Index",
+      "openalex_id": "W1837830691",
+      "openalex_type": "book",
+      "referenced_works_count": 0,
+      "categories": [],
+      "source_api": "openalex",
+      "search_angles": [
+        "canon",
+        "recent"
+      ],
+      "record_id": "cr_6a3bf6a604d03d56090d4799"
     },
     {
       "title": "Human Memory: An Introduction to Research, Data, and Theory",
@@ -1945,25 +2230,29 @@
       "record_id": "cr_ebd72c8c16b03f5bbdfe0bad"
     },
     {
-      "title": "Practical digital libraries books, bytes, and bucks",
+      "title": "Cognitive predictors of incident Alzheimer's disease: A prospective longitudinal study.",
       "authors": [
-        "Michael Lesk"
+        "Brent J. Small",
+        "Agneta Herlitz",
+        "Laura Fratiglioni",
+        "Ove Almkvist",
+        "et al"
       ],
       "year": 1997,
-      "venue": null,
-      "doi": null,
-      "citations": 204,
-      "abstract": "Practical Digital Libraries Contents Practical Digital Libraries: Books, Bytes, and Bucks by Michael Lesk Preface 1 Evolution of Libraries 1.1 Why Digital Libraries? 1.2 History and Change 1.3 Advantages of Digital Libraries 1.4 Rise of Printing and Libraries 1.5 Vannevar Bush 1.6 Computer Technology 1.6.1 Processors 1.6.2 Memory Technology 1.6.3 Software 1.7 Information and Software 1.8 Summary 2 Text Access Methods 2.1 Computer Typesetting and Online Databases 2.2 Text Formats 2.3 Linear Text Searching 2.4 Inverted Files 2.5 Hash Coding 2.6 Other Text Search Issues 2.7 Thesauri 2.8 Document Conversion 2.9 Summary 3 Images of Pages 3.1 Scanning and Fax Machines 3.2 Image Formats for Scanned Printed Pages 3.3 Display Requirements 3.4 PostScript, Acrobat, and Reprinting 3.5 Indexing Images of Pages 3.6 Shared Text/Image Systems 3.7 Image Storage vs. Book Storage 3.8 Summary 4 Multimedia Storage and Access 4.1 Sound Formats: Vinyl, Tape, and CD 4.2 Pictures: GIF and JPEG 4.3 Automatic Speech Recognition 4.4 Moving Images: MPEG and Motion JPEG 4.5 Indexing Images: Motion Segmentation 4.6 Summary 5 Knowledge Representation Methods 5.1 Library Classification 5.2 Indexing Words and Thesauri 5.3 Artificial Intelligence Structures 5.4 Hypertext 5.5 Vector Models 5.6 History-Based Information Resources 5.7 New Information Techniques 5.8 Summary 6 Distribution 6.1 Physical Objects: Books and CD-ROMs 6.2 Computer Network Technologies 6.2.1 Packets vs. Circuits 6.2.2 Stars vs. Buses 6.2.3 Ethernet 6.2.4 Arpanet and Addressing 6.3 Security on the Net 6.4 Cryptography 6.5 Summary 7 Usability and Retrieval Evaluation 7.1 General Human Factors Considerations 7.2 Text Displays: Fonts and Highlighting 7.3 Image Displays and Compression Systems 7.3.1 Text 7.3.2 Speech 7.3.3 Images 7.4 Interface Methods: Menus and Keywords 7.5 Access Methods 7.6 Retrieval Evaluation 7.7 Summary 8 Collections and Preservation 8.1 Traditional Paper Collections 8.2 Traditional Preservation Problems: Acid Paper and Perfect Binding 8.3 Digitizing Special Collections and Archives 8.4 Sharing of Collections among Libraries 8.5 New Kinds of Material and Their Durability 8.6 Summary and Responsibilities to the Future 9 Economics 9.1 Traditional Economics and Economies of Scale 9.2 Scholarly Publications Today 9.3 Models for Library Funding 9.4 Paying for Electronic Information 9.5 Access versus Ownership 9.6 Importance of Administrative Costs 9.7 Electronic Commerce 9.8 The Future of Quality Information 9.9 Summary 10 Intellectual Property Rights 10.1 History of Copyright Law 10.2 History of Patent Law 10.3 Other Legal Risks 10.4 National Information Infrastructure Dangers 10.5 Intellectual Property Protection 10.5.1 Fractional Access 10.5.2 Control of Interface 10.5.3 Hardware Locks (Dongles) 10.5.4 Repositories 10.5.5 Steganography 10.5.6 Cryptolopes, or Secret Envelopes 10.5.7 Special Hardware 10.5.8 Economic Approaches 10.5.9 Flickering 10.6 Summary: Future Research and Law 11 International Activities 11.1 Information Policy, Not Industrial Policy 11.2 United States 11.2.1 University of California at Berkeley 11.2.2 University of Michigan 11.2.3 University of Illinois 11.2.4 Stanford University 11.2.5 University of California at Santa Barbara 11.2.6 Carnegie Mellon University 11.2.7 Other U.S. Projects 11.3 United Kingdom 11.4 France 11.5 Other EU Efforts 11.6 Japan 11.7 Australia 11.8 Elsewhere 11.9 International Cooperation 11.10 Summary 12 Future: Ubiquity, Diversity, Creativity, and Public Policy 12.1 Dream to Be Realized 12.2 Future Roles in Information Handling 12.3 Effect of Digital Technology on Universities 12.4 Society and Creativity 12.5 Public Policy Questions 12.6 Projections References Index",
-      "openalex_id": "W1837830691",
-      "openalex_type": "book",
-      "referenced_works_count": 0,
+      "venue": "Neuropsychology",
+      "doi": "10.1037/0894-4105.11.3.413",
+      "citations": 203,
+      "abstract": "The present study examined whether cognitive variables measured at baseline could predict incident cases of Alzheimer's disease (AD) after a 3-year follow-up period. Twenty-six incident AD adults and 179 very old (M = 83.5 years) adults without dementia participated in a population-based study. Cognitive performance was indexed by the Mini-Mental State Examination (MMSE) and multiple indices of memory and visuospatial and verbal performance. A logistic regression analysis that controlled for age, gender, and education indicated that MMSE scores were reliable indicators of who would develop AD. In addition, recall of organizable words, recognition of faces, and letter fluency were reliable predictors of subsequent dementia status after differences in MMSE performance were partialed out. Thus, although the MMSE is useful in predicting dementia, there is an additional advantage of assessing specific indices of cognitive functioning. Further, supportive episodic memory tasks may be more salient predictors of incident AD than tasks that offer less supportive encoding or retrieval conditions.",
+      "openalex_id": "W2060517689",
+      "openalex_type": "article",
+      "referenced_works_count": 42,
       "categories": [],
       "source_api": "openalex",
       "search_angles": [
         "canon",
         "recent"
       ],
-      "record_id": "cr_6a3bf6a604d03d56090d4799"
+      "record_id": "cr_e05170eeaaa906598e19e33e"
     },
     {
       "title": "Handwriting versus keyboard writing: Effect on word recall",
@@ -2100,31 +2389,6 @@
       "record_id": "cr_fcb2852401880ca1219afbe6"
     },
     {
-      "title": "Cognitive predictors of incident Alzheimer's disease: A prospective longitudinal study.",
-      "authors": [
-        "Brent J. Small",
-        "Agneta Herlitz",
-        "Laura Fratiglioni",
-        "Ove Almkvist",
-        "et al"
-      ],
-      "year": 1997,
-      "venue": "Neuropsychology",
-      "doi": "10.1037/0894-4105.11.3.413",
-      "citations": 186,
-      "abstract": "The present study examined whether cognitive variables measured at baseline could predict incident cases of Alzheimer's disease (AD) after a 3-year follow-up period. Twenty-six incident AD adults and 179 very old (M = 83.5 years) adults without dementia participated in a population-based study. Cognitive performance was indexed by the Mini-Mental State Examination (MMSE) and multiple indices of memory and visuospatial and verbal performance. A logistic regression analysis that controlled for age, gender, and education indicated that MMSE scores were reliable indicators of who would develop AD. In addition, recall of organizable words, recognition of faces, and letter fluency were reliable predictors of subsequent dementia status after differences in MMSE performance were partialed out. Thus, although the MMSE is useful in predicting dementia, there is an additional advantage of assessing specific indices of cognitive functioning. Further, supportive episodic memory tasks may be more salient predictors of incident AD than tasks that offer less supportive encoding or retrieval conditions.",
-      "openalex_id": "W2060517689",
-      "openalex_type": "article",
-      "referenced_works_count": 42,
-      "categories": [],
-      "source_api": "openalex",
-      "search_angles": [
-        "canon",
-        "recent"
-      ],
-      "record_id": "cr_e05170eeaaa906598e19e33e"
-    },
-    {
       "title": "BRIEF REPORT Bilinguals' recall and recognition of emotion words",
       "authors": [
         "Ayşe Ayçiçeği",
@@ -2144,6 +2408,29 @@
         "canon"
       ],
       "record_id": "cr_c0cd46f6869c13ca695290ba"
+    },
+    {
+      "title": "Effects of Emotion on Memory Specificity in Young and Older Adults",
+      "authors": [
+        "Elizabeth A. Kensinger",
+        "Rachel J. Garoff-Eaton",
+        "Daniel L. Schacter"
+      ],
+      "year": 2007,
+      "venue": "The Journals of Gerontology Series B",
+      "doi": "10.1093/geronb/62.4.p208",
+      "citations": 177,
+      "abstract": "To examine how emotional content affects the amount of visual detail remembered, we had young and older adults study neutral, negative, and positive objects. At retrieval, they distinguished same (identical) from similar (same verbal label, different visual details) and new (nonstudied) objects. A same response to a same item indicated memory for visual details (specific recognition), whereas a same or similar response to a same or similar item signified memory for the general sort of object (general recognition). Both age groups showed enhanced specific recognition for negative (not positive) objects. Young adults' general recognition advantage also was restricted to negative objects, whereas older adults showed enhanced general recognition for positive and negative objects. Negative (not positive) content enhanced the visual specificity of memory in both ages, but positive content conferred a general memory advantage only for older adults.",
+      "openalex_id": "W2132332338",
+      "openalex_type": "article",
+      "referenced_works_count": 38,
+      "categories": [],
+      "source_api": "openalex",
+      "search_angles": [
+        "canon",
+        "recent"
+      ],
+      "record_id": "cr_609259dbf61c1138e49534fc"
     },
     {
       "title": "Learning and Memory during General Anesthesia: An Update",
@@ -2218,6 +2505,33 @@
       "record_id": "cr_431ded0d7144a2c4d8630420"
     },
     {
+      "title": "Top-Down and Bottom-Up Attention to Memory Are Dissociated in Posterior Parietal Cortex: Neuroimaging and Neuropsychological Evidence",
+      "authors": [
+        "Elisa Ciaramelli",
+        "Cheryl L. Grady",
+        "Brian Levine",
+        "Jon Erik Ween",
+        "Morris Moscovitch"
+      ],
+      "year": 2010,
+      "venue": "Journal of Neuroscience",
+      "doi": "10.1523/jneurosci.1209-09.2010",
+      "citations": 163,
+      "abstract": "Posterior parietal cortex is active during episodic memory retrieval, yet its role remains unclear. According to a recent proposal, dorsal parietal cortex (DPC) allocates top-down attention to memory retrieval, whereas ventral parietal cortex (VPC) mediates the bottom-up attentional capture by retrieved contents, i.e., the Attention-to-Memory (AtoM) hypothesis. Here, for the first time, functional magnetic resonance imaging (fMRI) and lesion techniques were combined in a single study to test the role of parietal cortex in episodic retrieval. Participants studied word pairs and then detected studied (target) words among new words. In some conditions, a studied word cued the upcoming target word, facilitating recognition performance. In line with the AtoM hypothesis, left DPC was engaged when participants searched for/anticipated memory targets upon presentation of relevant memory cues and predicted the ensuing behavioral advantage. In contrast, left VPC predicted efficacy and speed of target detection on noncued trials and was largest for memory targets that were invalidly cued. Consistent with fMRI evidence, patients with lesions in DPC did not benefit from memory cueing, whereas patients with lesions in VPC had problems recognizing unexpected memory targets. These results support the AtoM hypothesis that DPC and VPC mediate top-down and bottom-up attention to memory retrieval, respectively.",
+      "openalex_id": "W2036856286",
+      "openalex_type": "article",
+      "referenced_works_count": 49,
+      "categories": [
+        "dissent"
+      ],
+      "source_api": "openalex",
+      "search_angles": [
+        "canon",
+        "recent"
+      ],
+      "record_id": "cr_f5ea57ba03184188a485c18a"
+    },
+    {
       "title": "Word frequency effects on recall, recognition, and word fragment completion tests.",
       "authors": [
         "Colin M. MacLeod",
@@ -2240,29 +2554,6 @@
         "W1980554723"
       ],
       "record_id": "cr_52fb6d6495134ba54428e655"
-    },
-    {
-      "title": "Effects of Emotion on Memory Specificity in Young and Older Adults",
-      "authors": [
-        "Elizabeth A. Kensinger",
-        "Rachel J. Garoff-Eaton",
-        "Daniel L. Schacter"
-      ],
-      "year": 2007,
-      "venue": "The Journals of Gerontology Series B",
-      "doi": "10.1093/geronb/62.4.p208",
-      "citations": 162,
-      "abstract": "To examine how emotional content affects the amount of visual detail remembered, we had young and older adults study neutral, negative, and positive objects. At retrieval, they distinguished same (identical) from similar (same verbal label, different visual details) and new (nonstudied) objects. A same response to a same item indicated memory for visual details (specific recognition), whereas a same or similar response to a same or similar item signified memory for the general sort of object (general recognition). Both age groups showed enhanced specific recognition for negative (not positive) objects. Young adults' general recognition advantage also was restricted to negative objects, whereas older adults showed enhanced general recognition for positive and negative objects. Negative (not positive) content enhanced the visual specificity of memory in both ages, but positive content conferred a general memory advantage only for older adults.",
-      "openalex_id": "W2132332338",
-      "openalex_type": "article",
-      "referenced_works_count": 52,
-      "categories": [],
-      "source_api": "openalex",
-      "search_angles": [
-        "canon",
-        "recent"
-      ],
-      "record_id": "cr_609259dbf61c1138e49534fc"
     },
     {
       "title": "Evidence for impaired encoding and retrieval memory profiles in Parkinson disease.",
@@ -2289,31 +2580,29 @@
       "record_id": "cr_f6f5c77e232df44ab3df7948"
     },
     {
-      "title": "Top-Down and Bottom-Up Attention to Memory Are Dissociated in Posterior Parietal Cortex: Neuroimaging and Neuropsychological Evidence",
+      "title": "Recognition and recall in amnesics.",
       "authors": [
-        "Elisa Ciaramelli",
-        "Cheryl L. Grady",
-        "Brian Levine",
-        "Jon Erik Ween",
-        "Morris Moscovitch"
+        "William C. Hirst",
+        "Marcia K. Johnson",
+        "Jung K. Kim",
+        "Elizabeth A. Phelps",
+        "Gail L. Risse",
+        "Bruce T. Volpe"
       ],
-      "year": 2010,
-      "venue": "Journal of Neuroscience",
-      "doi": "10.1523/jneurosci.1209-09.2010",
-      "citations": 151,
-      "abstract": "Posterior parietal cortex is active during episodic memory retrieval, yet its role remains unclear. According to a recent proposal, dorsal parietal cortex (DPC) allocates top-down attention to memory retrieval, whereas ventral parietal cortex (VPC) mediates the bottom-up attentional capture by retrieved contents, i.e., the Attention-to-Memory (AtoM) hypothesis. Here, for the first time, functional magnetic resonance imaging (fMRI) and lesion techniques were combined in a single study to test the role of parietal cortex in episodic retrieval. Participants studied word pairs and then detected studied (target) words among new words. In some conditions, a studied word cued the upcoming target word, facilitating recognition performance. In line with the AtoM hypothesis, left DPC was engaged when participants searched for/anticipated memory targets upon presentation of relevant memory cues and predicted the ensuing behavioral advantage. In contrast, left VPC predicted efficacy and speed of target detection on noncued trials and was largest for memory targets that were invalidly cued. Consistent with fMRI evidence, patients with lesions in DPC did not benefit from memory cueing, whereas patients with lesions in VPC had problems recognizing unexpected memory targets. These results support the AtoM hypothesis that DPC and VPC mediate top-down and bottom-up attention to memory retrieval, respectively.",
-      "openalex_id": "W2036856286",
+      "year": 1986,
+      "venue": "Journal of Experimental Psychology Learning Memory and Cognition",
+      "doi": "10.1037/0278-7393.12.3.445",
+      "citations": 156,
+      "abstract": "Although there is considerable agreement that performance in direct memory tasks (e.g., recall, recognition) is more disrupted by amnesia than performance in indirect memory tasks (e.g., mirror reading, word completion), one may be able to further circumscribe the deficit within the domain of direct memory tasks. The present article explores whether recall is disproportionately disrupted by amnesia compared to recognition. If amnesia affects memory uniformly across different direct memory measures, recall of normal controls should not differ from the recall of amnesics when recognition scores of these two groups are equated. On the other hand, if recall is disproportionately disrupted, normal recall should be superior to amnesic recall even when recognition is equated. The present study equated amnesic recognition with that of controls by providing amnesics with 8 s of study time and normal subjects with 0.5 s. Amnesics with Korsakoff's syndrome, amnesics with other etiologies, and appropriate controls were examined. Normal recall was superior to amnesic recall even when no differences were found in recognition. The results further specify the selective nature of amnesia.",
+      "openalex_id": "W1991949457",
       "openalex_type": "article",
-      "referenced_works_count": 54,
-      "categories": [
-        "dissent"
+      "referenced_works_count": 48,
+      "categories": [],
+      "source_api": "snowball",
+      "snowball_from": [
+        "W1635562193"
       ],
-      "source_api": "openalex",
-      "search_angles": [
-        "canon",
-        "recent"
-      ],
-      "record_id": "cr_f5ea57ba03184188a485c18a"
+      "record_id": "cr_f31a45fa7a6ccc017265ce4f"
     },
     {
       "title": "Retrieval processes in recognition and cued recall.",
@@ -2335,6 +2624,73 @@
         "W2526861931"
       ],
       "record_id": "cr_123baefe5bffaa8130c068e4"
+    },
+    {
+      "title": "On the Encoding of Stereotype-Relevant Information Under Cognitive Load",
+      "authors": [
+        "Jeffrey W. Sherman",
+        "Leigh A. Frost"
+      ],
+      "year": 2000,
+      "venue": "Personality and Social Psychology Bulletin",
+      "doi": "10.1177/0146167200261003",
+      "citations": 149,
+      "abstract": "This research compared free recall and recognition memory for stereotype-consistent and stereotype-inconsistent information as a function of attentional capacity during encoding. Whereas recall was better for consistent information under conditions of limited capacity, recognition accuracy favored inconsistent information in the same conditions. Contrary to previous theorizations, these data demonstrate that stereotype-inconsistent information is encoded more thoroughly and represented more accurately in memory than stereotype-consistent information when resources are depleted. The recall advantage for consistent information appears to be due to retrieval advantages rather than more thorough encoding or representation. Implications of these findings for models of stereotype efficiency are discussed.",
+      "openalex_id": "W1964076095",
+      "openalex_type": "article",
+      "referenced_works_count": 47,
+      "categories": [
+        "dissent"
+      ],
+      "source_api": "openalex",
+      "search_angles": [
+        "canon",
+        "recent"
+      ],
+      "record_id": "cr_7173d2da9bd0570eda193461"
+    },
+    {
+      "title": "The memory that's right and the memory that's left: Event-related potentials reveal hemispheric asymmetries in the encoding and retention of verbal information",
+      "authors": [
+        "Karen M. Evans",
+        "Kara D. Federmeier"
+      ],
+      "year": 2007,
+      "venue": "Neuropsychologia",
+      "doi": "10.1016/j.neuropsychologia.2006.12.014",
+      "citations": 147,
+      "abstract": null,
+      "openalex_id": "W2087666402",
+      "openalex_type": "article",
+      "referenced_works_count": 76,
+      "categories": [],
+      "source_api": "openalex",
+      "search_angles": [
+        "canon",
+        "recent"
+      ],
+      "record_id": "cr_b4727717909c79294495be21"
+    },
+    {
+      "title": "Word frequency effects in associative and item recognition",
+      "authors": [
+        "Steven E. Clark"
+      ],
+      "year": 1992,
+      "venue": "Memory & Cognition",
+      "doi": "10.3758/bf03199660",
+      "citations": 145,
+      "abstract": null,
+      "openalex_id": "W2029018434",
+      "openalex_type": "article",
+      "referenced_works_count": 37,
+      "categories": [],
+      "source_api": "openalex",
+      "search_angles": [
+        "canon",
+        "recent"
+      ],
+      "record_id": "cr_3b6a25ee2656a58dce16230c"
     },
     {
       "title": "New evidence on the suggestibility of memory: The role of retrieval-induced forgetting in misinformation effects.",
@@ -2389,62 +2745,42 @@
       "record_id": "cr_06af750d1184d243479ba209"
     },
     {
-      "title": "Word frequency effects in associative and item recognition",
+      "title": "Are Faces Special in Alzheimer's Disease? Cognitive Conceptualisation, Neural Correlates, and Diagnostic Relevance of Impaired Memory for Faces and Names",
       "authors": [
-        "Steven E. Clark"
-      ],
-      "year": 1992,
-      "venue": "Memory & Cognition",
-      "doi": "10.3758/bf03199660",
-      "citations": 135,
-      "abstract": null,
-      "openalex_id": "W2029018434",
-      "openalex_type": "article",
-      "referenced_works_count": 46,
-      "categories": [],
-      "source_api": "openalex",
-      "search_angles": [
-        "canon",
-        "recent"
-      ],
-      "record_id": "cr_3b6a25ee2656a58dce16230c"
-    },
-    {
-      "title": "The memory that's right and the memory that's left: Event-related potentials reveal hemispheric asymmetries in the encoding and retention of verbal information",
-      "authors": [
-        "Karen M. Evans",
-        "Kara D. Federmeier"
+        "Katja Werheid",
+        "Linda Clare"
       ],
       "year": 2007,
-      "venue": "Neuropsychologia",
-      "doi": "10.1016/j.neuropsychologia.2006.12.014",
-      "citations": 130,
+      "venue": "Cortex",
+      "doi": "10.1016/s0010-9452(08)70689-0",
+      "citations": 134,
       "abstract": null,
-      "openalex_id": "W2087666402",
-      "openalex_type": "article",
-      "referenced_works_count": 83,
-      "categories": [],
+      "openalex_id": "W2020850331",
+      "openalex_type": "review",
+      "referenced_works_count": 85,
+      "categories": [
+        "meta-analysis"
+      ],
       "source_api": "openalex",
       "search_angles": [
         "canon",
         "recent"
       ],
-      "record_id": "cr_b4727717909c79294495be21"
+      "record_id": "cr_2d505819149201f3832e8d87"
     },
     {
-      "title": "On the Encoding of Stereotype-Relevant Information Under Cognitive Load",
+      "title": "Levels of processing: A critique",
       "authors": [
-        "Jeffrey W. Sherman",
-        "Leigh A. Frost"
+        "Michael W. Eysenck"
       ],
-      "year": 2000,
-      "venue": "Personality and Social Psychology Bulletin",
-      "doi": "10.1177/0146167200261003",
-      "citations": 129,
-      "abstract": "This research compared free recall and recognition memory for stereotype-consistent and stereotype-inconsistent information as a function of attentional capacity during encoding. Whereas recall was better for consistent information under conditions of limited capacity, recognition accuracy favored inconsistent information in the same conditions. Contrary to previous theorizations, these data demonstrate that stereotype-inconsistent information is encoded more thoroughly and represented more accurately in memory than stereotype-consistent information when resources are depleted. The recall advantage for consistent information appears to be due to retrieval advantages rather than more thorough encoding or representation. Implications of these findings for models of stereotype efficiency are discussed.",
-      "openalex_id": "W1964076095",
+      "year": 1978,
+      "venue": "British Journal of Psychology",
+      "doi": "10.1111/j.2044-8295.1978.tb01643.x",
+      "citations": 134,
+      "abstract": "The theoretical approach to problems of memory proposed by Craik & Lockhart (1972) is evaluated critically. Their conceptual framework has the advantage of directing attention to mental events and processes, but there are several difficulties. They suggested that retentivity is a function of the depth and spread of processing, but there are no suitable criteria available for indexing either the depth or the spread of encoding. Furthermore, encoding depth and spread appear to affect the retrieval component of recall, but are largely irrelevant to the determination of retrieval strategies and to the decision component involved in recall and in recognition.",
+      "openalex_id": "W2136299847",
       "openalex_type": "article",
-      "referenced_works_count": 56,
+      "referenced_works_count": 0,
       "categories": [
         "dissent"
       ],
@@ -2453,7 +2789,7 @@
         "canon",
         "recent"
       ],
-      "record_id": "cr_7173d2da9bd0570eda193461"
+      "record_id": "cr_0df5abab984b867e09c885e0"
     },
     {
       "title": "Comparing Memory for Handwriting versus Typing",
@@ -2526,30 +2862,6 @@
       "record_id": "cr_fd49f6c03cb7b678905f04be"
     },
     {
-      "title": "Are Faces Special in Alzheimer's Disease? Cognitive Conceptualisation, Neural Correlates, and Diagnostic Relevance of Impaired Memory for Faces and Names",
-      "authors": [
-        "Katja Werheid",
-        "Linda Clare"
-      ],
-      "year": 2007,
-      "venue": "Cortex",
-      "doi": "10.1016/s0010-9452(08)70689-0",
-      "citations": 119,
-      "abstract": null,
-      "openalex_id": "W2020850331",
-      "openalex_type": "review",
-      "referenced_works_count": 94,
-      "categories": [
-        "meta-analysis"
-      ],
-      "source_api": "openalex",
-      "search_angles": [
-        "canon",
-        "recent"
-      ],
-      "record_id": "cr_2d505819149201f3832e8d87"
-    },
-    {
       "title": "Recall and recognition of brand names: A comparison of word and nonword name types",
       "authors": [
         "Dawn B. Lerman",
@@ -2592,6 +2904,32 @@
         "W2178637311"
       ],
       "record_id": "cr_758a97673042e31653390bed"
+    },
+    {
+      "title": "Unilateral brief-pulse electroconvulsive therapy and cognition: Effects of electrode placement, stimulus dosage and time",
+      "authors": [
+        "Maria Semkovska",
+        "Deborah Keane",
+        "Oyemi Babalola",
+        "Declan M. McLoughlin"
+      ],
+      "year": 2010,
+      "venue": "Journal of Psychiatric Research",
+      "doi": "10.1016/j.jpsychires.2010.11.001",
+      "citations": 115,
+      "abstract": null,
+      "openalex_id": "W2066284019",
+      "openalex_type": "review",
+      "referenced_works_count": 32,
+      "categories": [
+        "meta-analysis"
+      ],
+      "source_api": "openalex",
+      "search_angles": [
+        "canon",
+        "recent"
+      ],
+      "record_id": "cr_49e50e7cf417c62f6a01b697"
     },
     {
       "title": "25th Annual Computational Neuroscience Meeting: CNS-2016",
@@ -2708,58 +3046,82 @@
       "categories": [],
       "source_api": "openalex",
       "search_angles": [
+        "canon",
         "replication"
       ],
       "record_id": "cr_9510843812c615d725c7bca8"
     },
     {
-      "title": "Unilateral brief-pulse electroconvulsive therapy and cognition: Effects of electrode placement, stimulus dosage and time",
+      "title": "Investigating the functional interaction between semantic and episodic memory: Convergent behavioral and electrophysiological evidence for the role of familiarity",
       "authors": [
-        "Maria Semkovska",
-        "Deborah Keane",
-        "Oyemi Babalola",
-        "Declan M. McLoughlin"
+        "Andrea Greve",
+        "Mark C. W. van Rossum",
+        "David Ian Donaldson"
       ],
-      "year": 2010,
-      "venue": "Journal of Psychiatric Research",
-      "doi": "10.1016/j.jpsychires.2010.11.001",
-      "citations": 107,
+      "year": 2006,
+      "venue": "NeuroImage",
+      "doi": "10.1016/j.neuroimage.2006.07.043",
+      "citations": 112,
       "abstract": null,
-      "openalex_id": "W2066284019",
-      "openalex_type": "review",
-      "referenced_works_count": 36,
-      "categories": [
-        "meta-analysis"
-      ],
+      "openalex_id": "W2117970301",
+      "openalex_type": "article",
+      "referenced_works_count": 52,
+      "categories": [],
       "source_api": "openalex",
       "search_angles": [
         "canon",
         "recent"
       ],
-      "record_id": "cr_49e50e7cf417c62f6a01b697"
+      "record_id": "cr_a3b3e2fea51588baed809d58"
     },
     {
-      "title": "Levels of processing: A critique",
+      "title": "The low-frequency encoding disadvantage: Word frequency affects processing demands.",
       "authors": [
-        "Michael W. Eysenck"
+        "Rachel A. Diana",
+        "Lynne M. Reder"
       ],
-      "year": 1978,
-      "venue": "British Journal of Psychology",
-      "doi": "10.1111/j.2044-8295.1978.tb01643.x",
-      "citations": 105,
-      "abstract": "The theoretical approach to problems of memory proposed by Craik & Lockhart (1972) is evaluated critically. Their conceptual framework has the advantage of directing attention to mental events and processes, but there are several difficulties. They suggested that retentivity is a function of the depth and spread of processing, but there are no suitable criteria available for indexing either the depth or the spread of encoding. Furthermore, encoding depth and spread appear to affect the retrieval component of recall, but are largely irrelevant to the determination of retrieval strategies and to the decision component involved in recall and in recognition.",
-      "openalex_id": "W2136299847",
+      "year": 2006,
+      "venue": "Journal of Experimental Psychology Learning Memory and Cognition",
+      "doi": "10.1037/0278-7393.32.4.805",
+      "citations": 109,
+      "abstract": "Low-frequency words produce more hits and fewer false alarms than high-frequency words in a recognition task. The low-frequency hit rate advantage has sometimes been attributed to processes that operate during the recognition test (e.g., L. M. Reder et al., 2000). When tasks other than recognition, such as recall, cued recall, or associative recognition, are used, the effects seem to contradict a low-frequency advantage in memory. Four experiments are presented to support the claim that in addition to the advantage of low-frequency words at retrieval, there is a low-frequency disadvantage during encoding. That is, low-frequency words require more processing resources to be encoded episodically than high-frequency words. Under encoding conditions in which processing resources are limited, low-frequency words show a larger decrement in recognition than high-frequency words. Also, studying items (pictures and words of varying frequencies) along with low-frequency words reduces performance for those stimuli.",
+      "openalex_id": "W2074064718",
       "openalex_type": "article",
-      "referenced_works_count": 0,
+      "referenced_works_count": 48,
+      "categories": [],
+      "source_api": "openalex",
+      "search_angles": [
+        "canon",
+        "recent"
+      ],
+      "record_id": "cr_c536ccdcde6a02a969056e78"
+    },
+    {
+      "title": "B‐CELL LYMPHOMA OF MALT TYPE: A REVIEW WITH SPECIAL EMPHASIS ON DIAGNOSTIC AND MANAGEMENT PROBLEMS OF LOW‐GRADE GASTRIC TUMOURS",
+      "authors": [
+        "Emanuele Zucca",
+        "Enrico Roggero",
+        "Stefano Aldo Pileri"
+      ],
+      "year": 1998,
+      "venue": "British Journal of Haematology",
+      "doi": "10.1046/j.1365-2141.1998.00513.x",
+      "citations": 104,
+      "abstract": "The concept of mucosa-associated lymphoid tissue (MALT) has progressively developed over the past 10 years with respect to the lymphoid component observed in various organs that do not correspond to peripheral sites of the immune system ( 49, 50; 46; 43). Two types of MALT tissue can be identified ( 42; 73), the 'native' type which consists of the lymphoid tissue physiologically present in the gut, and the 'acquired' MALT type which develops after phlogistic events in response to either infectious conditions such as Helicobacter pylori gastritis in the stomach, or autoimmune processes like Hashimoto's thyroiditis and myo-epithelial sialadenitis (MESA), usually due to Sjogren's syndrome. In the context of these prolonged lymphoid reactive proliferations a pathological clone can progressively replace the normal lymphoid population, giving rise to a malignant lymphoma of MALT type. Low-grade MALT lymphoma was initially interpreted as a form of follicular centre cell lymphoma but is now considered a separate entity originating from the marginal-zone B cells, distinct from other low-grade lymphomas ( 33; 43). MALT lymphoma has come to be widely accepted as a distinct entity within the group of extra-nodal non-Hodgkin's lymphomas, challenging the previous concept of it as a pseudolymphoma, and has been included in the Revised European–American Classification of Lymphoid neoplasms (R.E.A.L. classification) as a distinct subtype, the extranodal marginal-zone B-cell lymphomas ( 33; 73). In fact, monoclonality is usually demonstrable ( 93; 20; 67) and, moreover, non-random chromosomal abnormalities can be detected ( 98, 95; 34; 92; 19; 5), as well as a possible histologic transformation into a high-grade lymphoma ( 66), contributing to its definition as a malignant entity. Moreover, MALT lymphomas can disseminate to the regional lymph nodes and sometimes to the bone marrow. The MALT lymphoma concept, as it has come to be known, has grown to include a number of low-grade extranodal B-cell lymphomas which share similar clinical, pathological and molecular features. Gastric MALT lymphoma is the most common and the most frequently studied and can be taken as representative of the group as a whole. The clinicopathological features of gastric lymphomas appear to be more closely related to the structure and function of MALT than of peripheral lymph nodes. In the gastrointestinal tract MALT consists of four components, the organized mucosal lymphoid nodules (distributed throughout the small intestine, the appendix, and the colorectum, and concentrated in the terminal ileum to form the Peyer's patches), the lamina propria, the intra-epithelial lymphocytes which may be involved in antigen recognition, and the mesenteric lymph nodes ( 44). In contrast to peripheral lymph nodes, which are adapted to dealing with antigens carried from afferent lymphatics, the lymphoid tissue of the gut and other mucosae appears to have evolved to protect mucosal tissue which is directly in contact with antigens in the external environment, thereby suggesting that the mucosae could be considered a common mucosal immune system ( 62). Following antigenic stimulation MALT B cells may leave the mucosa via efferent lymphatics, pass through the mesenteric lymph nodes into the thoracic duct and enter the circulation. These B cells possess specific homing receptors that recognize site-specific addressins on the endothelium that mediate preferential 'home back' to the gut mucosa as plasma cells or memory B cells ( 2). A preferential expression of the mucosal homing receptor integrin α4β7 was recently demonstrated in gastrointestinal lymphomas ( 23). The lymphocytes' 'homing' mechanism is still incompletely understood ( 6) but it could be relevant for clarifying the behaviour of B-cell lymphomas of MALT type which tend to remain localized in the mucosal sites ( 47; 23). Paradoxically, MALT lymphoma usually arises as a consequence of a pre-existing disorder in sites such as the stomach, salivary gland, and thyroid where MALT is not normally present. This is well illustrated by MALT lymphomas of the salivary gland and thyroid which arise in the context of MESA and Hashimoto's thyroiditis, respectively ( 41; 40). The onset of MALT lymphomas in the stomach is preceded by the acquisition of MALT as a result of Helicobacter pylori infection. The micro-organism can be found in the gastric mucosa in nearly all instances, with several lines of evidence suggesting a link between H. pylori chronic gastritis and MALT lymphoma of the stomach. A close association has been reported in epidemiological studies ( 96; 22; 69). In vitro experiments have also demonstrated that the tumour cells of B-cell low-grade gastric MALT lymphoma proliferate in strain-specific response to H. pylori, and that this response is dependent on T-cell-specific activation by H. pylori ( 38, 39). Moreover, regression of gastric MALT lymphoma after antibiotic eradication of H. pylori has been reported in more than half of the treated patients ( 93; 80; 1; 65). This close association of H. pylori with gastric MALT lymphoma has led to the hypothesis that the micro-organism may provide the antigenic stimulus for sustaining the growth of the lymphoma in the stomach ( 42; 47; 104; 10). Furthermore, chronic gastritis specimens taken several years before the development of a MALT lymphoma have recently been shown to contain the B-cell clone which will become predominant in the transformation to malignant lymphoma, demonstrating the clonal progression from H. pylori gastritis to MALT lymphoma ( 101). There are, however, rare cases in which H. pylori infection is not demonstrable, and it has been speculated that other infectious agents and environmental factors might have a pathogenetic role ( 28; 57; 99). The histological features of low-grade B-cell lymphomas of MALT type are similar regardless of site of origin and simulate those of MALT as exemplified by Peyer's patches. They have been best characterized in gastric lymphomas, since the stomach is by far the most common site. The pivotal feature of low-grade MALT lymphoma is the presence of a variable number of lymphoepithelial lesions that can be defined as unequivocal invasion and partial destruction of gastric glands or crypts by aggregates of tumour cells (Fig 1). Some of the epithelial cells may take on the appearance of oncocytes or of signet-ring cells ( 13; 68; 100). Lymphoepithelial lesions are of striking relevance for the diagnosis of low-grade gastric MALT lymphoma; however, they can sometimes be seen in the context of florid chronic gastritis and can also be present in other sites of both native and acquired MALT ( 45; 12). 0). The tumour's cells are usually small-to-medium-sized lymphocytes with moderately abundant cytoplasm and irregularly shaped nuclei resembling those of follicle-centre centrocytes and have been designated centrocyte-like (CCL) cells ( 46; 45). However, the morphologic pattern of the neoplastic cells covers a quite large spectrum: resemblance to centrocytes is the general rule but some are similar to the so-called monocytoid cells (abundant pale cytoplasm and well-defined cell borders) or to small lymphocytes, sometimes with lymphoplasmacytic features. Any of these cytological aspects can predominate or they can coexist to various degrees in the same case. Scattered transformed blasts can also be found. Some degree of plasma cell differentiation is often present; the plasma cells in certain cases are so conspicuous as to suggest a diagnosis of extramedullary plasmacytoma ( 45). Plasma cells often present varying degrees of atypia, Dutcher bodies or other intracellular inclusions ( 45). The lymphoma cells diffusely infiltrate in lamina propria and grow around reactive follicles. The complex interaction between the CCL cells and the reactive B-cell follicles is known as follicular colonization and can show several patterns ( 13; 48). The pre-existing germinal centres are selectively overrun and sometimes extensively replaced by the neoplastic cells that often undergo striking plasma cell differentiation after follicle invasion. In other cases the CCL cells within the follicles undergo prominent blast transformation. These aspects of follicular invasion may in some cases closely correspond to those observed in follicular lymphomas. Follicular colonization also represents a common pattern of lymph node involvement by low-grade B-cell MALT lymphoma, and the differentiation from follicular lymphoma is even more difficult in the lymph nodes. In cases in which CCL cells have a prominent monocytoid appearance the histologic pattern of lymph node involvement can be indistinguishable from that of primary nodal marginal-zone (monocytoid) B-cell lymphoma ( 42). It should be reiterated that, unlike most low-grade B-cell lymphomas of peripheral lymph nodes, MALT lymphomas are usually localized. Bone marrow involvement, which is very rare, occurs only late in the course of the disease. We recently reviewed a series of 93 patients with low-grade gastric MALT lymphoma ( 75). Eighty-two (88%) of them had stage I disease and four (4%) stage II1 (enlarged paragastric lymph nodes); seven patients (7.5%) had stage IV disease because of bone marrow involvement, but presented with symptoms due to the gastric localization. Analogous to gastric carcinoma, the depth of infiltration of the gastric wall has been reported to be strongly associated with spread to the regional lymph nodes, and it has therefore been recommended that the depth of infiltration be included in pathology reports concerning primary gastric lymphoma of the MALT ( 27). A recent report indicates that endoscopic ultrasound may be useful to evaluate the depth of infiltration and to distinguish benign lymphoid aggregate from lymphoma ( 70). Within the stomach the low-grade MALT lymphoma is often multifocal ( 94). Small lymphoma foci can be present at sites distant from the main tumour and may sometimes consist of only single follicles surrounded by an enlarged marginal zone of CCL cells. The presence of such microscopic lymphoma foci explains the frequent report of relapses in the gastric stump after surgical excision. In the above-mentioned series ( 75) multicentricity was found in one-third of the cases. In three cases MALT lymphoma first presented in the gastric stump after a Billroth II resection for peptic ulcer, and in a fourth it relapsed in the gastric remnant after partial gastrectomy performed as the sole treatment for the low-grade MALT lymphoma. Moreover, there is some evidence that MALT lymphomas sometimes involve multiple mucosal sites. Some cases have been identified with simultaneous gastric and intestinal involvement; thyroid and salivary glands MALT lymphomas may also disseminate to the gastrointestinal tract ( 26; 21; 45). It has been postulated that this finding may be due to preserved homing properties similar to those of the normal B cell of the MALT ( 47). Although diagnosis of low-grade B-cell MALT lymphomas in gastric biopsies is usually straightforward, early or borderline cases can be confused with H. pylori related follicular gastritis. In certain cases the distinction on purely morphologic grounds can be very difficult. In the older literature the presence of reactive lymphoid follicles was often regarded as indicative of a benign process, but in fact this is not the case: reactive follicles are almost always present in low-grade MALT lymphoma. Certain parameters have been reported as very useful for the diagnosis of low-grade lymphoma on a gastric biopsy specimen: prominent lymphoepithelial lesions, moderate cytologic atypia of neoplastic lymphocytes, and plasma cells with Dutcher bodies. However, none of these criteria can be found in up to a third of cases and their absence does not exclude the diagnosis of lymphoma ( 105). A scoring system has therefore been devised to enhance diagnostic confidence ( 93). Score 0 defines the histologic pattern of the normal gastric mucosa; score 1 describes a chronic active gastritis with small clusters of lymphocytes in lamina propria, without lymphoid follicles and without lymphoepithelial lesion; score 2, a chronic active gastritis with prominent lymphoid follicles and surrounding mantle zone and plasma cells without lymphoepithelial lesion; score 3, a probably reactive lymphoid infiltrate, with lymphoid follicles surrounded by small lymphocytes that infiltrate diffusely in lamina propria and occasionally into epithelium; score 4, a suspicious, probably neoplastic, lymphoid infiltrate composed by lymphoid follicles surrounded by centrocyte-like cells that penetrate diffusely in lamina propria and into epithelium in small groups; score 5 represents the typical low-grade MALT lymphoma with dense diffuse infiltrate of centrocyte-like cells in lamina propria and prominent lymphoepithelial lesion. From the viewpoint of the histological diagnosis the greatest difficulty resides in evaluating those suspicious lymphoid infiltrates scored as grades 3–4. In the past, since the consequence of a lymphoma diagnosis was a gastrectomy, pathologists may have been more cautious than they are now in defining any worrisome lymphoid infiltrate as a lymphoma. The incidence of gastric lymphoma appears to have risen in recent years ( 85) and this might be partially due to the inclusion of cases that in the past would have been misinterpreted as 'pseudolymphomas'. Immunohistochemistry studies can therefore be relevant in many aspects. There is an almost complete homology between the CCL cells and the marginal-zone B cell (of spleen, Peyer's patches and lymph node) phenotype, with typical positivity for surface immunoglobulins and pan-B antigens (CD19, CD20 and CD79a) and a lack of CD5, CD10 and CD23 expression; BCL-2 expression is also usually demonstrable ( 42; 45; A of surface immunoglobulins with antigen may be for between a suspicious reactive lymphoid infiltrate and a MALT lymphoma in the cases where the morphologic pattern is In fact, CCL cells and to a cytoplasm immunoglobulins in most in a and very are usually which show of a of or strongly the diagnosis of B-cell lymphoma. with the B-cell CD20 may distinguish CCL cells from plasma cells and to lymphoepithelial These can be with to (Fig 2). The degree and of the component can be with a of cells are sometimes within the neoplastic B cells in low-grade MALT lymphomas, the of to the tumour growth (Fig on the this infiltrate is not in the high-grade lesions ( 39). Low-grade MALT lymphoma of the stomach. cells, with the are within the neoplastic B-cell growth and acquired MALT usually present in the gut primary and follicles surrounded by very B cells, and therefore any diffuse dense B-cell infiltrate with a cells is an of which the presence of a with the CD5, and CD23 can be useful for diagnosis from mantle cell lymphoma and and from small and usually CCL cells of MALT lymphoma are always and usually and ( for for and for BCL-2 and may to the of reactive follicles cytologic features can be sometimes interpreted as an of high-grade and with CD10 also to distinguish follicular colonization from the very rare extranodal follicular lymphomas ( with H. pylori associated antigens may be useful in the of to eradication since antibiotic treatment the micro-organism can often a appearance ( studies can the diagnosis ( as will be this type of is not always lymphoma, with or without a low-grade MALT lymphoma is a distinct disease with clinicopathological features and a than that of low-grade MALT lymphomas ( of high-grade MALT lymphomas is often a small component of low-grade MALT lymphoma can be identified in a of high-grade lymphomas ( and and foci or high-grade lymphoma can be seen in low-grade MALT lymphoma, suggesting from to the to other low-grade lymphomas ( The and of histologic transformation of MALT lymphomas are Scattered blasts transformed can usually be in low-grade MALT lymphoma. There is therefore a with the definition of high-grade MALT lymphoma which is related to the of transformed as there has been The number of large cells may in and the has not been the high-grade form represents only a small of gastric lymphomas as from It has been that the presence of clusters or of large cells may the of and can be as the for the transformation into a high-grade MALT lymphoma ( 12). transformation into a high-grade MALT lymphoma, the lymphoid follicles can be and the number of lymphoepithelial lesions A clinicopathological on a series of patients with primary gastric lymphoma ( that the presence of of within a low-grade does not the pattern patients are treated with or a of the However, in a very recent ( the presence of a component at diagnosis was associated with a in patients with gastrointestinal MALT lymphoma but not in those with MALT lymphoma in sites. In recent ( the presence of a diffusely number of blasts was also found to be of a in gastric lymphoma MALT lymphoma of the stomach. The neoplastic consists of large Low-grade component found at some from the high-grade lymphoma in the same A is by the diffuse lymphomas in which low-grade MALT component can be These be considered as primary gastric high-grade lymphomas this group should be as MALT lymphoma it is many are of MALT origin and many the nodal type. some of these lymphomas are almost transformed low-grade MALT lymphomas. It has been demonstrated that high-grade gastric lymphomas may at in certain cases clonal from a low-grade MALT lymphoma and that nodal disease may be a in the progression of a low-grade gastric MALT lymphoma ( 13; The hypothesis of a clonal from a pre-existing low-grade is strongly by the epidemiological of found that H. pylori infection the growth of low-grade MALT lymphoma and is also strongly associated with the development of high-grade gastric lymphomas that therefore appear to a histologic progression from a previous low-grade MALT lymphoma. Moreover, the for large B-cell lymphomas of the stomach than in nodal lymphomas with ( and they might be as by some studies of involvement ( However, the histological and features and the behaviour of both primary and from low-grade MALT high-grade gastric lymphomas appear to be similar ( 45). it does not at for the to them as separate This distinction is almost a low-grade component is but it in be in since this might to a of the behaviour of high-grade MALT lymphomas. a for the of MALT lymphomas is the pathological of a gastric biopsy in which it is sometimes difficult to between phlogistic infiltrates and low-grade lymphomas. This is in the histological score for the of gastric MALT lymphoma biopsies ( which that there is a of lesions from H. pylori associated gastritis to low-grade MALT lymphoma. lymphoma represents a clonal of cells that have acquired certain possible diagnostic can come from the finding of a B-cell ( 20; 93). Immunohistochemistry and of MALT lymphomas the or have clonal of the In fact B cells their to become and this is in cell ( This can be detected with but the a large of from or tissue and is not very this a that can be directly on the from the pathological has been developed ( now the of a B-cell for the diagnosis of low-grade MALT lymphoma in cases or for histological However, there are in which clonal B-cell that do not like lymphomas are In fact, in the normal immune response of B or a malignant process, can be sometimes observed antigenic this may be a a very such as is for monoclonality does not always and does not have for treatment some lesions have a clonal that to normal of growth and differentiation ( The between chronic and certain lymphoid neoplasms is but is well illustrated by a number of mucosa-associated with MESA and have an of lymphoma over that of the normal ( and or appear to be a common finding in MESA ( Analogous reported in Hashimoto's thyroiditis ( and they might be useful for a of patients with a for development of MALT lymphoma, but always be taken as evidence of an neoplastic lesion. to that reported in and in Hashimoto's thyroiditis, it has recently been shown that monoclonality was present in of patients with H. pylori associated chronic gastritis ( and none developed a lymphoma a of ( is the very recent report that it to take to gastritis a than to gastritis ( Moreover, it has recently been shown that monoclonality in some cases can for several after antibiotic treatment and the of MALT lymphoma ( Furthermore, a number of may be due to the than complete of the to the of on the biopsy or to the of monoclonality by may the diagnosis of B-cell lymphoma, its absence does not exclude the presence of a clonal neoplastic are common and could be due to the presence of a benign population, to a very number of B cells in the or to In can sometimes that a is in fact the of a B-cell The of in the absence of histological evidence of lymphoma is still so of the molecular always be in the context of the histological histological is since the and symptoms of low-grade gastric MALT lymphomas are and a benign endoscopic pattern is very often present ( of the by tumour B cells from patients with gastric MALT lymphoma with a and a pattern which that the tumour cell was through its antigen receptor in germinal In of the have been seen in some cases of low-grade lymphoma, suggesting that tumour clonal to be dependent on antigen ( evidence for was recently shown by a of the third of the in MALT lymphoma that the pattern of of the of the is often with frequent of ( In fact as well as have postulated to be for the of and ( in patients reported in the at the in the the almost suggesting the presence of common antigens ( studies of gastric MALT lymphoma present and only a cases have been The most frequent appears to be the which has been reported to be in of both low-grade and high-grade MALT lymphomas ( of and have also been The chromosomal in a cases and, more have been observed and also as in the of MALT lymphomas ( 34; The of low-grade MALT lymphoma of the stomach also to be by the lack of which mantle cell and follicular lymphomas, respectively ( of is usually not detected in MALT lymphoma, in this have been found in of cases and could be related to the development of early MALT lymphoma lesions ( In nodal lymphomas is usually in lymphoma and has been associated with the from to high-grade lymphoma ( it might therefore be postulated that the pattern of can be in MALT lymphomas and nodal lymphomas ( is a recently defined of by a in the which is by in and of the In contrast to other types of non-Hodgkin's lymphoma where ( the appears to be a common feature of MALT lymphomas, detected in of cases ( In MALT lymphoma occurs throughout the of the lymphoma since it can sometimes be found also in reactive lymphoid infiltrates to the and may be related to the of such as of the a of in of low-grade and in of high-grade MALT lymphomas. in the shown in of low-grade and of high-grade MALT lymphoma. Moreover, only of low-grade cases and both present in of the high-grade it appears that partial may an role in the development of low-grade MALT lymphoma, complete may be associated with high-grade transformation in at some cases ( This could be the for the incidence of that has been reported in patients with gastric MALT lymphoma in and ( and in other gastric lymphoma series ( at for some tumour has also been reported from H. pylori gastritis to MALT of of the in tumour on has been in cases of from chronic gastritis to low-grade MALT lymphoma and in of between low-grade to high-grade MALT lymphoma; in the of the tumour on was also found in patients with high-grade MALT lymphoma ( However, it is as to these have a role in the The of most of the abnormalities is not known, but it is possible that some can provide a growth to malignant cells. A for the of gastric MALT lymphomas may be that B and lymphocytes are in the gastric mucosa as of the immune response to H. B-cell is to specific activation of reactive cells by H. pylori and It is not the B-cell activation the presence of H. pylori as antigenic or is related to an autoimmune In fact, the tumour B cells often show for and, to from the cells, which is by and interaction ( This by mucosal cells may the of low-grade MALT lymphoma to remain localized and to after H. pylori However, can to a is at which H. pylori growth is and can result in high-grade transformation. However, the mechanism of the from H. pylori infection to low-grade MALT lymphoma is still patients with H. pylori gastritis do not lymphoma. it is widely accepted that factors a pivotal role in gastric the recent in some series of an incidence of B-cell marginal zone lymphomas in ( a possible pathogenetic role for the but this is still a ( Low-grade MALT lymphoma is usually a very often localized for a prolonged with some cases progression for several years with occurs only in a of cases. a may be There is evidence that eradication of H. pylori can be the sole treatment ( 80; 1; 65). In a large series of 93 patients from and and ( 75) with low-grade gastric MALT lymphomas of the stomach, the disease was most often localized in the or multifocal the lymphoma was to the stomach in of cases. The patients treated by or with or all with stage H. pylori as their sole and seven patients any The was in the series as a whole. a of patients have all but of a There was in and between patients In the group eradication of H. pylori was in of patients but of the patients at The main symptoms those of the In with other reports ( the endoscopic usually those of gastritis and or peptic ulcer, the presence of a very regression of the MALT lymphoma was in of patients after H. pylori The to histologic regression was 5 however, in a third of the cases the lymphoma regression after antibiotic a prolonged to of the patients will be since gastric low-grade MALT lymphoma is usually an and treatment for H. pylori will the lymphoma and its is still Some cases have been reported in which tumour was after H. pylori suggesting that some tumour cells can still present and histologic ( the of the disease in most cases a with antibiotic as the sole The of as may or at the for surgical resection in the of and eradication of H. pylori before of of may be in cases with with or infiltration of the gastric but in eradication of H. pylori is also in these cases. with ( and ( have been shown of complete in most cases and can therefore be in patients do not to The for surgical resection should be has been widely in the past with for localized disease. However, may in the gastric the of lymphoepithelial lesions that can be for ( 94). the fact that MALT lymphoma is often a multifocal disease that are not a of is a gastrectomy may of However, this a certain of and may the of It be however, that lymphoma regression may a very prolonged and patients undergo endoscopic that disease a treatment can be for several with of gastric biopsies is sometimes biopsies should be taken to the stomach. the in the scoring system by the of cases in which be on histologic monoclonality of gastric can be as the histological of gastric biopsies by an ( Low-grade MALT lymphomas with high-grade like other low-grade MALT lymphomas treated with or or both ( but their to with has not been the of of the of the variable high-grade component in low-grade gastric MALT lymphomas ( and of the histologic and degree of infiltration ( is a and should be in A to the is the definition of the molecular events for the from H. pylori growth of low-grade MALT lymphoma and of those that can result in the transformation into a high-grade lymphoma. This will in the of the for the of localized high-grade gastric lymphomas a very but evidence that may not be and that most patients can be with a treatment with or without ( The growth of high-grade MALT lymphoma is to be dependent on antigenic however, cases of regression of high-grade lesions after pylori have been reported ( These to be and, in gastric lymphoma with histological features be treated ( However, also in the of high-grade MALT lymphoma, eradication of H. pylori should be to since it can a low-grade component that antigen stimulation can be for tumour ( 1;",
+      "openalex_id": "W2164998655",
+      "openalex_type": "review",
+      "referenced_works_count": 100,
       "categories": [
+        "meta-analysis",
         "dissent"
       ],
       "source_api": "openalex",
       "search_angles": [
         "canon",
-        "recent"
+        "recent",
+        "replication"
       ],
-      "record_id": "cr_0df5abab984b867e09c885e0"
+      "record_id": "cr_3f8c01cfbf7dd6b3dde426a8"
     },
     {
       "title": "The Influence of Long‐term Memory Factors on Immediate Serial Recall: An Item and Order Analysis",
@@ -2783,27 +3145,28 @@
       "record_id": "cr_01bb25e12f1f2c9b8f69e18c"
     },
     {
-      "title": "Investigating the functional interaction between semantic and episodic memory: Convergent behavioral and electrophysiological evidence for the role of familiarity",
+      "title": "Fixation-dependent memory for natural scenes: An experimental test of scanpath theory.",
       "authors": [
-        "Andrea Greve",
-        "Mark C. W. van Rossum",
-        "David Ian Donaldson"
+        "Tom Foulsham",
+        "Alan F. Kingstone"
       ],
-      "year": 2006,
-      "venue": "NeuroImage",
-      "doi": "10.1016/j.neuroimage.2006.07.043",
+      "year": 2013,
+      "venue": "Journal of Experimental Psychology General",
+      "doi": "10.1037/a0028227",
       "citations": 100,
-      "abstract": null,
-      "openalex_id": "W2117970301",
+      "abstract": "Many modern theories propose that perceptual information is represented by the sensorimotor activity elicited by the original stimulus. Scanpath theory (Noton & Stark, 1971) predicts that reinstating a sequence of eye fixations will help an observer recognize a previously seen image. However, the only studies to investigate this are correlational ones based on calculating scanpath similarity. We therefore describe a series of 5 experiments that constrain the fixations during encoding or recognition of images in order to manipulate scanpath similarity. Participants encoded a set of images and later had to recognize those that they had seen. They spontaneously selected regions that they had fixated during encoding (Experiment 1), and this was a predictor of recognition accuracy. Yoking the parts of the image available at recognition to the encoded scanpath led to better memory performance than randomly selected image regions (Experiment 2), and this could not be explained by the spatial distribution of locations (Experiment 3). However, there was no recognition advantage for re-viewing one's own fixations versus someone else's (Experiment 4) or for retaining their serial order (Experiment 5). Therefore, although it is beneficial to look at encoded regions, there is no evidence that scanpaths are stored or that scanpath recapitulation is functional in scene memory. This paradigm provides a controlled way of studying the integration of scene content, spatial structure, and oculomotor signals, with consequences for the perception, representation, and retrieval of visual information.",
+      "openalex_id": "W1991354788",
       "openalex_type": "article",
-      "referenced_works_count": 60,
-      "categories": [],
+      "referenced_works_count": 51,
+      "categories": [
+        "dissent"
+      ],
       "source_api": "openalex",
       "search_angles": [
         "canon",
         "recent"
       ],
-      "record_id": "cr_a3b3e2fea51588baed809d58"
+      "record_id": "cr_a51b8a4715264e8ee2b9a04c"
     },
     {
       "title": "Interactivity and memory: Information processing of interactive versus non-interactive content",
@@ -2827,31 +3190,48 @@
       "record_id": "cr_abc7841da2629f074067f97f"
     },
     {
-      "title": "B‐CELL LYMPHOMA OF MALT TYPE: A REVIEW WITH SPECIAL EMPHASIS ON DIAGNOSTIC AND MANAGEMENT PROBLEMS OF LOW‐GRADE GASTRIC TUMOURS",
+      "title": "Retrieval of scripted concepts",
       "authors": [
-        "Emanuele Zucca",
-        "Enrico Roggero",
-        "Stefano Aldo Pileri"
+        "Frank R. Yekovich",
+        "Carol H Walker"
       ],
-      "year": 1998,
-      "venue": "British Journal of Haematology",
-      "doi": "10.1046/j.1365-2141.1998.00513.x",
-      "citations": 97,
-      "abstract": "The concept of mucosa-associated lymphoid tissue (MALT) has progressively developed over the past 10 years with respect to the lymphoid component observed in various organs that do not correspond to peripheral sites of the immune system ( 49, 50; 46; 43). Two types of MALT tissue can be identified ( 42; 73), the 'native' type which consists of the lymphoid tissue physiologically present in the gut, and the 'acquired' MALT type which develops after phlogistic events in response to either infectious conditions such as Helicobacter pylori gastritis in the stomach, or autoimmune processes like Hashimoto's thyroiditis and myo-epithelial sialadenitis (MESA), usually due to Sjogren's syndrome. In the context of these prolonged lymphoid reactive proliferations a pathological clone can progressively replace the normal lymphoid population, giving rise to a malignant lymphoma of MALT type. Low-grade MALT lymphoma was initially interpreted as a form of follicular centre cell lymphoma but is now considered a separate entity originating from the marginal-zone B cells, distinct from other low-grade lymphomas ( 33; 43). MALT lymphoma has come to be widely accepted as a distinct entity within the group of extra-nodal non-Hodgkin's lymphomas, challenging the previous concept of it as a pseudolymphoma, and has been included in the Revised European–American Classification of Lymphoid neoplasms (R.E.A.L. classification) as a distinct subtype, the extranodal marginal-zone B-cell lymphomas ( 33; 73). In fact, monoclonality is usually demonstrable ( 93; 20; 67) and, moreover, non-random chromosomal abnormalities can be detected ( 98, 95; 34; 92; 19; 5), as well as a possible histologic transformation into a high-grade lymphoma ( 66), contributing to its definition as a malignant entity. Moreover, MALT lymphomas can disseminate to the regional lymph nodes and sometimes to the bone marrow. The MALT lymphoma concept, as it has come to be known, has grown to include a number of low-grade extranodal B-cell lymphomas which share similar clinical, pathological and molecular features. Gastric MALT lymphoma is the most common and the most frequently studied and can be taken as representative of the group as a whole. The clinicopathological features of gastric lymphomas appear to be more closely related to the structure and function of MALT than of peripheral lymph nodes. In the gastrointestinal tract MALT consists of four components, the organized mucosal lymphoid nodules (distributed throughout the small intestine, the appendix, and the colorectum, and concentrated in the terminal ileum to form the Peyer's patches), the lamina propria, the intra-epithelial lymphocytes which may be involved in antigen recognition, and the mesenteric lymph nodes ( 44). In contrast to peripheral lymph nodes, which are adapted to dealing with antigens carried from afferent lymphatics, the lymphoid tissue of the gut and other mucosae appears to have evolved to protect mucosal tissue which is directly in contact with antigens in the external environment, thereby suggesting that the mucosae could be considered a common mucosal immune system ( 62). Following antigenic stimulation MALT B cells may leave the mucosa via efferent lymphatics, pass through the mesenteric lymph nodes into the thoracic duct and enter the circulation. These B cells possess specific homing receptors that recognize site-specific addressins on the endothelium that mediate preferential 'home back' to the gut mucosa as plasma cells or memory B cells ( 2). A preferential expression of the mucosal homing receptor integrin α4β7 was recently demonstrated in gastrointestinal lymphomas ( 23). The lymphocytes' 'homing' mechanism is still incompletely understood ( 6) but it could be relevant for clarifying the behaviour of B-cell lymphomas of MALT type which tend to remain localized in the mucosal sites ( 47; 23). Paradoxically, MALT lymphoma usually arises as a consequence of a pre-existing disorder in sites such as the stomach, salivary gland, and thyroid where MALT is not normally present. This is well illustrated by MALT lymphomas of the salivary gland and thyroid which arise in the context of MESA and Hashimoto's thyroiditis, respectively ( 41; 40). The onset of MALT lymphomas in the stomach is preceded by the acquisition of MALT as a result of Helicobacter pylori infection. The micro-organism can be found in the gastric mucosa in nearly all instances, with several lines of evidence suggesting a link between H. pylori chronic gastritis and MALT lymphoma of the stomach. A close association has been reported in epidemiological studies ( 96; 22; 69). In vitro experiments have also demonstrated that the tumour cells of B-cell low-grade gastric MALT lymphoma proliferate in strain-specific response to H. pylori, and that this response is dependent on T-cell-specific activation by H. pylori ( 38, 39). Moreover, regression of gastric MALT lymphoma after antibiotic eradication of H. pylori has been reported in more than half of the treated patients ( 93; 80; 1; 65). This close association of H. pylori with gastric MALT lymphoma has led to the hypothesis that the micro-organism may provide the antigenic stimulus for sustaining the growth of the lymphoma in the stomach ( 42; 47; 104; 10). Furthermore, chronic gastritis specimens taken several years before the development of a MALT lymphoma have recently been shown to contain the B-cell clone which will become predominant in the transformation to malignant lymphoma, demonstrating the clonal progression from H. pylori gastritis to MALT lymphoma ( 101). There are, however, rare cases in which H. pylori infection is not demonstrable, and it has been speculated that other infectious agents and environmental factors might have a pathogenetic role ( 28; 57; 99). The histological features of low-grade B-cell lymphomas of MALT type are similar regardless of site of origin and simulate those of MALT as exemplified by Peyer's patches. They have been best characterized in gastric lymphomas, since the stomach is by far the most common site. The pivotal feature of low-grade MALT lymphoma is the presence of a variable number of lymphoepithelial lesions that can be defined as unequivocal invasion and partial destruction of gastric glands or crypts by aggregates of tumour cells (Fig 1). Some of the epithelial cells may take on the appearance of oncocytes or of signet-ring cells ( 13; 68; 100). Lymphoepithelial lesions are of striking relevance for the diagnosis of low-grade gastric MALT lymphoma; however, they can sometimes be seen in the context of florid chronic gastritis and can also be present in other sites of both native and acquired MALT ( 45; 12). 0). The tumour's cells are usually small-to-medium-sized lymphocytes with moderately abundant cytoplasm and irregularly shaped nuclei resembling those of follicle-centre centrocytes and have been designated centrocyte-like (CCL) cells ( 46; 45). However, the morphologic pattern of the neoplastic cells covers a quite large spectrum: resemblance to centrocytes is the general rule but some are similar to the so-called monocytoid cells (abundant pale cytoplasm and well-defined cell borders) or to small lymphocytes, sometimes with lymphoplasmacytic features. Any of these cytological aspects can predominate or they can coexist to various degrees in the same case. Scattered transformed blasts can also be found. Some degree of plasma cell differentiation is often present; the plasma cells in certain cases are so conspicuous as to suggest a diagnosis of extramedullary plasmacytoma ( 45). Plasma cells often present varying degrees of atypia, Dutcher bodies or other intracellular inclusions ( 45). The lymphoma cells diffusely infiltrate in lamina propria and grow around reactive follicles. The complex interaction between the CCL cells and the reactive B-cell follicles is known as follicular colonization and can show several patterns ( 13; 48). The pre-existing germinal centres are selectively overrun and sometimes extensively replaced by the neoplastic cells that often undergo striking plasma cell differentiation after follicle invasion. In other cases the CCL cells within the follicles undergo prominent blast transformation. These aspects of follicular invasion may in some cases closely correspond to those observed in follicular lymphomas. Follicular colonization also represents a common pattern of lymph node involvement by low-grade B-cell MALT lymphoma, and the differentiation from follicular lymphoma is even more difficult in the lymph nodes. In cases in which CCL cells have a prominent monocytoid appearance the histologic pattern of lymph node involvement can be indistinguishable from that of primary nodal marginal-zone (monocytoid) B-cell lymphoma ( 42). It should be reiterated that, unlike most low-grade B-cell lymphomas of peripheral lymph nodes, MALT lymphomas are usually localized. Bone marrow involvement, which is very rare, occurs only late in the course of the disease. We recently reviewed a series of 93 patients with low-grade gastric MALT lymphoma ( 75). Eighty-two (88%) of them had stage I disease and four (4%) stage II1 (enlarged paragastric lymph nodes); seven patients (7.5%) had stage IV disease because of bone marrow involvement, but presented with symptoms due to the gastric localization. Analogous to gastric carcinoma, the depth of infiltration of the gastric wall has been reported to be strongly associated with spread to the regional lymph nodes, and it has therefore been recommended that the depth of infiltration be included in pathology reports concerning primary gastric lymphoma of the MALT ( 27). A recent report indicates that endoscopic ultrasound may be useful to evaluate the depth of infiltration and to distinguish benign lymphoid aggregate from lymphoma ( 70). Within the stomach the low-grade MALT lymphoma is often multifocal ( 94). Small lymphoma foci can be present at sites distant from the main tumour and may sometimes consist of only single follicles surrounded by an enlarged marginal zone of CCL cells. The presence of such microscopic lymphoma foci explains the frequent report of relapses in the gastric stump after surgical excision. In the above-mentioned series ( 75) multicentricity was found in one-third of the cases. In three cases MALT lymphoma first presented in the gastric stump after a Billroth II resection for peptic ulcer, and in a fourth it relapsed in the gastric remnant after partial gastrectomy performed as the sole treatment for the low-grade MALT lymphoma. Moreover, there is some evidence that MALT lymphomas sometimes involve multiple mucosal sites. Some cases have been identified with simultaneous gastric and intestinal involvement; thyroid and salivary glands MALT lymphomas may also disseminate to the gastrointestinal tract ( 26; 21; 45). It has been postulated that this finding may be due to preserved homing properties similar to those of the normal B cell of the MALT ( 47). Although diagnosis of low-grade B-cell MALT lymphomas in gastric biopsies is usually straightforward, early or borderline cases can be confused with H. pylori related follicular gastritis. In certain cases the distinction on purely morphologic grounds can be very difficult. In the older literature the presence of reactive lymphoid follicles was often regarded as indicative of a benign process, but in fact this is not the case: reactive follicles are almost always present in low-grade MALT lymphoma. Certain parameters have been reported as very useful for the diagnosis of low-grade lymphoma on a gastric biopsy specimen: prominent lymphoepithelial lesions, moderate cytologic atypia of neoplastic lymphocytes, and plasma cells with Dutcher bodies. However, none of these criteria can be found in up to a third of cases and their absence does not exclude the diagnosis of lymphoma ( 105). A scoring system has therefore been devised to enhance diagnostic confidence ( 93). Score 0 defines the histologic pattern of the normal gastric mucosa; score 1 describes a chronic active gastritis with small clusters of lymphocytes in lamina propria, without lymphoid follicles and without lymphoepithelial lesion; score 2, a chronic active gastritis with prominent lymphoid follicles and surrounding mantle zone and plasma cells without lymphoepithelial lesion; score 3, a probably reactive lymphoid infiltrate, with lymphoid follicles surrounded by small lymphocytes that infiltrate diffusely in lamina propria and occasionally into epithelium; score 4, a suspicious, probably neoplastic, lymphoid infiltrate composed by lymphoid follicles surrounded by centrocyte-like cells that penetrate diffusely in lamina propria and into epithelium in small groups; score 5 represents the typical low-grade MALT lymphoma with dense diffuse infiltrate of centrocyte-like cells in lamina propria and prominent lymphoepithelial lesion. From the viewpoint of the histological diagnosis the greatest difficulty resides in evaluating those suspicious lymphoid infiltrates scored as grades 3–4. In the past, since the consequence of a lymphoma diagnosis was a gastrectomy, pathologists may have been more cautious than they are now in defining any worrisome lymphoid infiltrate as a lymphoma. The incidence of gastric lymphoma appears to have risen in recent years ( 85) and this might be partially due to the inclusion of cases that in the past would have been misinterpreted as 'pseudolymphomas'. Immunohistochemistry studies can therefore be relevant in many aspects. There is an almost complete homology between the CCL cells and the marginal-zone B cell (of spleen, Peyer's patches and lymph node) phenotype, with typical positivity for surface immunoglobulins and pan-B antigens (CD19, CD20 and CD79a) and a lack of CD5, CD10 and CD23 expression; BCL-2 expression is also usually demonstrable ( 42; 45; A of surface immunoglobulins with antigen may be for between a suspicious reactive lymphoid infiltrate and a MALT lymphoma in the cases where the morphologic pattern is In fact, CCL cells and to a cytoplasm immunoglobulins in most in a and very are usually which show of a of or strongly the diagnosis of B-cell lymphoma. with the B-cell CD20 may distinguish CCL cells from plasma cells and to lymphoepithelial These can be with to (Fig 2). The degree and of the component can be with a of cells are sometimes within the neoplastic B cells in low-grade MALT lymphomas, the of to the tumour growth (Fig on the this infiltrate is not in the high-grade lesions ( 39). Low-grade MALT lymphoma of the stomach. cells, with the are within the neoplastic B-cell growth and acquired MALT usually present in the gut primary and follicles surrounded by very B cells, and therefore any diffuse dense B-cell infiltrate with a cells is an of which the presence of a with the CD5, and CD23 can be useful for diagnosis from mantle cell lymphoma and and from small and usually CCL cells of MALT lymphoma are always and usually and ( for for and for BCL-2 and may to the of reactive follicles cytologic features can be sometimes interpreted as an of high-grade and with CD10 also to distinguish follicular colonization from the very rare extranodal follicular lymphomas ( with H. pylori associated antigens may be useful in the of to eradication since antibiotic treatment the micro-organism can often a appearance ( studies can the diagnosis ( as will be this type of is not always lymphoma, with or without a low-grade MALT lymphoma is a distinct disease with clinicopathological features and a than that of low-grade MALT lymphomas ( of high-grade MALT lymphomas is often a small component of low-grade MALT lymphoma can be identified in a of high-grade lymphomas ( and and foci or high-grade lymphoma can be seen in low-grade MALT lymphoma, suggesting from to the to other low-grade lymphomas ( The and of histologic transformation of MALT lymphomas are Scattered blasts transformed can usually be in low-grade MALT lymphoma. There is therefore a with the definition of high-grade MALT lymphoma which is related to the of transformed as there has been The number of large cells may in and the has not been the high-grade form represents only a small of gastric lymphomas as from It has been that the presence of clusters or of large cells may the of and can be as the for the transformation into a high-grade MALT lymphoma ( 12). transformation into a high-grade MALT lymphoma, the lymphoid follicles can be and the number of lymphoepithelial lesions A clinicopathological on a series of patients with primary gastric lymphoma ( that the presence of of within a low-grade does not the pattern patients are treated with or a of the However, in a very recent ( the presence of a component at diagnosis was associated with a in patients with gastrointestinal MALT lymphoma but not in those with MALT lymphoma in sites. In recent ( the presence of a diffusely number of blasts was also found to be of a in gastric lymphoma MALT lymphoma of the stomach. The neoplastic consists of large Low-grade component found at some from the high-grade lymphoma in the same A is by the diffuse lymphomas in which low-grade MALT component can be These be considered as primary gastric high-grade lymphomas this group should be as MALT lymphoma it is many are of MALT origin and many the nodal type. some of these lymphomas are almost transformed low-grade MALT lymphomas. It has been demonstrated that high-grade gastric lymphomas may at in certain cases clonal from a low-grade MALT lymphoma and that nodal disease may be a in the progression of a low-grade gastric MALT lymphoma ( 13; The hypothesis of a clonal from a pre-existing low-grade is strongly by the epidemiological of found that H. pylori infection the growth of low-grade MALT lymphoma and is also strongly associated with the development of high-grade gastric lymphomas that therefore appear to a histologic progression from a previous low-grade MALT lymphoma. Moreover, the for large B-cell lymphomas of the stomach than in nodal lymphomas with ( and they might be as by some studies of involvement ( However, the histological and features and the behaviour of both primary and from low-grade MALT high-grade gastric lymphomas appear to be similar ( 45). it does not at for the to them as separate This distinction is almost a low-grade component is but it in be in since this might to a of the behaviour of high-grade MALT lymphomas. a for the of MALT lymphomas is the pathological of a gastric biopsy in which it is sometimes difficult to between phlogistic infiltrates and low-grade lymphomas. This is in the histological score for the of gastric MALT lymphoma biopsies ( which that there is a of lesions from H. pylori associated gastritis to low-grade MALT lymphoma. lymphoma represents a clonal of cells that have acquired certain possible diagnostic can come from the finding of a B-cell ( 20; 93). Immunohistochemistry and of MALT lymphomas the or have clonal of the In fact B cells their to become and this is in cell ( This can be detected with but the a large of from or tissue and is not very this a that can be directly on the from the pathological has been developed ( now the of a B-cell for the diagnosis of low-grade MALT lymphoma in cases or for histological However, there are in which clonal B-cell that do not like lymphomas are In fact, in the normal immune response of B or a malignant process, can be sometimes observed antigenic this may be a a very such as is for monoclonality does not always and does not have for treatment some lesions have a clonal that to normal of growth and differentiation ( The between chronic and certain lymphoid neoplasms is but is well illustrated by a number of mucosa-associated with MESA and have an of lymphoma over that of the normal ( and or appear to be a common finding in MESA ( Analogous reported in Hashimoto's thyroiditis ( and they might be useful for a of patients with a for development of MALT lymphoma, but always be taken as evidence of an neoplastic lesion. to that reported in and in Hashimoto's thyroiditis, it has recently been shown that monoclonality was present in of patients with H. pylori associated chronic gastritis ( and none developed a lymphoma a of ( is the very recent report that it to take to gastritis a than to gastritis ( Moreover, it has recently been shown that monoclonality in some cases can for several after antibiotic treatment and the of MALT lymphoma ( Furthermore, a number of may be due to the than complete of the to the of on the biopsy or to the of monoclonality by may the diagnosis of B-cell lymphoma, its absence does not exclude the presence of a clonal neoplastic are common and could be due to the presence of a benign population, to a very number of B cells in the or to In can sometimes that a is in fact the of a B-cell The of in the absence of histological evidence of lymphoma is still so of the molecular always be in the context of the histological histological is since the and symptoms of low-grade gastric MALT lymphomas are and a benign endoscopic pattern is very often present ( of the by tumour B cells from patients with gastric MALT lymphoma with a and a pattern which that the tumour cell was through its antigen receptor in germinal In of the have been seen in some cases of low-grade lymphoma, suggesting that tumour clonal to be dependent on antigen ( evidence for was recently shown by a of the third of the in MALT lymphoma that the pattern of of the of the is often with frequent of ( In fact as well as have postulated to be for the of and ( in patients reported in the at the in the the almost suggesting the presence of common antigens ( studies of gastric MALT lymphoma present and only a cases have been The most frequent appears to be the which has been reported to be in of both low-grade and high-grade MALT lymphomas ( of and have also been The chromosomal in a cases and, more have been observed and also as in the of MALT lymphomas ( 34; The of low-grade MALT lymphoma of the stomach also to be by the lack of which mantle cell and follicular lymphomas, respectively ( of is usually not detected in MALT lymphoma, in this have been found in of cases and could be related to the development of early MALT lymphoma lesions ( In nodal lymphomas is usually in lymphoma and has been associated with the from to high-grade lymphoma ( it might therefore be postulated that the pattern of can be in MALT lymphomas and nodal lymphomas ( is a recently defined of by a in the which is by in and of the In contrast to other types of non-Hodgkin's lymphoma where ( the appears to be a common feature of MALT lymphomas, detected in of cases ( In MALT lymphoma occurs throughout the of the lymphoma since it can sometimes be found also in reactive lymphoid infiltrates to the and may be related to the of such as of the a of in of low-grade and in of high-grade MALT lymphomas. in the shown in of low-grade and of high-grade MALT lymphoma. Moreover, only of low-grade cases and both present in of the high-grade it appears that partial may an role in the development of low-grade MALT lymphoma, complete may be associated with high-grade transformation in at some cases ( This could be the for the incidence of that has been reported in patients with gastric MALT lymphoma in and ( and in other gastric lymphoma series ( at for some tumour has also been reported from H. pylori gastritis to MALT of of the in tumour on has been in cases of from chronic gastritis to low-grade MALT lymphoma and in of between low-grade to high-grade MALT lymphoma; in the of the tumour on was also found in patients with high-grade MALT lymphoma ( However, it is as to these have a role in the The of most of the abnormalities is not known, but it is possible that some can provide a growth to malignant cells. A for the of gastric MALT lymphomas may be that B and lymphocytes are in the gastric mucosa as of the immune response to H. B-cell is to specific activation of reactive cells by H. pylori and It is not the B-cell activation the presence of H. pylori as antigenic or is related to an autoimmune In fact, the tumour B cells often show for and, to from the cells, which is by and interaction ( This by mucosal cells may the of low-grade MALT lymphoma to remain localized and to after H. pylori However, can to a is at which H. pylori growth is and can result in high-grade transformation. However, the mechanism of the from H. pylori infection to low-grade MALT lymphoma is still patients with H. pylori gastritis do not lymphoma. it is widely accepted that factors a pivotal role in gastric the recent in some series of an incidence of B-cell marginal zone lymphomas in ( a possible pathogenetic role for the but this is still a ( Low-grade MALT lymphoma is usually a very often localized for a prolonged with some cases progression for several years with occurs only in a of cases. a may be There is evidence that eradication of H. pylori can be the sole treatment ( 80; 1; 65). In a large series of 93 patients from and and ( 75) with low-grade gastric MALT lymphomas of the stomach, the disease was most often localized in the or multifocal the lymphoma was to the stomach in of cases. The patients treated by or with or all with stage H. pylori as their sole and seven patients any The was in the series as a whole. a of patients have all but of a There was in and between patients In the group eradication of H. pylori was in of patients but of the patients at The main symptoms those of the In with other reports ( the endoscopic usually those of gastritis and or peptic ulcer, the presence of a very regression of the MALT lymphoma was in of patients after H. pylori The to histologic regression was 5 however, in a third of the cases the lymphoma regression after antibiotic a prolonged to of the patients will be since gastric low-grade MALT lymphoma is usually an and treatment for H. pylori will the lymphoma and its is still Some cases have been reported in which tumour was after H. pylori suggesting that some tumour cells can still present and histologic ( the of the disease in most cases a with antibiotic as the sole The of as may or at the for surgical resection in the of and eradication of H. pylori before of of may be in cases with with or infiltration of the gastric but in eradication of H. pylori is also in these cases. with ( and ( have been shown of complete in most cases and can therefore be in patients do not to The for surgical resection should be has been widely in the past with for localized disease. However, may in the gastric the of lymphoepithelial lesions that can be for ( 94). the fact that MALT lymphoma is often a multifocal disease that are not a of is a gastrectomy may of However, this a certain of and may the of It be however, that lymphoma regression may a very prolonged and patients undergo endoscopic that disease a treatment can be for several with of gastric biopsies is sometimes biopsies should be taken to the stomach. the in the scoring system by the of cases in which be on histologic monoclonality of gastric can be as the histological of gastric biopsies by an ( Low-grade MALT lymphomas with high-grade like other low-grade MALT lymphomas treated with or or both ( but their to with has not been the of of the of the variable high-grade component in low-grade gastric MALT lymphomas ( and of the histologic and degree of infiltration ( is a and should be in A to the is the definition of the molecular events for the from H. pylori growth of low-grade MALT lymphoma and of those that can result in the transformation into a high-grade lymphoma. This will in the of the for the of localized high-grade gastric lymphomas a very but evidence that may not be and that most patients can be with a treatment with or without ( The growth of high-grade MALT lymphoma is to be dependent on antigenic however, cases of regression of high-grade lesions after pylori have been reported ( These to be and, in gastric lymphoma with histological features be treated ( However, also in the of high-grade MALT lymphoma, eradication of H. pylori should be to since it can a low-grade component that antigen stimulation can be for tumour ( 1;",
-      "openalex_id": "W2164998655",
-      "openalex_type": "review",
-      "referenced_works_count": 105,
-      "categories": [
-        "meta-analysis",
-        "dissent"
-      ],
+      "year": 1986,
+      "venue": "Journal of Memory and Language",
+      "doi": "10.1016/0749-596x(86)90016-1",
+      "citations": 99,
+      "abstract": null,
+      "openalex_id": "W1964680873",
+      "openalex_type": "article",
+      "referenced_works_count": 24,
+      "categories": [],
       "source_api": "openalex",
       "search_angles": [
         "canon",
-        "recent",
-        "replication"
+        "recent"
       ],
-      "record_id": "cr_3f8c01cfbf7dd6b3dde426a8"
+      "record_id": "cr_402150c5b4cce56f205c3b14"
+    },
+    {
+      "title": "Retrieval volition and memorial awareness in stem completion: An empirical analysis",
+      "authors": [
+        "Alan Richardson‐Klavehn",
+        "John M. Gardiner"
+      ],
+      "year": 1995,
+      "venue": "Psychological Research",
+      "doi": "10.1007/bf00431278",
+      "citations": 98,
+      "abstract": null,
+      "openalex_id": "W2032438768",
+      "openalex_type": "article",
+      "referenced_works_count": 21,
+      "categories": [],
+      "source_api": "openalex",
+      "search_angles": [
+        "canon",
+        "recent"
+      ],
+      "record_id": "cr_4007cf7ab1c229ecc1e61074"
     },
     {
       "title": "Guideline Twelve: Guidelines for Long-Term Monitoring for Epilepsy",
@@ -2872,28 +3252,6 @@
         "application"
       ],
       "record_id": "cr_5a6d2603802f6db43116a55e"
-    },
-    {
-      "title": "The low-frequency encoding disadvantage: Word frequency affects processing demands.",
-      "authors": [
-        "Rachel A. Diana",
-        "Lynne M. Reder"
-      ],
-      "year": 2006,
-      "venue": "Journal of Experimental Psychology Learning Memory and Cognition",
-      "doi": "10.1037/0278-7393.32.4.805",
-      "citations": 97,
-      "abstract": "Low-frequency words produce more hits and fewer false alarms than high-frequency words in a recognition task. The low-frequency hit rate advantage has sometimes been attributed to processes that operate during the recognition test (e.g., L. M. Reder et al., 2000). When tasks other than recognition, such as recall, cued recall, or associative recognition, are used, the effects seem to contradict a low-frequency advantage in memory. Four experiments are presented to support the claim that in addition to the advantage of low-frequency words at retrieval, there is a low-frequency disadvantage during encoding. That is, low-frequency words require more processing resources to be encoded episodically than high-frequency words. Under encoding conditions in which processing resources are limited, low-frequency words show a larger decrement in recognition than high-frequency words. Also, studying items (pictures and words of varying frequencies) along with low-frequency words reduces performance for those stimuli.",
-      "openalex_id": "W2074064718",
-      "openalex_type": "article",
-      "referenced_works_count": 48,
-      "categories": [],
-      "source_api": "openalex",
-      "search_angles": [
-        "canon",
-        "recent"
-      ],
-      "record_id": "cr_c536ccdcde6a02a969056e78"
     },
     {
       "title": "Group collaboration in recognition memory.",
@@ -2919,72 +3277,25 @@
       "record_id": "cr_7dea85c9701a2cae6d68e1c4"
     },
     {
-      "title": "Fixation-dependent memory for natural scenes: An experimental test of scanpath theory.",
+      "title": "Forgotten but not gone: Savings for pictures and words in long-term memory.",
       "authors": [
-        "Tom Foulsham",
-        "Alan F. Kingstone"
+        "Colin M. MacLeod"
       ],
-      "year": 2012,
-      "venue": "Journal of Experimental Psychology General",
-      "doi": "10.1037/a0028227",
-      "citations": 94,
-      "abstract": "Many modern theories propose that perceptual information is represented by the sensorimotor activity elicited by the original stimulus. Scanpath theory (Noton & Stark, 1971) predicts that reinstating a sequence of eye fixations will help an observer recognize a previously seen image. However, the only studies to investigate this are correlational ones based on calculating scanpath similarity. We therefore describe a series of 5 experiments that constrain the fixations during encoding or recognition of images in order to manipulate scanpath similarity. Participants encoded a set of images and later had to recognize those that they had seen. They spontaneously selected regions that they had fixated during encoding (Experiment 1), and this was a predictor of recognition accuracy. Yoking the parts of the image available at recognition to the encoded scanpath led to better memory performance than randomly selected image regions (Experiment 2), and this could not be explained by the spatial distribution of locations (Experiment 3). However, there was no recognition advantage for re-viewing one's own fixations versus someone else's (Experiment 4) or for retaining their serial order (Experiment 5). Therefore, although it is beneficial to look at encoded regions, there is no evidence that scanpaths are stored or that scanpath recapitulation is functional in scene memory. This paradigm provides a controlled way of studying the integration of scene content, spatial structure, and oculomotor signals, with consequences for the perception, representation, and retrieval of visual information.",
-      "openalex_id": "W1991354788",
+      "year": 1988,
+      "venue": "Journal of Experimental Psychology Learning Memory and Cognition",
+      "doi": "10.1037/0278-7393.14.2.195",
+      "citations": 89,
+      "abstract": "Five experiments examined the relearning of words, simple line-drawing pictures, and complex photographic pictures after retention intervals of 1 to 10 weeks. For those items that were neither recalled nor recognized, the identical item was relearned better than an unrelated control item, as measured by a recall test following relearning. This relearning advantage in recall held for all three classes of material and extended to the cross-modality case (i.e., picture-word and word-picture) and the same-referent case (i.e., two pictures of the same object). However, recognition tests of relearning failed to detect this same relearning advantage for apparently forgotten items. Taken together, these findings conflict with the existing account of savings. Most fundamental, the classic argument that relearning serves a trace-strengthening function is undetermined by the observed recall-recognition contrast. An alternative explanation of savings is suggested wherein relearning assists retrieval of information, thereby affecting recall in particular.",
+      "openalex_id": "W1974662452",
       "openalex_type": "article",
-      "referenced_works_count": 51,
-      "categories": [
-        "dissent"
-      ],
-      "source_api": "openalex",
-      "search_angles": [
-        "canon",
-        "recent"
-      ],
-      "record_id": "cr_a51b8a4715264e8ee2b9a04c"
-    },
-    {
-      "title": "Retrieval of scripted concepts",
-      "authors": [
-        "Frank R. Yekovich",
-        "Carol H Walker"
-      ],
-      "year": 1986,
-      "venue": "Journal of Memory and Language",
-      "doi": "10.1016/0749-596x(86)90016-1",
-      "citations": 91,
-      "abstract": null,
-      "openalex_id": "W1964680873",
-      "openalex_type": "article",
-      "referenced_works_count": 30,
+      "referenced_works_count": 57,
       "categories": [],
       "source_api": "openalex",
       "search_angles": [
         "canon",
         "recent"
       ],
-      "record_id": "cr_402150c5b4cce56f205c3b14"
-    },
-    {
-      "title": "Retrieval volition and memorial awareness in stem completion: An empirical analysis",
-      "authors": [
-        "Alan Richardson‐Klavehn",
-        "John M. Gardiner"
-      ],
-      "year": 1995,
-      "venue": "Psychological Research",
-      "doi": "10.1007/bf00431278",
-      "citations": 90,
-      "abstract": null,
-      "openalex_id": "W2032438768",
-      "openalex_type": "article",
-      "referenced_works_count": 26,
-      "categories": [],
-      "source_api": "openalex",
-      "search_angles": [
-        "canon",
-        "recent"
-      ],
-      "record_id": "cr_4007cf7ab1c229ecc1e61074"
+      "record_id": "cr_3ef7833c9edf082a55efaaef"
     },
     {
       "title": "Adaptive memory: Animacy enhances free recall but impairs cued recall.",
@@ -3054,25 +3365,30 @@
       "record_id": "cr_14ed2186905782b93a5bc355"
     },
     {
-      "title": "Forgotten but not gone: Savings for pictures and words in long-term memory.",
+      "title": "The effect of childhood bilingualism on episodic and semantic memory tasks",
       "authors": [
-        "Colin M. MacLeod"
+        "Reza Kormi‐Nouri",
+        "RAZIE‐SADAT SHOJAEI",
+        "Sadegheh Moniri",
+        "A R Gholami",
+        "Alireza Moradi",
+        "Saeed Akbari Zardkhaneh",
+        "Lars‐Göran Nilsson"
       ],
-      "year": 1988,
-      "venue": "Journal of Experimental Psychology Learning Memory and Cognition",
-      "doi": "10.1037/0278-7393.14.2.195",
-      "citations": 81,
-      "abstract": "Five experiments examined the relearning of words, simple line-drawing pictures, and complex photographic pictures after retention intervals of 1 to 10 weeks. For those items that were neither recalled nor recognized, the identical item was relearned better than an unrelated control item, as measured by a recall test following relearning. This relearning advantage in recall held for all three classes of material and extended to the cross-modality case (i.e., picture-word and word-picture) and the same-referent case (i.e., two pictures of the same object). However, recognition tests of relearning failed to detect this same relearning advantage for apparently forgotten items. Taken together, these findings conflict with the existing account of savings. Most fundamental, the classic argument that relearning serves a trace-strengthening function is undetermined by the observed recall-recognition contrast. An alternative explanation of savings is suggested wherein relearning assists retrieval of information, thereby affecting recall in particular.",
-      "openalex_id": "W1974662452",
+      "year": 2008,
+      "venue": "Scandinavian Journal of Psychology",
+      "doi": "10.1111/j.1467-9450.2008.00633.x",
+      "citations": 84,
+      "abstract": "Kormi-Nouri, Moniri and Nilsson (2003) demonstrated that Swedish-Persian bilingual children recalled at a higher level than Swedish monolingual children, when they were tested using Swedish materials. The present study was designed to examine the bilingual advantage of children who use different languages in their everyday life but have the same cultural background and live in their communities in the same way as monolingual children. In four experiments, 488 monolingual and bilingual children were compared with regard to episodic and semantic memory tasks. In experiments 1 and 2 there were 144 boys and 144 girls in three school groups (aged 9-10 years, 13-14 years and 16-17 years) and in three language groups (Persian monolingual, Turkish-Persian bilingual, and Kurdish-Persian bilingual). In experiments 3 and 4, there were 200 male students in two school groups (aged 9-10 years and 16-17 years) and in two language groups (Persian monolingual and Turkish-Persian bilingual). In the episodic memory task, children learned sentences (experiments 1-3) and words (Experiment 4). Letter and category fluency tests were used as measures of semantic memory. To change cognitive demands in memory tasks, in Experiment 1, the integration of nouns and verbs within sentences was manipulated by the level of association between verb and noun in each sentence. At retrieval, a recognition test was used. In experiments 2 and 3, the organization between sentences was manipulated at encoding in Experiment 2 and at both encoding and retrieval in Experiment 3 through the use of categories among the objects. At retrieval, free recall or cued recall tests were employed. In Experiment 4, the bilingual children were tested with regard to both their first and their second language. In all four experiments, a positive effect of bilingualism was found on episodic and semantic memory tasks; the effect was more pronounced for older than younger children. The bilingual advantage was not affected by changing cognitive demands or by using first/second language in memory tasks. The present findings support the cross-language interactivity hypothesis of bilingual advantage.",
+      "openalex_id": "W2044021363",
       "openalex_type": "article",
-      "referenced_works_count": 57,
+      "referenced_works_count": 36,
       "categories": [],
       "source_api": "openalex",
       "search_angles": [
-        "canon",
-        "recent"
+        "canon"
       ],
-      "record_id": "cr_3ef7833c9edf082a55efaaef"
+      "record_id": "cr_47b5df2dc7d41237f695329f"
     },
     {
       "title": "Paradoxical effects of testing: Retrieval enhances both accurate recall and suggestibility in eyewitnesses.",
@@ -3936,6 +4252,30 @@
         "replication"
       ],
       "record_id": "cr_2b440225d2e287771334aab5"
+    },
+    {
+      "title": "Are age differences in recognition-based retrieval monitoring an epiphenomenon of age differences in memory?",
+      "authors": [
+        "Christopher K. Hertzog",
+        "Taylor M. Curley",
+        "John T. Dunlosky"
+      ],
+      "year": 2021,
+      "venue": "Psychology and Aging",
+      "doi": "10.1037/pag0000595",
+      "citations": 27,
+      "abstract": "Older adults often demonstrate a monitoring deficit by producing more high-confidence memory errors on recognition memory tests. To eliminate lower memory performance by older adults (OA) as a candidate explanation, we studied how distinctive encoding enhances the retrieval-monitoring accuracy in older adults and younger adults (YA) under different delays (2-day delay for OA, 7-day delay for YA). Individuals viewed items consisting of four randomly selected exemplars (e.g., SALMON, BASS, PERCH, and SHARK) from a taxonomic category (e.g., FISH), one being designated as the to-be-remembered target. Participants were randomly assigned to two encoding conditions: Shared (generate a shared feature of all exemplars, e.g., GILLS) or Distinctive (generate a distinctive feature of the designated target). We collected retrospective confidence judgments (RCJs) after a five-alternative forced-choice (5AFC) recognition test, with the lures being either previously presented (old) exemplars or new category exemplars. Recall and recognition memory were better with distinctive encoding, with shared feature generation producing more high-confidence false alarms (HCFAs). Distinctive encoding dramatically reduced HCFAs and improved RCJ resolution. Comparison of OA with 2-day delay YA revealed age differences in HCFA consistent with previous studies. As important, age differences in memory for OA and 7-day delay YA were minimized, eliminating age deficits in HCFAs. Matching OAs to a subset of 7-day delay YAs on recognition memory produced additional evidence favoring the null hypothesis of age-equivalence in HCFAs. The results therefore indicated that age differences in recognition-based retrieval monitoring in a forced-choice recognition test are an epiphenomenon of age differences in memory. (PsycInfo Database Record (c) 2021 APA, all rights reserved).",
+      "openalex_id": "W3149547774",
+      "openalex_type": "article",
+      "referenced_works_count": 53,
+      "categories": [
+        "recent"
+      ],
+      "source_api": "snowball",
+      "snowball_from": [
+        "W1635562193"
+      ],
+      "record_id": "cr_150b2e0df6b96ce2ec2ad249"
     },
     {
       "title": "Construction and updating of event models in auditory event processing.",
@@ -5821,6 +6161,30 @@
       "record_id": "cr_6a02b6ba385cd476ca743611"
     },
     {
+      "title": "PRISM: Training-Free Video Anomaly Detection via Intrinsic Statistical Modeling",
+      "authors": [
+        "Yuantong Chen",
+        "Zhengyan Ding",
+        "Yanfeng Shang"
+      ],
+      "year": 2026,
+      "venue": "International Conference on Machine Learning",
+      "doi": null,
+      "citations": 3,
+      "abstract": "While recent training-free video anomaly detection (VAD) methods offer advantages such as interpretability and ease of deployment, they often suffer from computational inefficiency due to complex memory retrieval mechanisms or high-latency visual-language models (VLMs). To address this issue, we propose PRISM (Parameter-less Recognition Based on Intrinsic Statistical Modeling), a novel framework for efficient open-set anomaly detection with minimal computational cost. Built on a pre-trained multimodal embedding model, PRISM introduces differential amplification and whitening mechanisms to statistically suppress common-mode background noise in the embedding space, thereby improving the signal-to-noise ratio of anomalous events. Extensive experiments on three widely datasets demonstrate that PRISM achieves state-of-the-art performance among training-free methods while maintaining real-time inference capability. Furthermore, our statistical analysis offers a complementary perspective on why training-free methods may suffer from lower Average Precision (AP) on complex datasets such as XD-Violence. Code is released at https://github.com/ytC2026/ICML2026-PRISM.",
+      "openalex_id": "W7238674287",
+      "openalex_type": "conference-paper",
+      "referenced_works_count": 30,
+      "categories": [
+        "recent"
+      ],
+      "source_api": "openalex",
+      "search_angles": [
+        "canon"
+      ],
+      "record_id": "cr_74bd5b642aadd1d93acf3c5d"
+    },
+    {
       "title": "The Costs and Benefits of Testing and Guessing on Recognition Memory",
       "authors": [
         "Markus Huff",
@@ -6332,6 +6696,34 @@
         "W2015026115"
       ],
       "record_id": "cr_3f98fd000ec605cb5430ae3c"
+    },
+    {
+      "title": "The Benefits of Covert Retrieval Practice on Short- and Long-Term L3 Vocabulary Retention",
+      "authors": [
+        "Siwei Long",
+        "YiJie Wang",
+        "J S Chen",
+        "Hongwen Cao",
+        "Yi Tang"
+      ],
+      "year": 2026,
+      "venue": "Behavioral Sciences",
+      "doi": "10.3390/bs16071124",
+      "citations": 2,
+      "abstract": "BACKGROUND: The present study investigated the impact of retrieval practice on Japanese vocabulary acquisition by native Chinese speakers (English as the second language), employing a classic retrieval practice paradigm and examining both short-term and long-term effects. METHODS: Fifty-eight Chinese participants without prior knowledge of Japanese learned 30 Japanese-Chinese word pairs through either repeated studying or retrieval practice. Participants subsequently provided metacognitive predictions before completing a 15-min delayed cued recall test, as well as 30-day and 50-day delayed old/new recognition memory tests. RESULTS: Retrieval practice with feedback significantly enhanced vocabulary recall on the 15-min cued recall test and recognition on the 30-day and 50-day tests compared to repeated studying. Regarding metacognitive judgments, participants' predicted performance significantly declined over longer retention intervals, but no significant differences were found between retrieval practice and repeated studying at any retention interval. CONCLUSIONS: The findings provide behavioral evidence for the advantage of retrieval practice in kana-based (phonographic) L3 vocabulary learning, extending the applicability of the desirable difficulties framework and the retrieval effort hypothesis to this context. The study also highlights the need to raise the awareness of retrieval practice among learners and educators. Future research should explore the generalizability of these findings to logographic (kanji) learning and to more ecologically valid educational settings.",
+      "openalex_id": "W7167470208",
+      "openalex_type": "article",
+      "referenced_works_count": 49,
+      "categories": [
+        "dissent",
+        "recent"
+      ],
+      "source_api": "openalex",
+      "search_angles": [
+        "canon",
+        "recent"
+      ],
+      "record_id": "cr_1e2715079977c6e64b466b22"
     },
     {
       "title": "The effect of fasting on human memory consolidation.",
@@ -7146,34 +7538,6 @@
         "replication"
       ],
       "record_id": "cr_05696faae0e7b715b53f6c04"
-    },
-    {
-      "title": "The Benefits of Covert Retrieval Practice on Short- and Long-Term L3 Vocabulary Retention",
-      "authors": [
-        "Siwei Long",
-        "Yijie Wang",
-        "J S Chen",
-        "Hongwen Cao",
-        "Yi Tang"
-      ],
-      "year": 2026,
-      "venue": "Behavioral Sciences",
-      "doi": "10.3390/bs16071124",
-      "citations": 1,
-      "abstract": "BACKGROUND: The present study investigated the impact of retrieval practice on Japanese vocabulary acquisition by native Chinese speakers (English as the second language), employing a classic retrieval practice paradigm and examining both short-term and long-term effects. METHODS: Fifty-eight Chinese participants without prior knowledge of Japanese learned 30 Japanese-Chinese word pairs through either repeated studying or retrieval practice. Participants subsequently provided metacognitive predictions before completing a 15-min delayed cued recall test, as well as 30-day and 50-day delayed old/new recognition memory tests. RESULTS: Retrieval practice with feedback significantly enhanced vocabulary recall on the 15-min cued recall test and recognition on the 30-day and 50-day tests compared to repeated studying. Regarding metacognitive judgments, participants' predicted performance significantly declined over longer retention intervals, but no significant differences were found between retrieval practice and repeated studying at any retention interval. CONCLUSIONS: The findings provide behavioral evidence for the advantage of retrieval practice in kana-based (phonographic) L3 vocabulary learning, extending the applicability of the desirable difficulties framework and the retrieval effort hypothesis to this context. The study also highlights the need to raise the awareness of retrieval practice among learners and educators. Future research should explore the generalizability of these findings to logographic (kanji) learning and to more ecologically valid educational settings.",
-      "openalex_id": "W7167470208",
-      "openalex_type": "article",
-      "referenced_works_count": 44,
-      "categories": [
-        "dissent",
-        "recent"
-      ],
-      "source_api": "openalex",
-      "search_angles": [
-        "canon",
-        "recent"
-      ],
-      "record_id": "cr_1e2715079977c6e64b466b22"
     },
     {
       "title": "The Effect of Active and Receptive Musical Training on Emotional Memory in Preschoolers",
@@ -8734,6 +9098,28 @@
       "record_id": "cr_37c34c0ef05204e020aaf25f"
     },
     {
+      "title": "GRAPH-AUGMENTED LONG-CONTEXT TRANSFORMER FOR SCIENTIFIC DOCUMENT UNDERSTANDING",
+      "authors": [
+        "Sumit Kumar Banerjee"
+      ],
+      "year": 2026,
+      "venue": "Iterative International Publishers eBooks",
+      "doi": "10.58532/nbennurdlis2b2c8",
+      "citations": 0,
+      "abstract": "Scientific document understanding has become increasingly challenging due to the rapid growth of long-form scholarly articles containing complex semantic dependencies, citations, equations, figures, and hierarchical document structures. Conventional Transformer architectures suffer from quadratic computational complexity and limited context windows, resulting in degraded performance when processing documents exceeding several thousand tokens. This paper proposes a novel Graph-Augmented Long-Context Transformer (GALCT) that integrates sparse long-context attention with document graph representations to improve semantic comprehension of scientific literature. The proposed framework models scientific documents as heterogeneous graphs comprising sections, paragraphs, sentences, citations, figures, tables, and equations, while an adaptive sparse attention mechanism efficiently captures long-range contextual dependencies over sequences of up to one million tokens. A graph neural aggregation module enriches token representations by propagating structural and semantic information across interconnected document entities. Furthermore, a hierarchical document encoder and cross-level fusion module jointly learn local contextual features and global document semantics, enabling accurate document classification, citation intent recognition, scientific entity extraction, and question answering. The proposed GALCT framework is evaluated on multiple benchmark datasets, including SciERC, SciDocs, PubMedQA, and S2ORC. Experimental results demonstrate superior performance compared with recent long-context Transformer baselines. GALCT achieves an average document classification accuracy of 96.84%, macro-F1 score of 95.92%, citation intent classification accuracy of 94.76%, scientific entity recognition F1-score of 93.81%, and document retrieval mean reciprocal rank (MRR) of 0.918. For long-document question answering, the framework attains an Exact Match (EM) score of 88.64% and an F1 score of 91.35%. The sparse attention mechanism further reduces GPU memory consumption by approximately 43% while decreasing inference latency by 31% compared with dense Transformer architectures processing equivalent context lengths. Ablation studies verify that graph augmentation contributes approximately 4.8% improvement in overall F1-score, while adaptive sparse attention improves scalability without sacrificing predictive performance. These findings demonstrate that GALCT provides an effective and scalable solution for scientific document understanding, offering significant advantages for large-scale digital libraries, academic search engines, and intelligent scientific knowledge discovery systems.",
+      "openalex_id": "W7237034807",
+      "openalex_type": "book-chapter",
+      "referenced_works_count": 0,
+      "categories": [
+        "recent"
+      ],
+      "source_api": "openalex",
+      "search_angles": [
+        "canon"
+      ],
+      "record_id": "cr_238ba6377cd41d95cc0af02d"
+    },
+    {
       "title": "Hand writing versus Keyboard Writing: Effect on Word Recall",
       "authors": [
         "Arjun Dave"
@@ -9548,6 +9934,28 @@
       "record_id": "cr_a9647240c1ea86780e813662"
     },
     {
+      "title": "Scent, Memory, and Brand Associations: Distinguishing Odor Recognition, Brand Recall, and Source Attribution",
+      "authors": [
+        "REIHANEH ATAR JANNESAR NOBARI"
+      ],
+      "year": 2026,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "doi": "10.5281/zenodo.24569847",
+      "citations": 0,
+      "abstract": "Marketers often describe scent as an especially powerful route to consumer memory, but claims about memory require distinctions between several outcomes. This conceptual article examines three questions: whether a person recognises an odor, whether a brand is remembered after exposure in a scented setting, and whether that odor is correctly attributed to a particular brand. Drawing on selected experimental studies and research syntheses, it develops a task-based framework that separates encoding, retrieval, familiarity, affective evaluation and source attribution. Morrin and Ratneshwar's brand-memory experiments support the possibility that ambient scent during encoding can improve recall and recognition under specific conditions, but these outcomes do not by themselves establish that the scent is a distinctive brand cue. Recent research on odor-evoked autobiographical memory suggests a selective rather than universal olfactory advantage; personal-memory findings should not be transferred directly to brand outcomes. An illustrative three-stage research design is proposed: an initial assessment of odor familiarity and baseline associations; controlled pairing of scent and brand cues; and delayed testing of recognition, recall and source attribution against meaningful distractors. Ethical constraints, accessibility, measurement error and commercial confounding are considered. This article reports no new participant data and does not claim to be a systematic review. Its propositions require independent empirical evaluation before they are used to predict brand trust, purchasing or sales.",
+      "openalex_id": "W7240024959",
+      "openalex_type": "preprint",
+      "referenced_works_count": 0,
+      "categories": [
+        "recent"
+      ],
+      "source_api": "openalex",
+      "search_angles": [
+        "canon"
+      ],
+      "record_id": "cr_8f8ad5bdeff2875cc8401023"
+    },
+    {
       "title": "Selective Effects of Selective Attention",
       "authors": [
         "Katherine Moen"
@@ -9697,6 +10105,28 @@
         "recent"
       ],
       "record_id": "cr_a28c5586efcebed66b027002"
+    },
+    {
+      "title": "Survival Context at Retrieval: Effects on Memory Performance",
+      "authors": [
+        "Dilan Çabuk"
+      ],
+      "year": 2026,
+      "venue": "Open Science Framework",
+      "doi": "10.17605/osf.io/x26da",
+      "citations": 0,
+      "abstract": "The survival processing effect refers to the finding that information processed in relation to survival tends to be remembered better than information processed in other contexts. This phenomenon has been extensively investigated as evidence for the adaptive characteristics of human memory. In the traditional survival processing paradigm, participants evaluate information according to its relevance to a hypothetical survival scenario during encoding and subsequently complete a memory test. Although the mnemonic benefits of survival processing have been demonstrated across numerous studies, the extent to which survival-related contexts can influence memory when introduced exclusively at retrieval remains unclear. The present research aims to investigate whether introducing a survival context during retrieval enhances memory for information that was initially encoded without reference to survival. Specifically, the study examines whether the survival-related memory advantage can emerge independently of survival-oriented encoding processes. By separating the encoding and retrieval contexts, this research seeks to clarify the contribution of retrieval-related processes to the survival processing effect. Two experiments will be conducted using a between-subjects design with three retrieval conditions: survival, moving, and neutral. In both experiments, participants will initially encounter a series of words under incidental encoding instructions, without being informed of the subsequent memory test. Following a mathematical distractor task, participants will be randomly assigned to one of the three retrieval conditions. In the survival condition, participants will imagine being stranded in an unfamiliar environment where obtaining food and water and avoiding predators are essential for survival. In the moving condition, participants will imagine relocating to an unfamiliar place and managing the challenges associated with finding and moving into a new home. In both conditions, participants will be instructed that their success in the imagined situation depends on their performance in the upcoming memory test. Participants in the neutral condition will receive standard memory test instructions without an accompanying scenario. The two experiments will differ in the memory test employed. Experiment 1 will assess free recall, allowing participants to retrieve as many previously presented words as possible within a five-minute period. Experiment 2 will assess recognition memory, requiring participants to distinguish previously presented words from new items. This approach will allow the effects of retrieval context to be examined across two distinct measures of memory performance. It is hypothesized that participants in the survival retrieval condition will demonstrate better memory performance than those in the moving and neutral conditions. However, given that previous demonstrations of the survival processing effect have predominantly involved survival-related processing during encoding, an alternative possibility is that introducing a survival context exclusively at retrieval will not produce a comparable memory advantage. Such a finding would suggest that the mnemonic benefits of survival processing depend more critically on encoding-related processes than on the availability of survival-related contextual information during retrieval. By investigating survival-related retrieval contexts across free recall and recognition tasks, the present research aims to contribute to a more comprehensive understanding of the conditions under which survival processing influences memory and the relative contributions of encoding and retrieval processes to adaptive memory effects.",
+      "openalex_id": "W7240218018",
+      "openalex_type": "study-registration",
+      "referenced_works_count": 0,
+      "categories": [
+        "recent"
+      ],
+      "source_api": "openalex",
+      "search_angles": [
+        "canon"
+      ],
+      "record_id": "cr_a411380449ebcb56751ca5ce"
     },
     {
       "title": "Sustainable Competitive Intelligence Capability And B2B Trade Show Participation Decisions: An Integrative Framework For Cross-Cultural Business Contexts",
