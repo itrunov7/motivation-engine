@@ -1,6 +1,6 @@
 {
   "mechanism_id": "RR-25",
-  "fetched_at": "2026-12-01T11:20:28.017Z",
+  "fetched_at": "2026-12-01T11:22:58.803Z",
   "terms_source": "record",
   "terms": [
     "recognition versus recall memory",
@@ -23,7 +23,7 @@
       "records_added": 0,
       "novelty_rate": 0,
       "rolling_novelty_rate": null,
-      "upstream_total_results": 618
+      "upstream_total_results": 619
     },
     {
       "query_id": "search:recency:openalex:canon:p1:recognition versus recall memory",
@@ -38,7 +38,7 @@
       "records_added": 0,
       "novelty_rate": 0,
       "rolling_novelty_rate": null,
-      "upstream_total_results": 618
+      "upstream_total_results": 619
     },
     {
       "query_id": "search:citation:openalex:canon:p1:recognition versus recall memory",
@@ -53,37 +53,7 @@
       "records_added": 0,
       "novelty_rate": 0,
       "rolling_novelty_rate": null,
-      "upstream_total_results": 618
-    },
-    {
-      "query_id": "graph:backward-reference:W2169424774",
-      "api": "openalex",
-      "angle": "canon",
-      "term": "Visual Memory in Unilateral Spatial Neglect: Immediate Recall versus Delayed Recognition",
-      "bucket": "citation",
-      "kind": "backward-reference",
-      "requested": 25,
-      "returned": 0,
-      "unique_returned": 0,
-      "records_added": 0,
-      "novelty_rate": 0,
-      "rolling_novelty_rate": null,
-      "upstream_total_results": null
-    },
-    {
-      "query_id": "graph:forward-citation:W2169424774",
-      "api": "openalex",
-      "angle": "canon",
-      "term": "Visual Memory in Unilateral Spatial Neglect: Immediate Recall versus Delayed Recognition",
-      "bucket": "recency",
-      "kind": "forward-citation",
-      "requested": 25,
-      "returned": 0,
-      "unique_returned": 0,
-      "records_added": 0,
-      "novelty_rate": 0,
-      "rolling_novelty_rate": null,
-      "upstream_total_results": null
+      "upstream_total_results": 619
     },
     {
       "query_id": "graph:backward-reference:W2162062761",
@@ -105,6 +75,36 @@
       "api": "openalex",
       "angle": "canon",
       "term": "Effects of repeated collaborative retrieval on individual memory vary as a function of recall versus recognition tasks",
+      "bucket": "recency",
+      "kind": "forward-citation",
+      "requested": 25,
+      "returned": 0,
+      "unique_returned": 0,
+      "records_added": 0,
+      "novelty_rate": 0,
+      "rolling_novelty_rate": null,
+      "upstream_total_results": null
+    },
+    {
+      "query_id": "graph:backward-reference:W2169424774",
+      "api": "openalex",
+      "angle": "canon",
+      "term": "Visual Memory in Unilateral Spatial Neglect: Immediate Recall versus Delayed Recognition",
+      "bucket": "citation",
+      "kind": "backward-reference",
+      "requested": 25,
+      "returned": 0,
+      "unique_returned": 0,
+      "records_added": 0,
+      "novelty_rate": 0,
+      "rolling_novelty_rate": null,
+      "upstream_total_results": null
+    },
+    {
+      "query_id": "graph:forward-citation:W2169424774",
+      "api": "openalex",
+      "angle": "canon",
+      "term": "Visual Memory in Unilateral Spatial Neglect: Immediate Recall versus Delayed Recognition",
       "bucket": "recency",
       "kind": "forward-citation",
       "requested": 25,
@@ -446,15 +446,15 @@
       "upstream_total_results": null
     },
     {
-      "query_id": "graph:backward-reference:W2565060173",
+      "query_id": "graph:backward-reference:W2028280316",
       "api": "openalex",
       "angle": "canon",
-      "term": "Advertising Recognition and Recall by Age--Including Teens",
+      "term": "Recall and recognition of brand names: A comparison of word and nonword name types",
       "bucket": "citation",
       "kind": "backward-reference",
       "requested": 25,
-      "returned": 0,
-      "unique_returned": 0,
+      "returned": 1,
+      "unique_returned": 1,
       "records_added": 0,
       "novelty_rate": 0,
       "rolling_novelty_rate": 0,
@@ -468,7 +468,7 @@
         "title": "The effect of testing versus restudy on retention: A meta-analytic review of the testing effect.",
         "doi": "10.1037/a0037559",
         "openalex_id": "W2050255700",
-        "citations": 1343,
+        "citations": 1344,
         "references_total": 139,
         "references_resolved": 138,
         "references_in_corpus": 2,
@@ -565,30 +565,6 @@
       },
       {
         "query_index": 4,
-        "query_id": "graph:backward-reference:W2169424774",
-        "bucket": "citation",
-        "kind": "backward-reference",
-        "returned": 0,
-        "unique_returned": 0,
-        "records_added": 0,
-        "novelty_rate": 0,
-        "rolling_novelty_rate": null,
-        "cumulative_records": 383
-      },
-      {
-        "query_index": 5,
-        "query_id": "graph:forward-citation:W2169424774",
-        "bucket": "recency",
-        "kind": "forward-citation",
-        "returned": 0,
-        "unique_returned": 0,
-        "records_added": 0,
-        "novelty_rate": 0,
-        "rolling_novelty_rate": null,
-        "cumulative_records": 383
-      },
-      {
-        "query_index": 6,
         "query_id": "graph:backward-reference:W2162062761",
         "bucket": "citation",
         "kind": "backward-reference",
@@ -600,8 +576,32 @@
         "cumulative_records": 383
       },
       {
-        "query_index": 7,
+        "query_index": 5,
         "query_id": "graph:forward-citation:W2162062761",
+        "bucket": "recency",
+        "kind": "forward-citation",
+        "returned": 0,
+        "unique_returned": 0,
+        "records_added": 0,
+        "novelty_rate": 0,
+        "rolling_novelty_rate": null,
+        "cumulative_records": 383
+      },
+      {
+        "query_index": 6,
+        "query_id": "graph:backward-reference:W2169424774",
+        "bucket": "citation",
+        "kind": "backward-reference",
+        "returned": 0,
+        "unique_returned": 0,
+        "records_added": 0,
+        "novelty_rate": 0,
+        "rolling_novelty_rate": null,
+        "cumulative_records": 383
+      },
+      {
+        "query_index": 7,
+        "query_id": "graph:forward-citation:W2169424774",
         "bucket": "recency",
         "kind": "forward-citation",
         "returned": 0,
@@ -877,11 +877,11 @@
       },
       {
         "query_index": 30,
-        "query_id": "graph:backward-reference:W2565060173",
+        "query_id": "graph:backward-reference:W2028280316",
         "bucket": "citation",
         "kind": "backward-reference",
-        "returned": 0,
-        "unique_returned": 0,
+        "returned": 1,
+        "unique_returned": 1,
         "records_added": 0,
         "novelty_rate": 0,
         "rolling_novelty_rate": 0,
@@ -902,11 +902,11 @@
     "topical_confirmation_rate": 0.8696,
     "graph_anchors_expanded": 14,
     "field_union_estimate": {
-      "estimate": 618,
+      "estimate": 619,
       "method": "sample_overlap_adjusted_union",
       "measured_queries": 1,
       "total_search_queries": 3,
-      "summed_upstream_results": 618,
+      "summed_upstream_results": 619,
       "observed_sample_multiplicity": 1
     },
     "saturation_reached": true,
@@ -950,7 +950,7 @@
       "year": 2014,
       "venue": "Psychological Bulletin",
       "doi": "10.1037/a0037559",
-      "citations": 1343,
+      "citations": 1344,
       "abstract": "Engaging in a test over previously studied information can serve as a potent learning event, a phenomenon referred to as the testing effect. Despite a surge of research in the past decade, existing theories have not yet provided a cohesive account of testing phenomena. The present study uses meta-analysis to examine the effects of testing versus restudy on retention. Key results indicate support for the role of effortful processing as a contributor to the testing effect, with initial recall tests yielding larger testing benefits than recognition tests. Limited support was found for existing theoretical accounts attributing the testing effect to enhanced semantic elaboration, indicating that consideration of alternative mechanisms is warranted in explaining testing effects. Future theoretical accounts of the testing effect may benefit from consideration of episodic and contextually derived contributions to retention resulting from memory retrieval. Additionally, the bifurcation model of the testing effect is considered as a viable framework from which to characterize the patterns of results present across the literature.",
       "openalex_id": "W2050255700",
       "openalex_type": "article",
@@ -1202,7 +1202,7 @@
       "year": 2014,
       "venue": "Psychological Bulletin",
       "doi": "10.1037/a0033722",
-      "citations": 655,
+      "citations": 657,
       "abstract": "A number of autobiographical memory theories and clinical theories of posttraumatic stress disorder (PTSD) make claims that are different from standard views of memory and have been the subject of controversy. These claims include the existence of a long-term perceptual memory system supporting conscious experience separate to episodic memory; greater involvement of perceptual memory in the response to emotion-laden and personally meaningful events; increased perceptual memory intrusions accompanied by impaired episodic memory for the traumatic event among PTSD patients; and a lack of association, or inverse association, between indices of voluntary recall and involuntary images relating to the same traumatic materials. In this article I review current research on perceptual memory, which supports the presence of long-term representations that are selective or incomplete reflections of sensory input. The functional independence of perceptual and episodic memory is illustrated by research on verbal overshadowing but is most clearly exemplified by the strong evidence in favor of enhanced perceptual memory and impaired episodic memory in PTSD. Theoretical predictions concerning the relation between perceptual priming and the development of intrusive images, the effect of verbal versus visuospatial secondary tasks on intrusive trauma images, and the independence of voluntary and involuntary memory for the same materials have garnered widespread support. Reasons for the continuing controversy over traumatic memory are discussed, and some implications of the review for general theories of recall and recognition, clinical theories of PTSD, and \"special mechanism\" views of memory are set out.",
       "openalex_id": "W2100832063",
       "openalex_type": "article",
@@ -1818,7 +1818,7 @@
       "year": 2001,
       "venue": "Archives of Neurology",
       "doi": "10.1001/archneur.58.10.1654",
-      "citations": 229,
+      "citations": 230,
       "abstract": "BACKGROUND: Alzheimer disease (AD) and vascular dementia are among the most frequently occurring causes of dementia in the world, and their accurate differentiation is important because different pharmaceutical strategies may modify the course of each disease. OBJECTIVE: To determine which of 10 neuropsychological test scores can accurately differentiate patients with probable AD from those with subcortical ischemic vascular dementia (SIVD) for use in evidence-based clinical practice. DESIGN: Patients with suspected dementia were referred to the study by family physicians, geriatricians, and neurologists. All participants received a thorough assessment according to standard diagnostic guidelines. Diagnoses of probable AD (n = 31) and probable SIVD (n = 31) were made according to consensus criteria. The diagnosticians were blind to the results of the 10 neuropsychological test scores. RESULTS: There were no significant differences between the groups in age or Mini-Mental State Examination scores. Logistic regression analyses identified 2 neuropsychological tests that best distinguished the groups (sensitivity = 81%; specificity = 84%; positive likelihood ratio = 5.1). These were the recognition memory subtest of the Rey Auditory Verbal Learning Test and the Controlled Oral Word Association Test. The AD group performed better on the oral association test, whereas the SIVD group did better on the recognition memory test. CONCLUSION: Patients with probable AD and probable SIVD can be distinguished with a high degree of accuracy using these 2 neuropsychological tests.",
       "openalex_id": "W2163485964",
       "openalex_type": "article",
@@ -4821,6 +4821,32 @@
       "record_id": "cr_6a0bc94b34642dc0c049e50b"
     },
     {
+      "title": "A Comparative Analysis of Psychometric Properties of Memory Tasks and Their Relationships with Higher-Order Thinking Skills: Recognition Versus Recall",
+      "authors": [
+        "Gamze KAYACAN",
+        "N. Nazlı ATEŞGÖZ",
+        "Uğur Sak"
+      ],
+      "year": 2021,
+      "venue": "Talent",
+      "doi": "10.46893/talent.847543",
+      "citations": 10,
+      "abstract": "This study aims to compare the psychometric properties of recognition and recall task measurements and to examine their relationships with other higher-order thinking skills. Memory measurements made with recognition and recall tasks were based on the Visual Span Memory (VSM) subtest of the ASIS intelligence scale. The participants of the study consisted of 228 students attending first and second grade in a primary school in the city center of Eskişehir. The data were collected by administering the recognition and recall task forms to the students individually. The findings reveal a statistically significant difference between the average scores of recall and recognition tasks. The mean scores of the recognition task measurements are significantly higher than the mean scores of the recall task measurements (t(227) = 5.79, p <0.01; Cohen d = 0.435, Cohen dz = 0.38). In addition, there is a significant difference between the reliability coefficients of recognition and recall task score in favor of the recall task score (χ2(1) = 6.181, p <.02). It was also found that the mean item-total correlations of the recall task measurements (r=.41) were higher than the recognition task measurements (r=.27), and the item-total correlations of the 5th, 6th, 7th, 8th, 11th, and 14th items differed significantly in favor of the recall task measurements. The correlation of the recall task score with the other 5 subtests in the ASIS intelligence scale was higher than that of the recognition task score. The findings show that the psychometric properties of the measurement performed with the recall task are stronger.",
+      "openalex_id": "W3119756513",
+      "openalex_type": "article",
+      "referenced_works_count": 41,
+      "categories": [
+        "recent"
+      ],
+      "source_api": "openalex",
+      "search_angles": [
+        "canon",
+        "recent",
+        "critique"
+      ],
+      "record_id": "cr_cd0ad0a4025a77002760aa83"
+    },
+    {
       "title": "Episodic memory retrieval in adolescents with and without developmental language disorder (DLD)",
       "authors": [
         "Joanna C. Lee"
@@ -4912,32 +4938,6 @@
         "replication"
       ],
       "record_id": "cr_27a06c331680aa092c63007b"
-    },
-    {
-      "title": "A Comparative Analysis of Psychometric Properties of Memory Tasks and Their Relationships with Higher-Order Thinking Skills: Recognition Versus Recall",
-      "authors": [
-        "Gamze KAYACAN",
-        "N. Nazlı ATEŞGÖZ",
-        "Uğur Sak"
-      ],
-      "year": 2021,
-      "venue": "Talent",
-      "doi": "10.46893/talent.847543",
-      "citations": 9,
-      "abstract": "This study aims to compare the psychometric properties of recognition and recall task measurements and to examine their relationships with other higher-order thinking skills. Memory measurements made with recognition and recall tasks were based on the Visual Span Memory (VSM) subtest of the ASIS intelligence scale. The participants of the study consisted of 228 students attending first and second grade in a primary school in the city center of Eskişehir. The data were collected by administering the recognition and recall task forms to the students individually. The findings reveal a statistically significant difference between the average scores of recall and recognition tasks. The mean scores of the recognition task measurements are significantly higher than the mean scores of the recall task measurements (t(227) = 5.79, p <0.01; Cohen d = 0.435, Cohen dz = 0.38). In addition, there is a significant difference between the reliability coefficients of recognition and recall task score in favor of the recall task score (χ2(1) = 6.181, p <.02). It was also found that the mean item-total correlations of the recall task measurements (r=.41) were higher than the recognition task measurements (r=.27), and the item-total correlations of the 5th, 6th, 7th, 8th, 11th, and 14th items differed significantly in favor of the recall task measurements. The correlation of the recall task score with the other 5 subtests in the ASIS intelligence scale was higher than that of the recognition task score. The findings show that the psychometric properties of the measurement performed with the recall task are stronger.",
-      "openalex_id": "W3119756513",
-      "openalex_type": "article",
-      "referenced_works_count": 41,
-      "categories": [
-        "recent"
-      ],
-      "source_api": "openalex",
-      "search_angles": [
-        "canon",
-        "recent",
-        "critique"
-      ],
-      "record_id": "cr_cd0ad0a4025a77002760aa83"
     },
     {
       "title": "Commentary on: Recollection reduces unitised familiarity effect",
