@@ -6,7 +6,7 @@
   ],
   "connector_version": "3.0.0",
   "last_run": {
-    "timestamp": "2026-12-01T02:28:45.568Z",
+    "timestamp": "2026-12-01T02:30:43.742Z",
     "status": "success",
     "params": {
       "mechanism": "RR-25",
@@ -14,19 +14,40 @@
     },
     "records_fetched": 383,
     "files_written": 1,
-    "duration_s": 47.3,
+    "duration_s": 47.72,
     "warnings": {
       "low_novelty": true
     },
     "cost": {
       "api_calls": 48,
-      "duration_s": 47.3,
+      "duration_s": 47.72,
       "tokens_in": null,
       "tokens_out": null,
       "estimated_usd": 0
     }
   },
   "run_history": [
+    {
+      "timestamp": "2026-12-01T02:30:43.742Z",
+      "status": "success",
+      "params": {
+        "mechanism": "RR-25",
+        "terms": ""
+      },
+      "records_fetched": 383,
+      "files_written": 1,
+      "duration_s": 47.72,
+      "warnings": {
+        "low_novelty": true
+      },
+      "cost": {
+        "api_calls": 48,
+        "duration_s": 47.72,
+        "tokens_in": null,
+        "tokens_out": null,
+        "estimated_usd": 0
+      }
+    },
     {
       "timestamp": "2026-12-01T02:28:45.568Z",
       "status": "success",
@@ -430,28 +451,6 @@
       "cost": {
         "api_calls": 59,
         "duration_s": 197.47,
-        "tokens_in": null,
-        "tokens_out": null,
-        "estimated_usd": 0
-      }
-    },
-    {
-      "timestamp": "2026-12-01T01:07:38.342Z",
-      "status": "partial",
-      "params": {
-        "mechanism": "RR-25",
-        "terms": ""
-      },
-      "records_fetched": 376,
-      "files_written": 1,
-      "duration_s": 762.71,
-      "error": "search openalex canon \"recognition versus recall memory\": Request failed after 3 attempts: HTTP 503 Service Unavailable for api.openalex.org/works · search openalex canon \"recognition versus recall memory\": Request failed after 3 attempts: HTTP 429 Too Many Requests for api.openalex.org/works · search openalex recent \"recognition versus recall memory\": Request failed after 3 attempts: HTTP 429 Too Many Requests for api.openalex.org/works · search openalex application \"recognition versus recall memory applied intervention\": Request failed after 3 attempts: HTTP 429 Too Many Requests for api.openalex.org/works · search openalex replication \"recognition versus recall memory replication\": Request failed after 3 attempts: HTTP 429 Too Many Requests for api.openalex.org/works · search openalex replication \"recognition versus recall memory replication\": Request failed after 3 attempts: HTTP 429 Too Many Requests for api.openalex.org/works",
-      "warnings": {
-        "low_novelty": true
-      },
-      "cost": {
-        "api_calls": 71,
-        "duration_s": 762.71,
         "tokens_in": null,
         "tokens_out": null,
         "estimated_usd": 0
