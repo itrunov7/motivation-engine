@@ -6,27 +6,48 @@
   ],
   "connector_version": "3.0.0",
   "last_run": {
-    "timestamp": "2026-12-02T16:58:11.124Z",
+    "timestamp": "2026-12-02T17:00:22.117Z",
     "status": "success",
     "params": {
       "mechanism": "RR-25",
       "terms": ""
     },
-    "records_fetched": 384,
+    "records_fetched": 385,
     "files_written": 1,
-    "duration_s": 47.54,
+    "duration_s": 48.35,
     "warnings": {
       "low_novelty": true
     },
     "cost": {
       "api_calls": 48,
-      "duration_s": 47.54,
+      "duration_s": 48.35,
       "tokens_in": null,
       "tokens_out": null,
       "estimated_usd": 0
     }
   },
   "run_history": [
+    {
+      "timestamp": "2026-12-02T17:00:22.117Z",
+      "status": "success",
+      "params": {
+        "mechanism": "RR-25",
+        "terms": ""
+      },
+      "records_fetched": 385,
+      "files_written": 1,
+      "duration_s": 48.35,
+      "warnings": {
+        "low_novelty": true
+      },
+      "cost": {
+        "api_calls": 48,
+        "duration_s": 48.35,
+        "tokens_in": null,
+        "tokens_out": null,
+        "estimated_usd": 0
+      }
+    },
     {
       "timestamp": "2026-12-02T16:58:11.124Z",
       "status": "success",
@@ -428,27 +449,6 @@
         "tokens_out": null,
         "estimated_usd": 0
       }
-    },
-    {
-      "timestamp": "2026-12-02T16:06:19.738Z",
-      "status": "success",
-      "params": {
-        "mechanism": "RR-25",
-        "terms": ""
-      },
-      "records_fetched": 384,
-      "files_written": 1,
-      "duration_s": 47.54,
-      "warnings": {
-        "low_novelty": true
-      },
-      "cost": {
-        "api_calls": 48,
-        "duration_s": 47.54,
-        "tokens_in": null,
-        "tokens_out": null,
-        "estimated_usd": 0
-      }
     }
   ],
   "data_files": [
@@ -706,8 +706,8 @@
     },
     {
       "path": "RR-25.json",
-      "records": 384,
-      "bytes": 1833630,
+      "records": 385,
+      "bytes": 1835718,
       "categories": {
         "foundational": 13,
         "meta-analysis": 14,
