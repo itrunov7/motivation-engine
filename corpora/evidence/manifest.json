@@ -6,27 +6,50 @@
   ],
   "connector_version": "3.0.0",
   "last_run": {
-    "timestamp": "2026-12-03T13:28:01.682Z",
-    "status": "success",
+    "timestamp": "2026-12-03T13:30:29.855Z",
+    "status": "partial",
     "params": {
       "mechanism": "RR-25",
       "terms": ""
     },
     "records_fetched": 385,
-    "files_written": 1,
-    "duration_s": 47.32,
+    "files_written": 0,
+    "duration_s": 0.13,
+    "error": "upstream API quota requires a later continuation; logical run RR-25-mx7leb1k checkpointed at query 1/1050",
     "warnings": {
-      "low_novelty": true
+      "resume_required": true
     },
     "cost": {
-      "api_calls": 48,
-      "duration_s": 47.32,
+      "api_calls": 1,
+      "duration_s": 0.13,
       "tokens_in": null,
       "tokens_out": null,
       "estimated_usd": 0
     }
   },
   "run_history": [
+    {
+      "timestamp": "2026-12-03T13:30:29.855Z",
+      "status": "partial",
+      "params": {
+        "mechanism": "RR-25",
+        "terms": ""
+      },
+      "records_fetched": 385,
+      "files_written": 0,
+      "duration_s": 0.13,
+      "error": "upstream API quota requires a later continuation; logical run RR-25-mx7leb1k checkpointed at query 1/1050",
+      "warnings": {
+        "resume_required": true
+      },
+      "cost": {
+        "api_calls": 1,
+        "duration_s": 0.13,
+        "tokens_in": null,
+        "tokens_out": null,
+        "estimated_usd": 0
+      }
+    },
     {
       "timestamp": "2026-12-03T13:28:01.682Z",
       "status": "success",
@@ -421,27 +444,6 @@
       "cost": {
         "api_calls": 48,
         "duration_s": 47.58,
-        "tokens_in": null,
-        "tokens_out": null,
-        "estimated_usd": 0
-      }
-    },
-    {
-      "timestamp": "2026-12-03T12:40:02.320Z",
-      "status": "success",
-      "params": {
-        "mechanism": "RR-25",
-        "terms": ""
-      },
-      "records_fetched": 385,
-      "files_written": 1,
-      "duration_s": 47.66,
-      "warnings": {
-        "low_novelty": true
-      },
-      "cost": {
-        "api_calls": 48,
-        "duration_s": 47.66,
         "tokens_in": null,
         "tokens_out": null,
         "estimated_usd": 0
