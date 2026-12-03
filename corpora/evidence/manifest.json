@@ -6,7 +6,7 @@
   ],
   "connector_version": "3.0.0",
   "last_run": {
-    "timestamp": "2026-12-03T23:41:26.429Z",
+    "timestamp": "2026-12-03T23:43:48.391Z",
     "status": "success",
     "params": {
       "mechanism": "RR-25",
@@ -14,19 +14,40 @@
     },
     "records_fetched": 385,
     "files_written": 1,
-    "duration_s": 47.44,
+    "duration_s": 47.36,
     "warnings": {
       "low_novelty": true
     },
     "cost": {
       "api_calls": 48,
-      "duration_s": 47.44,
+      "duration_s": 47.36,
       "tokens_in": null,
       "tokens_out": null,
       "estimated_usd": 0
     }
   },
   "run_history": [
+    {
+      "timestamp": "2026-12-03T23:43:48.391Z",
+      "status": "success",
+      "params": {
+        "mechanism": "RR-25",
+        "terms": ""
+      },
+      "records_fetched": 385,
+      "files_written": 1,
+      "duration_s": 47.36,
+      "warnings": {
+        "low_novelty": true
+      },
+      "cost": {
+        "api_calls": 48,
+        "duration_s": 47.36,
+        "tokens_in": null,
+        "tokens_out": null,
+        "estimated_usd": 0
+      }
+    },
     {
       "timestamp": "2026-12-03T23:41:26.429Z",
       "status": "success",
@@ -423,28 +444,6 @@
       "cost": {
         "api_calls": 48,
         "duration_s": 47.56,
-        "tokens_in": null,
-        "tokens_out": null,
-        "estimated_usd": 0
-      }
-    },
-    {
-      "timestamp": "2026-12-03T22:53:11.157Z",
-      "status": "partial",
-      "params": {
-        "mechanism": "RR-25",
-        "terms": ""
-      },
-      "records_fetched": 385,
-      "files_written": 1,
-      "duration_s": 56.28,
-      "error": "search openalex canon \"recognition versus recall memory\": api.openalex.org upstream cooldown is 4122s; checkpoint and resume later · search semantic-scholar recent \"recognition versus recall memory\": Request failed after 3 attempts: HTTP 500 Internal Server Error for api.semanticscholar.org/graph/v1/paper/search",
-      "warnings": {
-        "low_novelty": true
-      },
-      "cost": {
-        "api_calls": 54,
-        "duration_s": 56.28,
         "tokens_in": null,
         "tokens_out": null,
         "estimated_usd": 0
