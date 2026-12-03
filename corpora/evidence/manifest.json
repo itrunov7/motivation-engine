@@ -6,7 +6,7 @@
   ],
   "connector_version": "3.0.0",
   "last_run": {
-    "timestamp": "2026-12-03T23:38:45.912Z",
+    "timestamp": "2026-12-03T23:41:26.429Z",
     "status": "success",
     "params": {
       "mechanism": "RR-25",
@@ -14,19 +14,40 @@
     },
     "records_fetched": 385,
     "files_written": 1,
-    "duration_s": 47.26,
+    "duration_s": 47.44,
     "warnings": {
       "low_novelty": true
     },
     "cost": {
       "api_calls": 48,
-      "duration_s": 47.26,
+      "duration_s": 47.44,
       "tokens_in": null,
       "tokens_out": null,
       "estimated_usd": 0
     }
   },
   "run_history": [
+    {
+      "timestamp": "2026-12-03T23:41:26.429Z",
+      "status": "success",
+      "params": {
+        "mechanism": "RR-25",
+        "terms": ""
+      },
+      "records_fetched": 385,
+      "files_written": 1,
+      "duration_s": 47.44,
+      "warnings": {
+        "low_novelty": true
+      },
+      "cost": {
+        "api_calls": 48,
+        "duration_s": 47.44,
+        "tokens_in": null,
+        "tokens_out": null,
+        "estimated_usd": 0
+      }
+    },
     {
       "timestamp": "2026-12-03T23:38:45.912Z",
       "status": "success",
@@ -424,28 +445,6 @@
       "cost": {
         "api_calls": 54,
         "duration_s": 56.28,
-        "tokens_in": null,
-        "tokens_out": null,
-        "estimated_usd": 0
-      }
-    },
-    {
-      "timestamp": "2026-12-03T22:51:17.933Z",
-      "status": "partial",
-      "params": {
-        "mechanism": "RR-25",
-        "terms": ""
-      },
-      "records_fetched": 385,
-      "files_written": 0,
-      "duration_s": 0.25,
-      "error": "upstream API quota requires a later continuation; logical run RR-25-mx85fi2e checkpointed at query 1/1050",
-      "warnings": {
-        "resume_required": true
-      },
-      "cost": {
-        "api_calls": 1,
-        "duration_s": 0.25,
         "tokens_in": null,
         "tokens_out": null,
         "estimated_usd": 0
