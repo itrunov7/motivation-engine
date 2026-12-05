@@ -6,27 +6,50 @@
   ],
   "connector_version": "3.0.0",
   "last_run": {
-    "timestamp": "2026-12-05T12:55:03.846Z",
-    "status": "success",
+    "timestamp": "2026-12-05T12:57:06.464Z",
+    "status": "partial",
     "params": {
       "mechanism": "RR-25",
       "terms": ""
     },
     "records_fetched": 386,
     "files_written": 1,
-    "duration_s": 50.3,
+    "duration_s": 218.09,
+    "error": "search openalex canon \"recognition versus recall memory\": Request failed after 3 attempts: HTTP 429 Too Many Requests for api.openalex.org/works",
     "warnings": {
       "low_novelty": true
     },
     "cost": {
-      "api_calls": 48,
-      "duration_s": 50.3,
+      "api_calls": 54,
+      "duration_s": 218.09,
       "tokens_in": null,
       "tokens_out": null,
       "estimated_usd": 0
     }
   },
   "run_history": [
+    {
+      "timestamp": "2026-12-05T12:57:06.464Z",
+      "status": "partial",
+      "params": {
+        "mechanism": "RR-25",
+        "terms": ""
+      },
+      "records_fetched": 386,
+      "files_written": 1,
+      "duration_s": 218.09,
+      "error": "search openalex canon \"recognition versus recall memory\": Request failed after 3 attempts: HTTP 429 Too Many Requests for api.openalex.org/works",
+      "warnings": {
+        "low_novelty": true
+      },
+      "cost": {
+        "api_calls": 54,
+        "duration_s": 218.09,
+        "tokens_in": null,
+        "tokens_out": null,
+        "estimated_usd": 0
+      }
+    },
     {
       "timestamp": "2026-12-05T12:55:03.846Z",
       "status": "success",
@@ -430,27 +453,6 @@
         "tokens_out": null,
         "estimated_usd": 0
       }
-    },
-    {
-      "timestamp": "2026-12-05T11:53:08.070Z",
-      "status": "success",
-      "params": {
-        "mechanism": "RR-25",
-        "terms": ""
-      },
-      "records_fetched": 385,
-      "files_written": 1,
-      "duration_s": 47.84,
-      "warnings": {
-        "low_novelty": true
-      },
-      "cost": {
-        "api_calls": 48,
-        "duration_s": 47.84,
-        "tokens_in": null,
-        "tokens_out": null,
-        "estimated_usd": 0
-      }
     }
   ],
   "data_files": [
@@ -709,7 +711,7 @@
     {
       "path": "RR-25.json",
       "records": 386,
-      "bytes": 1838785,
+      "bytes": 1839232,
       "categories": {
         "foundational": 13,
         "meta-analysis": 14,
