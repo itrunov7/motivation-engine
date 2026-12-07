@@ -6,27 +6,52 @@
   ],
   "connector_version": "3.0.0",
   "last_run": {
-    "timestamp": "2026-12-07T21:07:42.334Z",
-    "status": "success",
+    "timestamp": "2026-12-07T21:09:31.381Z",
+    "status": "partial",
     "params": {
       "mechanism": "RR-25",
       "terms": "recognition versus recall memory b2b enterprise;recognition memory advantage retrieval b2b enterprise;menu selection versus command recall b2b enterprise"
     },
     "records_fetched": 387,
     "files_written": 1,
-    "duration_s": 39.69,
+    "duration_s": 40.57,
+    "error": "search semantic-scholar canon \"recognition memory advantage retrieval b2b enterprise\": Request failed after 3 attempts: HTTP 429  for api.semanticscholar.org/graph/v1/paper/search",
     "warnings": {
+      "s2_throttled": true,
       "low_novelty": true
     },
     "cost": {
       "api_calls": 42,
-      "duration_s": 39.69,
+      "duration_s": 40.57,
       "tokens_in": null,
       "tokens_out": null,
       "estimated_usd": 0
     }
   },
   "run_history": [
+    {
+      "timestamp": "2026-12-07T21:09:31.381Z",
+      "status": "partial",
+      "params": {
+        "mechanism": "RR-25",
+        "terms": "recognition versus recall memory b2b enterprise;recognition memory advantage retrieval b2b enterprise;menu selection versus command recall b2b enterprise"
+      },
+      "records_fetched": 387,
+      "files_written": 1,
+      "duration_s": 40.57,
+      "error": "search semantic-scholar canon \"recognition memory advantage retrieval b2b enterprise\": Request failed after 3 attempts: HTTP 429  for api.semanticscholar.org/graph/v1/paper/search",
+      "warnings": {
+        "s2_throttled": true,
+        "low_novelty": true
+      },
+      "cost": {
+        "api_calls": 42,
+        "duration_s": 40.57,
+        "tokens_in": null,
+        "tokens_out": null,
+        "estimated_usd": 0
+      }
+    },
     {
       "timestamp": "2026-12-07T21:07:42.334Z",
       "status": "success",
@@ -452,28 +477,6 @@
         "tokens_out": null,
         "estimated_usd": 0
       }
-    },
-    {
-      "timestamp": "2026-12-07T20:26:49.107Z",
-      "status": "partial",
-      "params": {
-        "mechanism": "CO-19",
-        "terms": "competence need satisfaction self-determination subscription retention;perceived competence technology use subscription retention;self-efficacy interface use subscription retention"
-      },
-      "records_fetched": 135,
-      "files_written": 0,
-      "duration_s": 0.14,
-      "error": "upstream API quota requires a later continuation; logical run CO-19-mxdq13tj checkpointed at query 1/630",
-      "warnings": {
-        "resume_required": true
-      },
-      "cost": {
-        "api_calls": 1,
-        "duration_s": 0.14,
-        "tokens_in": null,
-        "tokens_out": null,
-        "estimated_usd": 0
-      }
     }
   ],
   "data_files": [
@@ -744,7 +747,7 @@
     {
       "path": "RR-25.json",
       "records": 387,
-      "bytes": 1842143,
+      "bytes": 1842685,
       "categories": {
         "foundational": 13,
         "meta-analysis": 14,
