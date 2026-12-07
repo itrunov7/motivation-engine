@@ -6,7 +6,7 @@
   ],
   "connector_version": "3.0.0",
   "last_run": {
-    "timestamp": "2026-12-07T23:17:13.173Z",
+    "timestamp": "2026-12-07T23:18:32.864Z",
     "status": "partial",
     "params": {
       "mechanism": "RR-25",
@@ -14,20 +14,42 @@
     },
     "records_fetched": 387,
     "files_written": 0,
-    "duration_s": 0.24,
-    "error": "upstream API quota requires a later continuation; logical run RR-25-mxdvr52a checkpointed at query 20/630",
+    "duration_s": 0.32,
+    "error": "upstream API quota requires a later continuation; logical run RR-25-mxdvr52a checkpointed at query 21/630",
     "warnings": {
       "resume_required": true
     },
     "cost": {
       "api_calls": 1,
-      "duration_s": 0.24,
+      "duration_s": 0.32,
       "tokens_in": null,
       "tokens_out": null,
       "estimated_usd": 0
     }
   },
   "run_history": [
+    {
+      "timestamp": "2026-12-07T23:18:32.864Z",
+      "status": "partial",
+      "params": {
+        "mechanism": "RR-25",
+        "terms": "recognition versus recall memory b2b enterprise;recognition memory advantage retrieval b2b enterprise;menu selection versus command recall b2b enterprise"
+      },
+      "records_fetched": 387,
+      "files_written": 0,
+      "duration_s": 0.32,
+      "error": "upstream API quota requires a later continuation; logical run RR-25-mxdvr52a checkpointed at query 21/630",
+      "warnings": {
+        "resume_required": true
+      },
+      "cost": {
+        "api_calls": 1,
+        "duration_s": 0.32,
+        "tokens_in": null,
+        "tokens_out": null,
+        "estimated_usd": 0
+      }
+    },
     {
       "timestamp": "2026-12-07T23:17:13.173Z",
       "status": "partial",
@@ -447,27 +469,6 @@
       "cost": {
         "api_calls": 43,
         "duration_s": 42.54,
-        "tokens_in": null,
-        "tokens_out": null,
-        "estimated_usd": 0
-      }
-    },
-    {
-      "timestamp": "2026-12-07T22:32:54.617Z",
-      "status": "success",
-      "params": {
-        "mechanism": "RR-25",
-        "terms": "recognition versus recall memory b2b enterprise;recognition memory advantage retrieval b2b enterprise;menu selection versus command recall b2b enterprise"
-      },
-      "records_fetched": 387,
-      "files_written": 1,
-      "duration_s": 38.54,
-      "warnings": {
-        "low_novelty": true
-      },
-      "cost": {
-        "api_calls": 40,
-        "duration_s": 38.54,
         "tokens_in": null,
         "tokens_out": null,
         "estimated_usd": 0
