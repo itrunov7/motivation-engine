@@ -6,29 +6,50 @@
   ],
   "connector_version": "3.0.0",
   "last_run": {
-    "timestamp": "2026-12-07T21:58:40.478Z",
+    "timestamp": "2026-12-07T22:01:00.510Z",
     "status": "partial",
     "params": {
       "mechanism": "RR-25",
       "terms": "recognition versus recall memory b2b enterprise;recognition memory advantage retrieval b2b enterprise;menu selection versus command recall b2b enterprise"
     },
     "records_fetched": 387,
-    "files_written": 1,
-    "duration_s": 45.4,
-    "error": "search semantic-scholar application \"recognition memory advantage retrieval b2b enterprise applied intervention\": Request failed after 3 attempts: HTTP 429  for api.semanticscholar.org/graph/v1/paper/search",
+    "files_written": 0,
+    "duration_s": 0.45,
+    "error": "upstream API quota requires a later continuation; logical run RR-25-mxdte8h2 checkpointed at query 1/630",
     "warnings": {
-      "s2_throttled": true,
-      "low_novelty": true
+      "resume_required": true
     },
     "cost": {
-      "api_calls": 43,
-      "duration_s": 45.4,
+      "api_calls": 1,
+      "duration_s": 0.45,
       "tokens_in": null,
       "tokens_out": null,
       "estimated_usd": 0
     }
   },
   "run_history": [
+    {
+      "timestamp": "2026-12-07T22:01:00.510Z",
+      "status": "partial",
+      "params": {
+        "mechanism": "RR-25",
+        "terms": "recognition versus recall memory b2b enterprise;recognition memory advantage retrieval b2b enterprise;menu selection versus command recall b2b enterprise"
+      },
+      "records_fetched": 387,
+      "files_written": 0,
+      "duration_s": 0.45,
+      "error": "upstream API quota requires a later continuation; logical run RR-25-mxdte8h2 checkpointed at query 1/630",
+      "warnings": {
+        "resume_required": true
+      },
+      "cost": {
+        "api_calls": 1,
+        "duration_s": 0.45,
+        "tokens_in": null,
+        "tokens_out": null,
+        "estimated_usd": 0
+      }
+    },
     {
       "timestamp": "2026-12-07T21:58:40.478Z",
       "status": "partial",
@@ -451,29 +472,6 @@
       "cost": {
         "api_calls": 41,
         "duration_s": 39.14,
-        "tokens_in": null,
-        "tokens_out": null,
-        "estimated_usd": 0
-      }
-    },
-    {
-      "timestamp": "2026-12-07T21:11:22.804Z",
-      "status": "partial",
-      "params": {
-        "mechanism": "RR-25",
-        "terms": "recognition versus recall memory b2b enterprise;recognition memory advantage retrieval b2b enterprise;menu selection versus command recall b2b enterprise"
-      },
-      "records_fetched": 387,
-      "files_written": 1,
-      "duration_s": 47.83,
-      "error": "search semantic-scholar critique \"recognition versus recall memory b2b enterprise critique criticism\": Request failed after 3 attempts: HTTP 429  for api.semanticscholar.org/graph/v1/paper/search · search semantic-scholar application \"recognition memory advantage retrieval b2b enterprise applied intervention\": Request failed after 3 attempts: HTTP 429  for api.semanticscholar.org/graph/v1/paper/search",
-      "warnings": {
-        "s2_throttled": true,
-        "low_novelty": true
-      },
-      "cost": {
-        "api_calls": 45,
-        "duration_s": 47.83,
         "tokens_in": null,
         "tokens_out": null,
         "estimated_usd": 0
