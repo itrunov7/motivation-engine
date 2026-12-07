@@ -6,27 +6,292 @@
   ],
   "connector_version": "3.0.0",
   "last_run": {
-    "timestamp": "2026-12-07T19:15:07.306Z",
-    "status": "success",
+    "timestamp": "2026-12-07T20:26:50.563Z",
+    "status": "partial",
     "params": {
-      "mechanism": "RR-25",
-      "terms": ""
+      "mechanism": "FB-21",
+      "terms": "response time human computer interaction subscription retention;system feedback latency user perception subscription retention;interaction latency tolerance thresholds subscription retention"
     },
-    "records_fetched": 386,
-    "files_written": 1,
-    "duration_s": 47.24,
+    "records_fetched": 67,
+    "files_written": 0,
+    "duration_s": 0.16,
+    "error": "upstream API quota requires a later continuation; logical run FB-21-mxdq14xy checkpointed at query 1/630",
     "warnings": {
-      "low_novelty": true
+      "resume_required": true
     },
     "cost": {
-      "api_calls": 48,
-      "duration_s": 47.24,
+      "api_calls": 1,
+      "duration_s": 0.16,
       "tokens_in": null,
       "tokens_out": null,
       "estimated_usd": 0
     }
   },
   "run_history": [
+    {
+      "timestamp": "2026-12-07T20:26:50.563Z",
+      "status": "partial",
+      "params": {
+        "mechanism": "FB-21",
+        "terms": "response time human computer interaction subscription retention;system feedback latency user perception subscription retention;interaction latency tolerance thresholds subscription retention"
+      },
+      "records_fetched": 67,
+      "files_written": 0,
+      "duration_s": 0.16,
+      "error": "upstream API quota requires a later continuation; logical run FB-21-mxdq14xy checkpointed at query 1/630",
+      "warnings": {
+        "resume_required": true
+      },
+      "cost": {
+        "api_calls": 1,
+        "duration_s": 0.16,
+        "tokens_in": null,
+        "tokens_out": null,
+        "estimated_usd": 0
+      }
+    },
+    {
+      "timestamp": "2026-12-07T20:26:50.065Z",
+      "status": "partial",
+      "params": {
+        "mechanism": "ER-22",
+        "terms": "error recovery user interface subscription retention;undo reversibility interaction design subscription retention;error message comprehension usability subscription retention"
+      },
+      "records_fetched": 54,
+      "files_written": 0,
+      "duration_s": 0.16,
+      "error": "upstream API quota requires a later continuation; logical run ER-22-mxdq14k3 checkpointed at query 1/630",
+      "warnings": {
+        "resume_required": true
+      },
+      "cost": {
+        "api_calls": 1,
+        "duration_s": 0.16,
+        "tokens_in": null,
+        "tokens_out": null,
+        "estimated_usd": 0
+      }
+    },
+    {
+      "timestamp": "2026-12-07T20:26:49.593Z",
+      "status": "partial",
+      "params": {
+        "mechanism": "DE-23",
+        "terms": "default effect decision making subscription retention;default option organ donation policy subscription retention;effort reduction friction conversion subscription retention"
+      },
+      "records_fetched": 65,
+      "files_written": 0,
+      "duration_s": 0.13,
+      "error": "upstream API quota requires a later continuation; logical run DE-23-mxdq1470 checkpointed at query 1/630",
+      "warnings": {
+        "resume_required": true
+      },
+      "cost": {
+        "api_calls": 1,
+        "duration_s": 0.13,
+        "tokens_in": null,
+        "tokens_out": null,
+        "estimated_usd": 0
+      }
+    },
+    {
+      "timestamp": "2026-12-07T20:26:49.107Z",
+      "status": "partial",
+      "params": {
+        "mechanism": "CO-19",
+        "terms": "competence need satisfaction self-determination subscription retention;perceived competence technology use subscription retention;self-efficacy interface use subscription retention"
+      },
+      "records_fetched": 135,
+      "files_written": 0,
+      "duration_s": 0.14,
+      "error": "upstream API quota requires a later continuation; logical run CO-19-mxdq13tj checkpointed at query 1/630",
+      "warnings": {
+        "resume_required": true
+      },
+      "cost": {
+        "api_calls": 1,
+        "duration_s": 0.14,
+        "tokens_in": null,
+        "tokens_out": null,
+        "estimated_usd": 0
+      }
+    },
+    {
+      "timestamp": "2026-12-07T20:26:48.608Z",
+      "status": "partial",
+      "params": {
+        "mechanism": "AU-20",
+        "terms": "autonomy need satisfaction technology subscription retention;perceived control user interface subscription retention;user control reversibility undo subscription retention"
+      },
+      "records_fetched": 107,
+      "files_written": 0,
+      "duration_s": 0.16,
+      "error": "upstream API quota requires a later continuation; logical run AU-20-mw9igmqs checkpointed at query 3/630",
+      "warnings": {
+        "resume_required": true
+      },
+      "cost": {
+        "api_calls": 1,
+        "duration_s": 0.16,
+        "tokens_in": null,
+        "tokens_out": null,
+        "estimated_usd": 0
+      }
+    },
+    {
+      "timestamp": "2026-12-07T20:26:48.110Z",
+      "status": "partial",
+      "params": {
+        "mechanism": "AE-26",
+        "terms": "aesthetic usability effect subscription retention;what is beautiful is usable subscription retention;visual aesthetics perceived usability subscription retention"
+      },
+      "records_fetched": 76,
+      "files_written": 0,
+      "duration_s": 0.16,
+      "error": "upstream API quota requires a later continuation; logical run AE-26-mw9igme0 checkpointed at query 3/630",
+      "warnings": {
+        "resume_required": true
+      },
+      "cost": {
+        "api_calls": 1,
+        "duration_s": 0.16,
+        "tokens_in": null,
+        "tokens_out": null,
+        "estimated_usd": 0
+      }
+    },
+    {
+      "timestamp": "2026-12-07T20:26:33.813Z",
+      "status": "partial",
+      "params": {
+        "mechanism": "RR-25",
+        "terms": "recognition versus recall memory b2b enterprise;recognition memory advantage retrieval b2b enterprise;menu selection versus command recall b2b enterprise"
+      },
+      "records_fetched": 386,
+      "files_written": 0,
+      "duration_s": 14,
+      "error": "upstream API quota requires a later continuation; logical run RR-25-mxdq0s0y checkpointed at query 15/630",
+      "warnings": {
+        "resume_required": true
+      },
+      "cost": {
+        "api_calls": 16,
+        "duration_s": 14,
+        "tokens_in": null,
+        "tokens_out": null,
+        "estimated_usd": 0
+      }
+    },
+    {
+      "timestamp": "2026-12-07T20:26:28.938Z",
+      "status": "success",
+      "params": {
+        "mechanism": "FL-24",
+        "terms": "flow experience challenge skill balance b2b enterprise;flow state digital environments b2b enterprise;optimal experience engagement b2b enterprise"
+      },
+      "records_fetched": 1000,
+      "files_written": 1,
+      "duration_s": 4.56,
+      "warnings": {
+        "capped": true
+      },
+      "cost": {
+        "api_calls": 5,
+        "duration_s": 4.56,
+        "tokens_in": null,
+        "tokens_out": null,
+        "estimated_usd": 0
+      }
+    },
+    {
+      "timestamp": "2026-12-07T20:26:17.991Z",
+      "status": "partial",
+      "params": {
+        "mechanism": "FB-21",
+        "terms": "response time human computer interaction b2b enterprise;system feedback latency user perception b2b enterprise;interaction latency tolerance thresholds b2b enterprise"
+      },
+      "records_fetched": 67,
+      "files_written": 1,
+      "duration_s": 10.66,
+      "error": "search openalex canon \"response time human computer interaction b2b enterprise\": api.openalex.org upstream cooldown is 48141s; checkpoint and resume later · search openalex canon \"response time human computer interaction b2b enterprise\": api.openalex.org upstream cooldown is 24956s; checkpoint and resume later · search semantic-scholar application \"system feedback latency user perception b2b enterprise applied intervention\": Request failed after 3 attempts: HTTP 429  for api.semanticscholar.org/graph/v1/paper/search · search openalex critique \"system feedback latency user perception b2b enterprise critique criticism\": api.openalex.org upstream cooldown is 25577s; checkpoint and resume later",
+      "warnings": {
+        "s2_throttled": true
+      },
+      "cost": {
+        "api_calls": 13,
+        "duration_s": 10.66,
+        "tokens_in": null,
+        "tokens_out": null,
+        "estimated_usd": 0
+      }
+    },
+    {
+      "timestamp": "2026-12-07T20:25:43.636Z",
+      "status": "partial",
+      "params": {
+        "mechanism": "ER-22",
+        "terms": "error recovery user interface b2b enterprise;undo reversibility interaction design b2b enterprise;error message comprehension usability b2b enterprise"
+      },
+      "records_fetched": 54,
+      "files_written": 1,
+      "duration_s": 34.05,
+      "error": "search semantic-scholar critique \"error recovery user interface b2b enterprise critique criticism\": Request failed after 3 attempts: HTTP 429  for api.semanticscholar.org/graph/v1/paper/search",
+      "warnings": {
+        "s2_throttled": true,
+        "low_novelty": true
+      },
+      "cost": {
+        "api_calls": 35,
+        "duration_s": 34.05,
+        "tokens_in": null,
+        "tokens_out": null,
+        "estimated_usd": 0
+      }
+    },
+    {
+      "timestamp": "2026-12-07T20:25:16.554Z",
+      "status": "success",
+      "params": {
+        "mechanism": "DE-23",
+        "terms": "default effect decision making b2b enterprise;default option organ donation policy b2b enterprise;effort reduction friction conversion b2b enterprise"
+      },
+      "records_fetched": 65,
+      "files_written": 1,
+      "duration_s": 26.79,
+      "warnings": {
+        "low_novelty": true
+      },
+      "cost": {
+        "api_calls": 32,
+        "duration_s": 26.79,
+        "tokens_in": null,
+        "tokens_out": null,
+        "estimated_usd": 0
+      }
+    },
+    {
+      "timestamp": "2026-12-07T20:24:38.531Z",
+      "status": "partial",
+      "params": {
+        "mechanism": "CO-19",
+        "terms": "competence need satisfaction self-determination b2b enterprise;perceived competence technology use b2b enterprise;self-efficacy interface use b2b enterprise"
+      },
+      "records_fetched": 135,
+      "files_written": 1,
+      "duration_s": 37.72,
+      "error": "search semantic-scholar critique \"competence need satisfaction self-determination b2b enterprise critique criticism\": Request failed after 3 attempts: HTTP 429  for api.semanticscholar.org/graph/v1/paper/search",
+      "warnings": {
+        "s2_throttled": true,
+        "low_novelty": true
+      },
+      "cost": {
+        "api_calls": 36,
+        "duration_s": 37.72,
+        "tokens_in": null,
+        "tokens_out": null,
+        "estimated_usd": 0
+      }
+    },
     {
       "timestamp": "2026-12-07T19:15:07.306Z",
       "status": "success",
@@ -194,258 +459,6 @@
         "tokens_out": null,
         "estimated_usd": 0
       }
-    },
-    {
-      "timestamp": "2026-12-07T18:53:04.374Z",
-      "status": "success",
-      "params": {
-        "mechanism": "RR-25",
-        "terms": ""
-      },
-      "records_fetched": 386,
-      "files_written": 1,
-      "duration_s": 47.29,
-      "warnings": {
-        "low_novelty": true
-      },
-      "cost": {
-        "api_calls": 48,
-        "duration_s": 47.29,
-        "tokens_in": null,
-        "tokens_out": null,
-        "estimated_usd": 0
-      }
-    },
-    {
-      "timestamp": "2026-12-07T18:50:07.698Z",
-      "status": "success",
-      "params": {
-        "mechanism": "RR-25",
-        "terms": ""
-      },
-      "records_fetched": 386,
-      "files_written": 1,
-      "duration_s": 47.34,
-      "warnings": {
-        "low_novelty": true
-      },
-      "cost": {
-        "api_calls": 48,
-        "duration_s": 47.34,
-        "tokens_in": null,
-        "tokens_out": null,
-        "estimated_usd": 0
-      }
-    },
-    {
-      "timestamp": "2026-12-07T18:47:11.367Z",
-      "status": "success",
-      "params": {
-        "mechanism": "RR-25",
-        "terms": ""
-      },
-      "records_fetched": 386,
-      "files_written": 1,
-      "duration_s": 47.27,
-      "warnings": {
-        "low_novelty": true
-      },
-      "cost": {
-        "api_calls": 48,
-        "duration_s": 47.27,
-        "tokens_in": null,
-        "tokens_out": null,
-        "estimated_usd": 0
-      }
-    },
-    {
-      "timestamp": "2026-12-07T18:44:52.714Z",
-      "status": "success",
-      "params": {
-        "mechanism": "RR-25",
-        "terms": ""
-      },
-      "records_fetched": 386,
-      "files_written": 1,
-      "duration_s": 47.37,
-      "warnings": {
-        "low_novelty": true
-      },
-      "cost": {
-        "api_calls": 48,
-        "duration_s": 47.37,
-        "tokens_in": null,
-        "tokens_out": null,
-        "estimated_usd": 0
-      }
-    },
-    {
-      "timestamp": "2026-12-07T18:42:12.251Z",
-      "status": "success",
-      "params": {
-        "mechanism": "RR-25",
-        "terms": ""
-      },
-      "records_fetched": 386,
-      "files_written": 1,
-      "duration_s": 47.44,
-      "warnings": {
-        "low_novelty": true
-      },
-      "cost": {
-        "api_calls": 48,
-        "duration_s": 47.44,
-        "tokens_in": null,
-        "tokens_out": null,
-        "estimated_usd": 0
-      }
-    },
-    {
-      "timestamp": "2026-12-07T18:39:38.262Z",
-      "status": "success",
-      "params": {
-        "mechanism": "RR-25",
-        "terms": ""
-      },
-      "records_fetched": 386,
-      "files_written": 1,
-      "duration_s": 47.57,
-      "warnings": {
-        "low_novelty": true
-      },
-      "cost": {
-        "api_calls": 48,
-        "duration_s": 47.57,
-        "tokens_in": null,
-        "tokens_out": null,
-        "estimated_usd": 0
-      }
-    },
-    {
-      "timestamp": "2026-12-07T18:36:43.608Z",
-      "status": "success",
-      "params": {
-        "mechanism": "RR-25",
-        "terms": ""
-      },
-      "records_fetched": 386,
-      "files_written": 1,
-      "duration_s": 47.28,
-      "warnings": {
-        "low_novelty": true
-      },
-      "cost": {
-        "api_calls": 48,
-        "duration_s": 47.28,
-        "tokens_in": null,
-        "tokens_out": null,
-        "estimated_usd": 0
-      }
-    },
-    {
-      "timestamp": "2026-12-07T18:33:45.088Z",
-      "status": "success",
-      "params": {
-        "mechanism": "RR-25",
-        "terms": ""
-      },
-      "records_fetched": 386,
-      "files_written": 1,
-      "duration_s": 47.28,
-      "warnings": {
-        "low_novelty": true
-      },
-      "cost": {
-        "api_calls": 48,
-        "duration_s": 47.28,
-        "tokens_in": null,
-        "tokens_out": null,
-        "estimated_usd": 0
-      }
-    },
-    {
-      "timestamp": "2026-12-07T18:31:36.061Z",
-      "status": "success",
-      "params": {
-        "mechanism": "RR-25",
-        "terms": ""
-      },
-      "records_fetched": 386,
-      "files_written": 1,
-      "duration_s": 47.33,
-      "warnings": {
-        "low_novelty": true
-      },
-      "cost": {
-        "api_calls": 48,
-        "duration_s": 47.33,
-        "tokens_in": null,
-        "tokens_out": null,
-        "estimated_usd": 0
-      }
-    },
-    {
-      "timestamp": "2026-12-07T18:29:25.129Z",
-      "status": "success",
-      "params": {
-        "mechanism": "RR-25",
-        "terms": ""
-      },
-      "records_fetched": 386,
-      "files_written": 1,
-      "duration_s": 47.58,
-      "warnings": {
-        "low_novelty": true
-      },
-      "cost": {
-        "api_calls": 48,
-        "duration_s": 47.58,
-        "tokens_in": null,
-        "tokens_out": null,
-        "estimated_usd": 0
-      }
-    },
-    {
-      "timestamp": "2026-12-07T18:26:48.716Z",
-      "status": "success",
-      "params": {
-        "mechanism": "RR-25",
-        "terms": ""
-      },
-      "records_fetched": 386,
-      "files_written": 1,
-      "duration_s": 47.34,
-      "warnings": {
-        "low_novelty": true
-      },
-      "cost": {
-        "api_calls": 48,
-        "duration_s": 47.34,
-        "tokens_in": null,
-        "tokens_out": null,
-        "estimated_usd": 0
-      }
-    },
-    {
-      "timestamp": "2026-12-07T18:24:39.172Z",
-      "status": "success",
-      "params": {
-        "mechanism": "RR-25",
-        "terms": ""
-      },
-      "records_fetched": 386,
-      "files_written": 1,
-      "duration_s": 47.36,
-      "warnings": {
-        "low_novelty": true
-      },
-      "cost": {
-        "api_calls": 48,
-        "duration_s": 47.36,
-        "tokens_in": null,
-        "tokens_out": null,
-        "estimated_usd": 0
-      }
     }
   ],
   "data_files": [
@@ -511,26 +524,26 @@
     },
     {
       "path": "CO-19.json",
-      "records": 129,
-      "bytes": 363229,
+      "records": 135,
+      "bytes": 361201,
       "categories": {
         "foundational": 2,
         "meta-analysis": 3,
         "replication": 8,
         "dissent": 15,
-        "recent": 110
+        "recent": 116
       }
     },
     {
       "path": "DE-23.json",
-      "records": 63,
-      "bytes": 175518,
+      "records": 65,
+      "bytes": 172035,
       "categories": {
         "foundational": 3,
         "meta-analysis": 0,
         "replication": 1,
         "dissent": 7,
-        "recent": 33
+        "recent": 34
       }
     },
     {
@@ -547,20 +560,32 @@
     },
     {
       "path": "ER-22.json",
-      "records": 50,
-      "bytes": 144831,
+      "records": 54,
+      "bytes": 153437,
       "categories": {
         "foundational": 0,
         "meta-analysis": 1,
         "replication": 0,
         "dissent": 1,
-        "recent": 38
+        "recent": 42
+      }
+    },
+    {
+      "path": "FB-21.json",
+      "records": 67,
+      "bytes": 176545,
+      "categories": {
+        "foundational": 0,
+        "meta-analysis": 0,
+        "replication": 2,
+        "dissent": 1,
+        "recent": 51
       }
     },
     {
       "path": "FL-24.json",
       "records": 1000,
-      "bytes": 8141257,
+      "bytes": 8141423,
       "categories": {
         "foundational": 38,
         "meta-analysis": 28,

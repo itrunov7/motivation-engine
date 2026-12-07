@@ -1,11 +1,11 @@
 {
   "version": "0.1.0",
-  "generated_at": "2026-11-16T16:53:54.321Z",
+  "generated_at": "2026-12-07T20:26:53.985Z",
   "config_version": "0.3.0",
-  "matrix_generated_at": "2026-11-16T16:53:53.981Z",
+  "matrix_generated_at": "2026-12-07T20:26:53.396Z",
   "budget": {
-    "month": "2026-11",
-    "monthly_remaining_calls": 19448,
+    "month": "2026-12",
+    "monthly_remaining_calls": 19473,
     "monthly_budget_share": 0.5,
     "estimated_calls_per_task": 150,
     "budget_max_tasks": 64,
@@ -13,81 +13,9 @@
     "effective_max_tasks": 12
   },
   "candidate_count": 390,
-  "low_novelty_skipped": 2,
+  "low_novelty_skipped": 5,
   "evidence_exhausted_skipped": 0,
   "tasks": [
-    {
-      "gap_cell": {
-        "pack": "core-ux",
-        "segment": "b2b",
-        "status": "red",
-        "gaps": [
-          "saturation_reached",
-          "corpus_size_vs_field_estimate",
-          "source_diversity",
-          "recency_balance",
-          "realization_density"
-        ],
-        "segment_evidence": "general_only"
-      },
-      "mechanism": "CO-19",
-      "segment": "b2b",
-      "importance": 4.35,
-      "suggested_evidence_terms": [
-        "competence need satisfaction self-determination b2b enterprise",
-        "perceived competence technology use b2b enterprise",
-        "self-efficacy interface use b2b enterprise"
-      ],
-      "reason": "red cell core-ux×b2b: saturation_reached unmeasured (needs ≥0.80), corpus_size_vs_field_estimate unmeasured (needs ≥0.20), source_diversity unmeasured (needs ≥0.75), recency_balance unmeasured (needs ≥0.15); segment evidence general_only (segment-specific harvest needed); member mechanism CO-19 is a candidate — no evidence yet"
-    },
-    {
-      "gap_cell": {
-        "pack": "core-ux",
-        "segment": "b2b",
-        "status": "red",
-        "gaps": [
-          "saturation_reached",
-          "corpus_size_vs_field_estimate",
-          "source_diversity",
-          "recency_balance",
-          "realization_density"
-        ],
-        "segment_evidence": "general_only"
-      },
-      "mechanism": "DE-23",
-      "segment": "b2b",
-      "importance": 4.35,
-      "suggested_evidence_terms": [
-        "default effect decision making b2b enterprise",
-        "default option organ donation policy b2b enterprise",
-        "effort reduction friction conversion b2b enterprise"
-      ],
-      "reason": "red cell core-ux×b2b: saturation_reached unmeasured (needs ≥0.80), corpus_size_vs_field_estimate unmeasured (needs ≥0.20), source_diversity unmeasured (needs ≥0.75), recency_balance unmeasured (needs ≥0.15); segment evidence general_only (segment-specific harvest needed); member mechanism DE-23 is a candidate — no evidence yet"
-    },
-    {
-      "gap_cell": {
-        "pack": "core-ux",
-        "segment": "b2b",
-        "status": "red",
-        "gaps": [
-          "saturation_reached",
-          "corpus_size_vs_field_estimate",
-          "source_diversity",
-          "recency_balance",
-          "realization_density"
-        ],
-        "segment_evidence": "general_only"
-      },
-      "mechanism": "ER-22",
-      "segment": "b2b",
-      "importance": 4.35,
-      "suggested_evidence_terms": [
-        "error recovery user interface b2b enterprise",
-        "undo reversibility interaction design b2b enterprise",
-        "error message comprehension usability b2b enterprise"
-      ],
-      "reason": "red cell core-ux×b2b: saturation_reached unmeasured (needs ≥0.80), corpus_size_vs_field_estimate unmeasured (needs ≥0.20), source_diversity unmeasured (needs ≥0.75), recency_balance unmeasured (needs ≥0.15); segment evidence general_only (segment-specific harvest needed); member mechanism ER-22 is a candidate — no evidence yet"
-    },
     {
       "gap_cell": {
         "pack": "core-ux",
@@ -303,6 +231,78 @@
         "interaction latency tolerance thresholds subscription retention"
       ],
       "reason": "red cell core-ux×subscription: saturation_reached unmeasured (needs ≥0.80), corpus_size_vs_field_estimate unmeasured (needs ≥0.20), source_diversity unmeasured (needs ≥0.75), recency_balance unmeasured (needs ≥0.15); segment evidence general_only (segment-specific harvest needed); member mechanism FB-21 is a candidate — no evidence yet"
+    },
+    {
+      "gap_cell": {
+        "pack": "core-ux",
+        "segment": "subscription",
+        "status": "red",
+        "gaps": [
+          "saturation_reached",
+          "corpus_size_vs_field_estimate",
+          "source_diversity",
+          "recency_balance",
+          "realization_density"
+        ],
+        "segment_evidence": "general_only"
+      },
+      "mechanism": "FL-24",
+      "segment": "subscription",
+      "importance": 4.06,
+      "suggested_evidence_terms": [
+        "flow experience challenge skill balance subscription retention",
+        "flow state digital environments subscription retention",
+        "optimal experience engagement subscription retention"
+      ],
+      "reason": "red cell core-ux×subscription: saturation_reached unmeasured (needs ≥0.80), corpus_size_vs_field_estimate unmeasured (needs ≥0.20), source_diversity unmeasured (needs ≥0.75), recency_balance unmeasured (needs ≥0.15); segment evidence general_only (segment-specific harvest needed); member mechanism FL-24 is a candidate — no evidence yet"
+    },
+    {
+      "gap_cell": {
+        "pack": "core-ux",
+        "segment": "subscription",
+        "status": "red",
+        "gaps": [
+          "saturation_reached",
+          "corpus_size_vs_field_estimate",
+          "source_diversity",
+          "recency_balance",
+          "realization_density"
+        ],
+        "segment_evidence": "general_only"
+      },
+      "mechanism": "RR-25",
+      "segment": "subscription",
+      "importance": 4.06,
+      "suggested_evidence_terms": [
+        "recognition versus recall memory subscription retention",
+        "recognition memory advantage retrieval subscription retention",
+        "menu selection versus command recall subscription retention"
+      ],
+      "reason": "red cell core-ux×subscription: saturation_reached unmeasured (needs ≥0.80), corpus_size_vs_field_estimate unmeasured (needs ≥0.20), source_diversity unmeasured (needs ≥0.75), recency_balance unmeasured (needs ≥0.15); segment evidence general_only (segment-specific harvest needed); member mechanism RR-25 is a candidate — no evidence yet"
+    },
+    {
+      "gap_cell": {
+        "pack": "core-ux",
+        "segment": "web-saas",
+        "status": "red",
+        "gaps": [
+          "saturation_reached",
+          "corpus_size_vs_field_estimate",
+          "source_diversity",
+          "recency_balance",
+          "realization_density"
+        ],
+        "segment_evidence": "general_only"
+      },
+      "mechanism": "AE-26",
+      "segment": "web-saas",
+      "importance": 3.77,
+      "suggested_evidence_terms": [
+        "aesthetic usability effect saas onboarding",
+        "what is beautiful is usable saas onboarding",
+        "visual aesthetics perceived usability saas onboarding"
+      ],
+      "reason": "red cell core-ux×web-saas: saturation_reached unmeasured (needs ≥0.80), corpus_size_vs_field_estimate unmeasured (needs ≥0.20), source_diversity unmeasured (needs ≥0.75), recency_balance unmeasured (needs ≥0.15); segment evidence general_only (segment-specific harvest needed); member mechanism AE-26 is a candidate — no evidence yet"
     }
   ]
 }
