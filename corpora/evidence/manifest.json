@@ -6,28 +6,52 @@
   ],
   "connector_version": "3.0.0",
   "last_run": {
-    "timestamp": "2026-12-07T20:26:50.563Z",
+    "timestamp": "2026-12-07T20:28:46.792Z",
     "status": "partial",
     "params": {
-      "mechanism": "FB-21",
-      "terms": "response time human computer interaction subscription retention;system feedback latency user perception subscription retention;interaction latency tolerance thresholds subscription retention"
+      "mechanism": "RR-25",
+      "terms": "recognition versus recall memory b2b enterprise;recognition memory advantage retrieval b2b enterprise;menu selection versus command recall b2b enterprise"
     },
-    "records_fetched": 67,
-    "files_written": 0,
-    "duration_s": 0.16,
-    "error": "upstream API quota requires a later continuation; logical run FB-21-mxdq14xy checkpointed at query 1/630",
+    "records_fetched": 387,
+    "files_written": 1,
+    "duration_s": 27.45,
+    "error": "search openalex replication \"recognition versus recall memory b2b enterprise replication\": api.openalex.org upstream cooldown is 12793s; checkpoint and resume later · search semantic-scholar application \"recognition memory advantage retrieval b2b enterprise applied intervention\": Request failed after 3 attempts: HTTP 429  for api.semanticscholar.org/graph/v1/paper/search",
     "warnings": {
-      "resume_required": true
+      "s2_throttled": true,
+      "low_novelty": true
     },
     "cost": {
-      "api_calls": 1,
-      "duration_s": 0.16,
+      "api_calls": 27,
+      "duration_s": 27.45,
       "tokens_in": null,
       "tokens_out": null,
       "estimated_usd": 0
     }
   },
   "run_history": [
+    {
+      "timestamp": "2026-12-07T20:28:46.792Z",
+      "status": "partial",
+      "params": {
+        "mechanism": "RR-25",
+        "terms": "recognition versus recall memory b2b enterprise;recognition memory advantage retrieval b2b enterprise;menu selection versus command recall b2b enterprise"
+      },
+      "records_fetched": 387,
+      "files_written": 1,
+      "duration_s": 27.45,
+      "error": "search openalex replication \"recognition versus recall memory b2b enterprise replication\": api.openalex.org upstream cooldown is 12793s; checkpoint and resume later · search semantic-scholar application \"recognition memory advantage retrieval b2b enterprise applied intervention\": Request failed after 3 attempts: HTTP 429  for api.semanticscholar.org/graph/v1/paper/search",
+      "warnings": {
+        "s2_throttled": true,
+        "low_novelty": true
+      },
+      "cost": {
+        "api_calls": 27,
+        "duration_s": 27.45,
+        "tokens_in": null,
+        "tokens_out": null,
+        "estimated_usd": 0
+      }
+    },
     {
       "timestamp": "2026-12-07T20:26:50.563Z",
       "status": "partial",
@@ -438,27 +462,6 @@
         "tokens_out": null,
         "estimated_usd": 0
       }
-    },
-    {
-      "timestamp": "2026-12-07T18:55:15.809Z",
-      "status": "success",
-      "params": {
-        "mechanism": "RR-25",
-        "terms": ""
-      },
-      "records_fetched": 386,
-      "files_written": 1,
-      "duration_s": 47.43,
-      "warnings": {
-        "low_novelty": true
-      },
-      "cost": {
-        "api_calls": 48,
-        "duration_s": 47.43,
-        "tokens_in": null,
-        "tokens_out": null,
-        "estimated_usd": 0
-      }
     }
   ],
   "data_files": [
@@ -728,14 +731,14 @@
     },
     {
       "path": "RR-25.json",
-      "records": 386,
-      "bytes": 1836469,
+      "records": 387,
+      "bytes": 1843297,
       "categories": {
         "foundational": 13,
         "meta-analysis": 14,
         "replication": 65,
         "dissent": 87,
-        "recent": 167
+        "recent": 168
       }
     },
     {
