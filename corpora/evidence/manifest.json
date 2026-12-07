@@ -6,27 +6,52 @@
   ],
   "connector_version": "3.0.0",
   "last_run": {
-    "timestamp": "2026-12-07T21:02:02.210Z",
-    "status": "success",
+    "timestamp": "2026-12-07T21:04:41.910Z",
+    "status": "partial",
     "params": {
       "mechanism": "RR-25",
       "terms": "recognition versus recall memory b2b enterprise;recognition memory advantage retrieval b2b enterprise;menu selection versus command recall b2b enterprise"
     },
     "records_fetched": 387,
     "files_written": 1,
-    "duration_s": 41.48,
+    "duration_s": 53.84,
+    "error": "search semantic-scholar recent \"recognition versus recall memory b2b enterprise\": Request failed after 3 attempts: HTTP 429  for api.semanticscholar.org/graph/v1/paper/search · search semantic-scholar boundary \"recognition versus recall memory b2b enterprise boundary conditions moderators\": Request failed after 3 attempts: HTTP 429  for api.semanticscholar.org/graph/v1/paper/search",
     "warnings": {
+      "s2_throttled": true,
       "low_novelty": true
     },
     "cost": {
-      "api_calls": 41,
-      "duration_s": 41.48,
+      "api_calls": 47,
+      "duration_s": 53.84,
       "tokens_in": null,
       "tokens_out": null,
       "estimated_usd": 0
     }
   },
   "run_history": [
+    {
+      "timestamp": "2026-12-07T21:04:41.910Z",
+      "status": "partial",
+      "params": {
+        "mechanism": "RR-25",
+        "terms": "recognition versus recall memory b2b enterprise;recognition memory advantage retrieval b2b enterprise;menu selection versus command recall b2b enterprise"
+      },
+      "records_fetched": 387,
+      "files_written": 1,
+      "duration_s": 53.84,
+      "error": "search semantic-scholar recent \"recognition versus recall memory b2b enterprise\": Request failed after 3 attempts: HTTP 429  for api.semanticscholar.org/graph/v1/paper/search · search semantic-scholar boundary \"recognition versus recall memory b2b enterprise boundary conditions moderators\": Request failed after 3 attempts: HTTP 429  for api.semanticscholar.org/graph/v1/paper/search",
+      "warnings": {
+        "s2_throttled": true,
+        "low_novelty": true
+      },
+      "cost": {
+        "api_calls": 47,
+        "duration_s": 53.84,
+        "tokens_in": null,
+        "tokens_out": null,
+        "estimated_usd": 0
+      }
+    },
     {
       "timestamp": "2026-12-07T21:02:02.210Z",
       "status": "success",
@@ -452,28 +477,6 @@
         "tokens_out": null,
         "estimated_usd": 0
       }
-    },
-    {
-      "timestamp": "2026-12-07T20:26:48.110Z",
-      "status": "partial",
-      "params": {
-        "mechanism": "AE-26",
-        "terms": "aesthetic usability effect subscription retention;what is beautiful is usable subscription retention;visual aesthetics perceived usability subscription retention"
-      },
-      "records_fetched": 76,
-      "files_written": 0,
-      "duration_s": 0.16,
-      "error": "upstream API quota requires a later continuation; logical run AE-26-mw9igme0 checkpointed at query 3/630",
-      "warnings": {
-        "resume_required": true
-      },
-      "cost": {
-        "api_calls": 1,
-        "duration_s": 0.16,
-        "tokens_in": null,
-        "tokens_out": null,
-        "estimated_usd": 0
-      }
     }
   ],
   "data_files": [
@@ -744,7 +747,7 @@
     {
       "path": "RR-25.json",
       "records": 387,
-      "bytes": 1842143,
+      "bytes": 1843204,
       "categories": {
         "foundational": 13,
         "meta-analysis": 14,
