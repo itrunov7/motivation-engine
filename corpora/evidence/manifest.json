@@ -6,7 +6,7 @@
   ],
   "connector_version": "3.0.0",
   "last_run": {
-    "timestamp": "2026-12-14T22:08:29.085Z",
+    "timestamp": "2026-12-14T22:10:40.177Z",
     "status": "success",
     "params": {
       "mechanism": "RR-25",
@@ -14,19 +14,40 @@
     },
     "records_fetched": 388,
     "files_written": 1,
-    "duration_s": 47.57,
+    "duration_s": 47.4,
     "warnings": {
       "low_novelty": true
     },
     "cost": {
       "api_calls": 48,
-      "duration_s": 47.57,
+      "duration_s": 47.4,
       "tokens_in": null,
       "tokens_out": null,
       "estimated_usd": 0
     }
   },
   "run_history": [
+    {
+      "timestamp": "2026-12-14T22:10:40.177Z",
+      "status": "success",
+      "params": {
+        "mechanism": "RR-25",
+        "terms": ""
+      },
+      "records_fetched": 388,
+      "files_written": 1,
+      "duration_s": 47.4,
+      "warnings": {
+        "low_novelty": true
+      },
+      "cost": {
+        "api_calls": 48,
+        "duration_s": 47.4,
+        "tokens_in": null,
+        "tokens_out": null,
+        "estimated_usd": 0
+      }
+    },
     {
       "timestamp": "2026-12-14T22:08:29.085Z",
       "status": "success",
@@ -443,28 +464,6 @@
         "tokens_out": null,
         "estimated_usd": 0
       }
-    },
-    {
-      "timestamp": "2026-12-07T23:07:01.847Z",
-      "status": "partial",
-      "params": {
-        "mechanism": "RR-25",
-        "terms": "recognition versus recall memory b2b enterprise;recognition memory advantage retrieval b2b enterprise;menu selection versus command recall b2b enterprise"
-      },
-      "records_fetched": 387,
-      "files_written": 0,
-      "duration_s": 18.08,
-      "error": "upstream API quota requires a later continuation; logical run RR-25-mxdvr52a checkpointed at query 13/630",
-      "warnings": {
-        "resume_required": true
-      },
-      "cost": {
-        "api_calls": 16,
-        "duration_s": 18.08,
-        "tokens_in": null,
-        "tokens_out": null,
-        "estimated_usd": 0
-      }
     }
   ],
   "data_files": [
@@ -735,7 +734,7 @@
     {
       "path": "RR-25.json",
       "records": 388,
-      "bytes": 1841410,
+      "bytes": 1841380,
       "categories": {
         "foundational": 13,
         "meta-analysis": 14,
