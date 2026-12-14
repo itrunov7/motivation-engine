@@ -6,7 +6,7 @@
   ],
   "connector_version": "3.0.0",
   "last_run": {
-    "timestamp": "2026-12-14T22:10:40.177Z",
+    "timestamp": "2026-12-14T22:13:03.747Z",
     "status": "success",
     "params": {
       "mechanism": "RR-25",
@@ -14,19 +14,40 @@
     },
     "records_fetched": 388,
     "files_written": 1,
-    "duration_s": 47.4,
+    "duration_s": 47.74,
     "warnings": {
       "low_novelty": true
     },
     "cost": {
       "api_calls": 48,
-      "duration_s": 47.4,
+      "duration_s": 47.74,
       "tokens_in": null,
       "tokens_out": null,
       "estimated_usd": 0
     }
   },
   "run_history": [
+    {
+      "timestamp": "2026-12-14T22:13:03.747Z",
+      "status": "success",
+      "params": {
+        "mechanism": "RR-25",
+        "terms": ""
+      },
+      "records_fetched": 388,
+      "files_written": 1,
+      "duration_s": 47.74,
+      "warnings": {
+        "low_novelty": true
+      },
+      "cost": {
+        "api_calls": 48,
+        "duration_s": 47.74,
+        "tokens_in": null,
+        "tokens_out": null,
+        "estimated_usd": 0
+      }
+    },
     {
       "timestamp": "2026-12-14T22:10:40.177Z",
       "status": "success",
@@ -438,28 +459,6 @@
       "cost": {
         "api_calls": 1,
         "duration_s": 0.45,
-        "tokens_in": null,
-        "tokens_out": null,
-        "estimated_usd": 0
-      }
-    },
-    {
-      "timestamp": "2026-12-07T23:08:58.765Z",
-      "status": "partial",
-      "params": {
-        "mechanism": "RR-25",
-        "terms": "recognition versus recall memory b2b enterprise;recognition memory advantage retrieval b2b enterprise;menu selection versus command recall b2b enterprise"
-      },
-      "records_fetched": 387,
-      "files_written": 0,
-      "duration_s": 0.35,
-      "error": "upstream API quota requires a later continuation; logical run RR-25-mxdvr52a checkpointed at query 14/630",
-      "warnings": {
-        "resume_required": true
-      },
-      "cost": {
-        "api_calls": 1,
-        "duration_s": 0.35,
         "tokens_in": null,
         "tokens_out": null,
         "estimated_usd": 0
