@@ -1,6 +1,6 @@
 {
   "mechanism_id": "RR-25",
-  "fetched_at": "2026-12-15T09:11:35.416Z",
+  "fetched_at": "2026-12-15T09:14:16.430Z",
   "terms_source": "record",
   "terms": [
     "recognition versus recall memory",
@@ -35,8 +35,8 @@
       "requested": 25,
       "returned": 25,
       "unique_returned": 25,
-      "records_added": 1,
-      "novelty_rate": 0.04,
+      "records_added": 0,
+      "novelty_rate": 0,
       "rolling_novelty_rate": null,
       "upstream_total_results": 618
     },
@@ -157,7 +157,7 @@
       "unique_returned": 0,
       "records_added": 0,
       "novelty_rate": 0,
-      "rolling_novelty_rate": 0.004,
+      "rolling_novelty_rate": 0,
       "upstream_total_results": null
     },
     {
@@ -172,7 +172,7 @@
       "unique_returned": 0,
       "records_added": 0,
       "novelty_rate": 0,
-      "rolling_novelty_rate": 0.004,
+      "rolling_novelty_rate": 0,
       "upstream_total_results": null
     },
     {
@@ -514,18 +514,18 @@
     "recent_records": 30,
     "recency_rate": 0.411,
     "novelty": {
-      "previous_corpus_records": 388,
+      "previous_corpus_records": 389,
       "unique_records": 73,
-      "already_in_corpus": 72,
-      "new_records": 1,
-      "novelty_rate": 0.0137,
+      "already_in_corpus": 73,
+      "new_records": 0,
+      "novelty_rate": 0,
       "low_novelty": true,
       "known_share_threshold": 0.8
     }
   },
   "saturation_report": {
     "queries_issued": 30,
-    "records_added": 1,
+    "records_added": 0,
     "novelty_curve": [
       {
         "query_index": 1,
@@ -537,7 +537,7 @@
         "records_added": 0,
         "novelty_rate": 0,
         "rolling_novelty_rate": null,
-        "cumulative_records": 388
+        "cumulative_records": 389
       },
       {
         "query_index": 2,
@@ -546,8 +546,8 @@
         "kind": "search",
         "returned": 25,
         "unique_returned": 25,
-        "records_added": 1,
-        "novelty_rate": 0.04,
+        "records_added": 0,
+        "novelty_rate": 0,
         "rolling_novelty_rate": null,
         "cumulative_records": 389
       },
@@ -644,7 +644,7 @@
         "unique_returned": 0,
         "records_added": 0,
         "novelty_rate": 0,
-        "rolling_novelty_rate": 0.004,
+        "rolling_novelty_rate": 0,
         "cumulative_records": 389
       },
       {
@@ -656,7 +656,7 @@
         "unique_returned": 0,
         "records_added": 0,
         "novelty_rate": 0,
-        "rolling_novelty_rate": 0.004,
+        "rolling_novelty_rate": 0,
         "cumulative_records": 389
       },
       {
@@ -896,10 +896,10 @@
       "recency": 1,
       "citation": 1
     },
-    "topical_candidates": 22,
+    "topical_candidates": 23,
     "topical_confirmed": 20,
-    "topical_rejected": 2,
-    "topical_confirmation_rate": 0.9091,
+    "topical_rejected": 3,
+    "topical_confirmation_rate": 0.8696,
     "graph_anchors_expanded": 14,
     "field_union_estimate": {
       "estimate": 618,
