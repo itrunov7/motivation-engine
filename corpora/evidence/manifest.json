@@ -6,7 +6,7 @@
   ],
   "connector_version": "3.0.0",
   "last_run": {
-    "timestamp": "2026-12-15T08:03:08.548Z",
+    "timestamp": "2026-12-15T08:05:07.073Z",
     "status": "success",
     "params": {
       "mechanism": "RR-25",
@@ -14,19 +14,40 @@
     },
     "records_fetched": 388,
     "files_written": 1,
-    "duration_s": 47.19,
+    "duration_s": 47.29,
     "warnings": {
       "low_novelty": true
     },
     "cost": {
       "api_calls": 48,
-      "duration_s": 47.19,
+      "duration_s": 47.29,
       "tokens_in": null,
       "tokens_out": null,
       "estimated_usd": 0
     }
   },
   "run_history": [
+    {
+      "timestamp": "2026-12-15T08:05:07.073Z",
+      "status": "success",
+      "params": {
+        "mechanism": "RR-25",
+        "terms": ""
+      },
+      "records_fetched": 388,
+      "files_written": 1,
+      "duration_s": 47.29,
+      "warnings": {
+        "low_novelty": true
+      },
+      "cost": {
+        "api_calls": 48,
+        "duration_s": 47.29,
+        "tokens_in": null,
+        "tokens_out": null,
+        "estimated_usd": 0
+      }
+    },
     {
       "timestamp": "2026-12-15T08:03:08.548Z",
       "status": "success",
@@ -422,28 +443,6 @@
       "cost": {
         "api_calls": 51,
         "duration_s": 49.89,
-        "tokens_in": null,
-        "tokens_out": null,
-        "estimated_usd": 0
-      }
-    },
-    {
-      "timestamp": "2026-12-15T07:18:25.411Z",
-      "status": "partial",
-      "params": {
-        "mechanism": "RR-25",
-        "terms": ""
-      },
-      "records_fetched": 388,
-      "files_written": 0,
-      "duration_s": 0.33,
-      "error": "upstream API quota requires a later continuation; logical run RR-25-mxode1e4 checkpointed at query 1/1050",
-      "warnings": {
-        "resume_required": true
-      },
-      "cost": {
-        "api_calls": 1,
-        "duration_s": 0.33,
         "tokens_in": null,
         "tokens_out": null,
         "estimated_usd": 0
