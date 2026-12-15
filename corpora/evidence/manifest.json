@@ -6,7 +6,7 @@
   ],
   "connector_version": "3.0.0",
   "last_run": {
-    "timestamp": "2026-12-15T17:15:59.614Z",
+    "timestamp": "2026-12-15T17:18:19.461Z",
     "status": "success",
     "params": {
       "mechanism": "RR-25",
@@ -14,19 +14,40 @@
     },
     "records_fetched": 389,
     "files_written": 1,
-    "duration_s": 47.43,
+    "duration_s": 47.42,
     "warnings": {
       "low_novelty": true
     },
     "cost": {
       "api_calls": 48,
-      "duration_s": 47.43,
+      "duration_s": 47.42,
       "tokens_in": null,
       "tokens_out": null,
       "estimated_usd": 0
     }
   },
   "run_history": [
+    {
+      "timestamp": "2026-12-15T17:18:19.461Z",
+      "status": "success",
+      "params": {
+        "mechanism": "RR-25",
+        "terms": ""
+      },
+      "records_fetched": 389,
+      "files_written": 1,
+      "duration_s": 47.42,
+      "warnings": {
+        "low_novelty": true
+      },
+      "cost": {
+        "api_calls": 48,
+        "duration_s": 47.42,
+        "tokens_in": null,
+        "tokens_out": null,
+        "estimated_usd": 0
+      }
+    },
     {
       "timestamp": "2026-12-15T17:15:59.614Z",
       "status": "success",
@@ -421,28 +442,6 @@
       "cost": {
         "api_calls": 48,
         "duration_s": 47.35,
-        "tokens_in": null,
-        "tokens_out": null,
-        "estimated_usd": 0
-      }
-    },
-    {
-      "timestamp": "2026-12-15T16:28:30.831Z",
-      "status": "partial",
-      "params": {
-        "mechanism": "RR-25",
-        "terms": ""
-      },
-      "records_fetched": 389,
-      "files_written": 1,
-      "duration_s": 52.06,
-      "error": "search openalex canon \"recognition versus recall memory\": api.openalex.org upstream cooldown is 27207s; checkpoint and resume later",
-      "warnings": {
-        "low_novelty": true
-      },
-      "cost": {
-        "api_calls": 52,
-        "duration_s": 52.06,
         "tokens_in": null,
         "tokens_out": null,
         "estimated_usd": 0
