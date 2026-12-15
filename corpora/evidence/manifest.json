@@ -6,29 +6,48 @@
   ],
   "connector_version": "3.0.0",
   "last_run": {
-    "timestamp": "2026-12-15T12:33:12.671Z",
-    "status": "partial",
+    "timestamp": "2026-12-15T12:35:44.961Z",
+    "status": "success",
     "params": {
       "mechanism": "RR-25",
       "terms": ""
     },
     "records_fetched": 389,
     "files_written": 1,
-    "duration_s": 56.33,
-    "error": "search openalex canon \"recognition versus recall memory\": api.openalex.org upstream cooldown is 41305s; checkpoint and resume later · search semantic-scholar recent \"recognition versus recall memory\": Request failed after 3 attempts: HTTP 429  for api.semanticscholar.org/graph/v1/paper/search",
+    "duration_s": 47.61,
     "warnings": {
-      "s2_throttled": true,
       "low_novelty": true
     },
     "cost": {
-      "api_calls": 54,
-      "duration_s": 56.33,
+      "api_calls": 48,
+      "duration_s": 47.61,
       "tokens_in": null,
       "tokens_out": null,
       "estimated_usd": 0
     }
   },
   "run_history": [
+    {
+      "timestamp": "2026-12-15T12:35:44.961Z",
+      "status": "success",
+      "params": {
+        "mechanism": "RR-25",
+        "terms": ""
+      },
+      "records_fetched": 389,
+      "files_written": 1,
+      "duration_s": 47.61,
+      "warnings": {
+        "low_novelty": true
+      },
+      "cost": {
+        "api_calls": 48,
+        "duration_s": 47.61,
+        "tokens_in": null,
+        "tokens_out": null,
+        "estimated_usd": 0
+      }
+    },
     {
       "timestamp": "2026-12-15T12:33:12.671Z",
       "status": "partial",
@@ -430,27 +449,6 @@
         "tokens_out": null,
         "estimated_usd": 0
       }
-    },
-    {
-      "timestamp": "2026-12-15T11:47:40.962Z",
-      "status": "success",
-      "params": {
-        "mechanism": "RR-25",
-        "terms": ""
-      },
-      "records_fetched": 389,
-      "files_written": 1,
-      "duration_s": 47.28,
-      "warnings": {
-        "low_novelty": true
-      },
-      "cost": {
-        "api_calls": 48,
-        "duration_s": 47.28,
-        "tokens_in": null,
-        "tokens_out": null,
-        "estimated_usd": 0
-      }
     }
   ],
   "data_files": [
@@ -721,7 +719,7 @@
     {
       "path": "RR-25.json",
       "records": 389,
-      "bytes": 1846700,
+      "bytes": 1845101,
       "categories": {
         "foundational": 13,
         "meta-analysis": 14,
