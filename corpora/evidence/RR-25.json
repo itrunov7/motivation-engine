@@ -1,6 +1,6 @@
 {
   "mechanism_id": "RR-25",
-  "fetched_at": "2026-12-15T19:01:19.311Z",
+  "fetched_at": "2026-12-21T05:14:51.264Z",
   "terms_source": "record",
   "terms": [
     "recognition versus recall memory",
@@ -23,7 +23,7 @@
       "records_added": 0,
       "novelty_rate": 0,
       "rolling_novelty_rate": null,
-      "upstream_total_results": 618
+      "upstream_total_results": 619
     },
     {
       "query_id": "search:recency:openalex:canon:p1:recognition versus recall memory",
@@ -35,10 +35,10 @@
       "requested": 25,
       "returned": 25,
       "unique_returned": 25,
-      "records_added": 0,
-      "novelty_rate": 0,
+      "records_added": 3,
+      "novelty_rate": 0.12,
       "rolling_novelty_rate": null,
-      "upstream_total_results": 618
+      "upstream_total_results": 619
     },
     {
       "query_id": "search:citation:openalex:canon:p1:recognition versus recall memory",
@@ -53,7 +53,7 @@
       "records_added": 0,
       "novelty_rate": 0,
       "rolling_novelty_rate": null,
-      "upstream_total_results": 618
+      "upstream_total_results": 619
     },
     {
       "query_id": "graph:backward-reference:W2162062761",
@@ -157,7 +157,7 @@
       "unique_returned": 0,
       "records_added": 0,
       "novelty_rate": 0,
-      "rolling_novelty_rate": 0,
+      "rolling_novelty_rate": 0.012,
       "upstream_total_results": null
     },
     {
@@ -172,7 +172,7 @@
       "unique_returned": 0,
       "records_added": 0,
       "novelty_rate": 0,
-      "rolling_novelty_rate": 0,
+      "rolling_novelty_rate": 0.012,
       "upstream_total_results": null
     },
     {
@@ -318,8 +318,8 @@
       "bucket": "recency",
       "kind": "forward-citation",
       "requested": 25,
-      "returned": 3,
-      "unique_returned": 3,
+      "returned": 2,
+      "unique_returned": 2,
       "records_added": 0,
       "novelty_rate": 0,
       "rolling_novelty_rate": 0,
@@ -468,7 +468,7 @@
         "title": "The effect of testing versus restudy on retention: A meta-analytic review of the testing effect.",
         "doi": "10.1037/a0037559",
         "openalex_id": "W2050255700",
-        "citations": 1347,
+        "citations": 1376,
         "references_total": 138,
         "references_resolved": 138,
         "references_in_corpus": 2,
@@ -490,9 +490,9 @@
   "category_counts": {
     "foundational": 13,
     "meta-analysis": 14,
-    "replication": 65,
-    "dissent": 87,
-    "recent": 170
+    "replication": 66,
+    "dissent": 88,
+    "recent": 173
   },
   "diversity_report": {
     "viewpoint_spread": [
@@ -500,7 +500,7 @@
         "angle": "canon",
         "queries": 3,
         "returned": 75,
-        "unique_records": 72
+        "unique_records": 73
       }
     ],
     "source_spread": [
@@ -508,24 +508,24 @@
         "api": "openalex",
         "queries": 3,
         "returned": 75,
-        "unique_records": 72
+        "unique_records": 73
       }
     ],
-    "recent_records": 29,
-    "recency_rate": 0.4028,
+    "recent_records": 30,
+    "recency_rate": 0.411,
     "novelty": {
       "previous_corpus_records": 389,
-      "unique_records": 72,
-      "already_in_corpus": 72,
-      "new_records": 0,
-      "novelty_rate": 0,
+      "unique_records": 73,
+      "already_in_corpus": 70,
+      "new_records": 3,
+      "novelty_rate": 0.0411,
       "low_novelty": true,
       "known_share_threshold": 0.8
     }
   },
   "saturation_report": {
     "queries_issued": 30,
-    "records_added": 0,
+    "records_added": 3,
     "novelty_curve": [
       {
         "query_index": 1,
@@ -546,10 +546,10 @@
         "kind": "search",
         "returned": 25,
         "unique_returned": 25,
-        "records_added": 0,
-        "novelty_rate": 0,
+        "records_added": 3,
+        "novelty_rate": 0.12,
         "rolling_novelty_rate": null,
-        "cumulative_records": 389
+        "cumulative_records": 392
       },
       {
         "query_index": 3,
@@ -561,7 +561,7 @@
         "records_added": 0,
         "novelty_rate": 0,
         "rolling_novelty_rate": null,
-        "cumulative_records": 389
+        "cumulative_records": 392
       },
       {
         "query_index": 4,
@@ -573,7 +573,7 @@
         "records_added": 0,
         "novelty_rate": 0,
         "rolling_novelty_rate": null,
-        "cumulative_records": 389
+        "cumulative_records": 392
       },
       {
         "query_index": 5,
@@ -585,7 +585,7 @@
         "records_added": 0,
         "novelty_rate": 0,
         "rolling_novelty_rate": null,
-        "cumulative_records": 389
+        "cumulative_records": 392
       },
       {
         "query_index": 6,
@@ -597,7 +597,7 @@
         "records_added": 0,
         "novelty_rate": 0,
         "rolling_novelty_rate": null,
-        "cumulative_records": 389
+        "cumulative_records": 392
       },
       {
         "query_index": 7,
@@ -609,7 +609,7 @@
         "records_added": 0,
         "novelty_rate": 0,
         "rolling_novelty_rate": null,
-        "cumulative_records": 389
+        "cumulative_records": 392
       },
       {
         "query_index": 8,
@@ -621,7 +621,7 @@
         "records_added": 0,
         "novelty_rate": 0,
         "rolling_novelty_rate": null,
-        "cumulative_records": 389
+        "cumulative_records": 392
       },
       {
         "query_index": 9,
@@ -633,7 +633,7 @@
         "records_added": 0,
         "novelty_rate": 0,
         "rolling_novelty_rate": null,
-        "cumulative_records": 389
+        "cumulative_records": 392
       },
       {
         "query_index": 10,
@@ -644,8 +644,8 @@
         "unique_returned": 0,
         "records_added": 0,
         "novelty_rate": 0,
-        "rolling_novelty_rate": 0,
-        "cumulative_records": 389
+        "rolling_novelty_rate": 0.012,
+        "cumulative_records": 392
       },
       {
         "query_index": 11,
@@ -656,8 +656,8 @@
         "unique_returned": 0,
         "records_added": 0,
         "novelty_rate": 0,
-        "rolling_novelty_rate": 0,
-        "cumulative_records": 389
+        "rolling_novelty_rate": 0.012,
+        "cumulative_records": 392
       },
       {
         "query_index": 12,
@@ -669,7 +669,7 @@
         "records_added": 0,
         "novelty_rate": 0,
         "rolling_novelty_rate": 0,
-        "cumulative_records": 389
+        "cumulative_records": 392
       },
       {
         "query_index": 13,
@@ -681,7 +681,7 @@
         "records_added": 0,
         "novelty_rate": 0,
         "rolling_novelty_rate": 0,
-        "cumulative_records": 389
+        "cumulative_records": 392
       },
       {
         "query_index": 14,
@@ -693,7 +693,7 @@
         "records_added": 0,
         "novelty_rate": 0,
         "rolling_novelty_rate": 0,
-        "cumulative_records": 389
+        "cumulative_records": 392
       },
       {
         "query_index": 15,
@@ -705,7 +705,7 @@
         "records_added": 0,
         "novelty_rate": 0,
         "rolling_novelty_rate": 0,
-        "cumulative_records": 389
+        "cumulative_records": 392
       },
       {
         "query_index": 16,
@@ -717,7 +717,7 @@
         "records_added": 0,
         "novelty_rate": 0,
         "rolling_novelty_rate": 0,
-        "cumulative_records": 389
+        "cumulative_records": 392
       },
       {
         "query_index": 17,
@@ -729,7 +729,7 @@
         "records_added": 0,
         "novelty_rate": 0,
         "rolling_novelty_rate": 0,
-        "cumulative_records": 389
+        "cumulative_records": 392
       },
       {
         "query_index": 18,
@@ -741,7 +741,7 @@
         "records_added": 0,
         "novelty_rate": 0,
         "rolling_novelty_rate": 0,
-        "cumulative_records": 389
+        "cumulative_records": 392
       },
       {
         "query_index": 19,
@@ -753,7 +753,7 @@
         "records_added": 0,
         "novelty_rate": 0,
         "rolling_novelty_rate": 0,
-        "cumulative_records": 389
+        "cumulative_records": 392
       },
       {
         "query_index": 20,
@@ -765,19 +765,19 @@
         "records_added": 0,
         "novelty_rate": 0,
         "rolling_novelty_rate": 0,
-        "cumulative_records": 389
+        "cumulative_records": 392
       },
       {
         "query_index": 21,
         "query_id": "graph:forward-citation:W2178637311",
         "bucket": "recency",
         "kind": "forward-citation",
-        "returned": 3,
-        "unique_returned": 3,
+        "returned": 2,
+        "unique_returned": 2,
         "records_added": 0,
         "novelty_rate": 0,
         "rolling_novelty_rate": 0,
-        "cumulative_records": 389
+        "cumulative_records": 392
       },
       {
         "query_index": 22,
@@ -789,7 +789,7 @@
         "records_added": 0,
         "novelty_rate": 0,
         "rolling_novelty_rate": 0,
-        "cumulative_records": 389
+        "cumulative_records": 392
       },
       {
         "query_index": 23,
@@ -801,7 +801,7 @@
         "records_added": 0,
         "novelty_rate": 0,
         "rolling_novelty_rate": 0,
-        "cumulative_records": 389
+        "cumulative_records": 392
       },
       {
         "query_index": 24,
@@ -813,7 +813,7 @@
         "records_added": 0,
         "novelty_rate": 0,
         "rolling_novelty_rate": 0,
-        "cumulative_records": 389
+        "cumulative_records": 392
       },
       {
         "query_index": 25,
@@ -825,7 +825,7 @@
         "records_added": 0,
         "novelty_rate": 0,
         "rolling_novelty_rate": 0,
-        "cumulative_records": 389
+        "cumulative_records": 392
       },
       {
         "query_index": 26,
@@ -837,7 +837,7 @@
         "records_added": 0,
         "novelty_rate": 0,
         "rolling_novelty_rate": 0,
-        "cumulative_records": 389
+        "cumulative_records": 392
       },
       {
         "query_index": 27,
@@ -849,7 +849,7 @@
         "records_added": 0,
         "novelty_rate": 0,
         "rolling_novelty_rate": 0,
-        "cumulative_records": 389
+        "cumulative_records": 392
       },
       {
         "query_index": 28,
@@ -861,7 +861,7 @@
         "records_added": 0,
         "novelty_rate": 0,
         "rolling_novelty_rate": 0,
-        "cumulative_records": 389
+        "cumulative_records": 392
       },
       {
         "query_index": 29,
@@ -873,7 +873,7 @@
         "records_added": 0,
         "novelty_rate": 0,
         "rolling_novelty_rate": 0,
-        "cumulative_records": 389
+        "cumulative_records": 392
       },
       {
         "query_index": 30,
@@ -885,7 +885,7 @@
         "records_added": 0,
         "novelty_rate": 0,
         "rolling_novelty_rate": 0,
-        "cumulative_records": 389
+        "cumulative_records": 392
       }
     ],
     "window_queries": 10,
@@ -896,17 +896,17 @@
       "recency": 1,
       "citation": 1
     },
-    "topical_candidates": 22,
+    "topical_candidates": 23,
     "topical_confirmed": 20,
-    "topical_rejected": 2,
-    "topical_confirmation_rate": 0.9091,
+    "topical_rejected": 3,
+    "topical_confirmation_rate": 0.8696,
     "graph_anchors_expanded": 14,
     "field_union_estimate": {
-      "estimate": 618,
+      "estimate": 619,
       "method": "sample_overlap_adjusted_union",
       "measured_queries": 1,
       "total_search_queries": 3,
-      "summed_upstream_results": 618,
+      "summed_upstream_results": 619,
       "observed_sample_multiplicity": 1
     },
     "saturation_reached": true,
@@ -950,7 +950,7 @@
       "year": 2014,
       "venue": "Psychological Bulletin",
       "doi": "10.1037/a0037559",
-      "citations": 1347,
+      "citations": 1376,
       "abstract": "Engaging in a test over previously studied information can serve as a potent learning event, a phenomenon referred to as the testing effect. Despite a surge of research in the past decade, existing theories have not yet provided a cohesive account of testing phenomena. The present study uses meta-analysis to examine the effects of testing versus restudy on retention. Key results indicate support for the role of effortful processing as a contributor to the testing effect, with initial recall tests yielding larger testing benefits than recognition tests. Limited support was found for existing theoretical accounts attributing the testing effect to enhanced semantic elaboration, indicating that consideration of alternative mechanisms is warranted in explaining testing effects. Future theoretical accounts of the testing effect may benefit from consideration of episodic and contextually derived contributions to retention resulting from memory retrieval. Additionally, the bifurcation model of the testing effect is considered as a viable framework from which to characterize the patterns of results present across the literature.",
       "openalex_id": "W2050255700",
       "openalex_type": "article",
@@ -982,11 +982,11 @@
       "year": 1997,
       "venue": "Journal of Neuroscience",
       "doi": "10.1523/jneurosci.17-01-00391.1997",
-      "citations": 983,
+      "citations": 987,
       "abstract": "Positron emission tomography (PET) was used to compare regional cerebral blood flow (rCBF) in young (mean 26 years) and old (mean 70 years) subjects while they were encoding, recognizing, and recalling word pairs. A multivariate partial-least-squares (PLS) analysis of the data was used to identify age-related neural changes associated with (1) encoding versus retrieval and (2) recognition versus recall. Young subjects showed higher activation than old subjects (1) in left prefrontal and occipito-temporal regions during encoding and (2) in right prefrontal and parietal regions during retrieval. Old subjects showed relatively higher activation than young subjects in several regions, including insular regions during encoding, cuneus/precuneus regions during recognition, and left prefrontal regions during recall. Frontal activity in young subjects was left-lateralized during encoding and right-lateralized during recall [hemispheric encoding/retrieval asymmetry (HERA)], whereas old adults showed little frontal activity during encoding and a more bilateral pattern of frontal activation during retrieval. In young subjects, activation in recall was higher than that in recognition in cerebellar and cingulate regions, whereas recognition showed higher activity in right temporal and parietal regions. In old subjects, the differences in blood flow between recall and recognition were smaller in these regions, yet more pronounced in other regions. Taken together, the results indicate that advanced age is associated with neural changes in the brain systems underlying encoding, recognition, and recall. These changes take two forms: (1) age-related decreases in local regional activity, which may signal less efficient processing by the old, and (2) age-related increases in activity, which may signal functional compensation.",
       "openalex_id": "W2132361590",
       "openalex_type": "article",
-      "referenced_works_count": 45,
+      "referenced_works_count": 44,
       "categories": [
         "foundational"
       ],
@@ -1202,7 +1202,7 @@
       "year": 2014,
       "venue": "Psychological Bulletin",
       "doi": "10.1037/a0033722",
-      "citations": 657,
+      "citations": 677,
       "abstract": "A number of autobiographical memory theories and clinical theories of posttraumatic stress disorder (PTSD) make claims that are different from standard views of memory and have been the subject of controversy. These claims include the existence of a long-term perceptual memory system supporting conscious experience separate to episodic memory; greater involvement of perceptual memory in the response to emotion-laden and personally meaningful events; increased perceptual memory intrusions accompanied by impaired episodic memory for the traumatic event among PTSD patients; and a lack of association, or inverse association, between indices of voluntary recall and involuntary images relating to the same traumatic materials. In this article I review current research on perceptual memory, which supports the presence of long-term representations that are selective or incomplete reflections of sensory input. The functional independence of perceptual and episodic memory is illustrated by research on verbal overshadowing but is most clearly exemplified by the strong evidence in favor of enhanced perceptual memory and impaired episodic memory in PTSD. Theoretical predictions concerning the relation between perceptual priming and the development of intrusive images, the effect of verbal versus visuospatial secondary tasks on intrusive trauma images, and the independence of voluntary and involuntary memory for the same materials have garnered widespread support. Reasons for the continuing controversy over traumatic memory are discussed, and some implications of the review for general theories of recall and recognition, clinical theories of PTSD, and \"special mechanism\" views of memory are set out.",
       "openalex_id": "W2100832063",
       "openalex_type": "article",
@@ -1228,7 +1228,7 @@
       "year": 2004,
       "venue": "American Journal of Psychiatry",
       "doi": "10.1176/appi.ajp.161.7.1256",
-      "citations": 638,
+      "citations": 640,
       "abstract": "OBJECTIVE: Antidepressants that inhibit the reuptake of serotonin (SSRIs) or norepinephrine (SNRIs) are effective in the treatment of disorders such as depression and anxiety. Cognitive psychological theories emphasize the importance of correcting negative biases of information processing in the nonpharmacological treatment of these disorders, but it is not known whether antidepressant drugs can directly modulate the neural processing of affective information. The present study therefore assessed the actions of repeated antidepressant administration on perception and memory for positive and negative emotional information in healthy volunteers. METHOD: Forty-two male and female volunteers were randomly assigned to 7 days of double-blind intervention with the SSRI citalopram (20 mg/day), the SNRI reboxetine (8 mg/day), or placebo. On the final day, facial expression recognition, emotion-potentiated startle response, and memory for affect-laden words were assessed. Questionnaires monitoring mood, hostility, and anxiety were given before and after treatment. RESULTS: In the facial expression recognition task, citalopram and reboxetine reduced the identification of the negative facial expressions of anger and fear. Citalopram also abolished the increased startle response found in the context of negative affective images. Both antidepressants increased the relative recall of positive (versus negative) emotional material. These changes in emotional processing occurred in the absence of significant differences in ratings of mood and anxiety. However, reboxetine decreased subjective ratings of hostility and elevated energy. CONCLUSIONS: Short-term administration of two different antidepressant types had similar effects on emotion-related tasks in healthy volunteers, reducing the processing of negative relative to positive emotional material. Such effects of antidepressants may ameliorate the negative biases in information processing that characterize mood and anxiety disorders. They also suggest a mechanism of action potentially compatible with cognitive theories of anxiety and depression.",
       "openalex_id": "W2163072248",
       "openalex_type": "article",
@@ -1283,7 +1283,7 @@
       "year": 1952,
       "venue": "Journal of Speech and Hearing Disorders",
       "doi": "10.1044/jshd.1703.321",
-      "citations": 525,
+      "citations": 528,
       "abstract": "No AccessJournal of Speech and Hearing DisordersArticle1 Sep 1952Development Of Materials For Speech Audiometry Ira J. Hirsh, Hallowell Davis, S. Richard Silverman, Elizabeth G. Reynolds, Elizabeth Eldert and Robert W. Benson Ira J. Hirsh Google Scholar , Hallowell Davis Google Scholar , S. Richard Silverman Google Scholar , Elizabeth G. Reynolds Google Scholar , Elizabeth Eldert Google Scholar and Robert W. Benson Google Scholar https://doi.org/10.1044/jshd.1703.321 SectionsAboutPDF ToolsAdd to favoritesDownload CitationTrack Citations ShareFacebookTwitterLinked In Additional Resources FiguresReferencesRelatedDetailsCited By Biomedical Signal Processing and Control71 (103204)1 Jan 2022Nonintrusive objective measurement of speech intelligibility: A review of methodologyYong Feng and Fei Chen Audiology and Neurotology27:3 (185-199)Speech-in-Noise Audiometry in Adults: A Review of the Available Tests for French SpeakersPierre Reynard, Josée Lagacé, Charles-Alexandre Joly, Léon Dodelé, Evelyne Veuillet and Hung Thai-Van ORL84:4 (302-308)Impact of Masks on Speech Recognition in Adult Patients with and without Hearing LossElizabeth Ritter, Craig Miller, Justin Morse, Princess Onuorah, Abdullah Zeaton, Adam Zanation, Charles S. Ebert, Brian D. Thorp, Brent Senior and Adam Kimple American Journal of Audiology31:3 (613-632)1 Sep 2022A Modified Pediatric Ranked Order Speech Perception Score to Assess Speech Recognition Development in Children With Cochlear ImplantsMeisam K. Arjmandi, Barbara S. Herrmann, Benjamin Caswell-Midwinter, Elizabeth M. Doney and Julie G. ArenbergAmerican Journal of Audiology31:3 (698-706)1 Sep 2022Cochlear Implants in Veterans: 10-Year Experience at a Single Referral CenterColleen A. O'Brien, Susan B. Waltzman, Joshua Chodosh and David R. Friedmann The Journal of the Acoustical Society of America152:3 (1404-1415)1 Sep 2022Evaluation of binomial distribution estimates of confidence intervals of speech-recognition test scoresRobert H. Margolis and Richard H. Wilson Otolaryngology–Head and Neck Surgery167:3 (469-471)1 Sep 2022Impact of Powered Air-Purifying Respirator Devices on Word Recognition in Health Care ProvidersEmily J. Moldoff, Miranda K. Eubank, Anne Y. Feng, C. Eduardo Corrales and Jennifer J. Shin Hearing Research (108332)1 Aug 2021Controlled (re)evaluation of the relationship between speech perception in noise and contralateral suppression of otoacoustic emissionsMohsin Ahmed Shaikh, Kylie Connell and Dong Zhang Otology & Neurotology42:10S (S33-S41)1 Dec 2021Bottom-Up Signal Quality Impacts the Role of Top-Down Cognitive-Linguistic Processing During Speech Recognition by Adults with Cochlear ImplantsAaron C. Moberly, Jessica H. Lewis, Kara J. Vasil, Christin Ray and Terrin N. Tamati Journal of the American Academy of Audiology32:07 (445-463)1 Jul 2021Waveform Amplitude and Temporal Symmetric/Asymmetric Characteristics of Phoneme and Syllable Segments in the W-1 Spondaic Words Recorded by Four SpeakersRichard H. Wilson and Nancy J. Scherer International Journal of Audiology60:6 (399-411)1 Jun 2021A review of Mandarin speech recognition test materials for use in SingaporeKimberly Wanxian Soh and Jenny Hooi Yin Loo Journal of the American Academy of Audiology32:09 (606-615)1 Oct 2021Automated Forced-Choice Tests of Speech RecognitionRobert H. Margolis, Richard H. Wilson, George L. Saly, Heather M. Gregoire and Brandon M. Madsen David Jackson Morris and Daan Velde (2021) Hearing Loss and Cochlear Implants The Handbook of Language and Speech Disorders10.1002/9781119606987.ch31 Mar 2021 Journal of Speech, Language, and Hearing Research63:1 (234-258)22 Jan 2020Parental Language Input to Children With Hearing Loss: Does It Matter in the End? Susan Nittrouer, Joanna H. Lowenstein and Joseph Antonelli Otology & Neurotology41:3 (e322-e329)1 Mar 2020Cognitive Functions in Adults Receiving Cochlear ImplantsKevin Y. Zhan, Jessica H. Lewis, Kara J. Vasil, Terrin N. Tamati, Michael S. Harris, David B. Pisoni, William G. Kronenberger, Christin Ray and Aaron C. Moberly Trends in Hearing24 (233121652091476)1 Jan 2020Predicting Speech Perception in Older Listeners with Sensorineural Hearing Loss Using Automatic Speech RecognitionLionel Fontan, Tom Cretin-Maitenaz and Christian Füllgrabe The Journal of the Acoustical Society of America147:5 (EL396-EL402)1 May 2020The effect of simulated room acoustic parameters on the intelligibility and perceived reverberation of monosyllabic words and sentencesDaniel Fogerty, Ahmed Alghamdi and Wai-Yip Chan Ear & Hearing41:4 (825-837)1 Jul 202027 Sep 2019Modality Effects on Lexical Encoding and Memory Representations of Spoken WordsLynn M. Bielski, Lindsey Byom, Philip F. Seitz and Ken W. Grant Otology & Neurotology41:7 (895-900)1 Aug 2020Development of a 60/60 Guideline for Referring Adults for a Traditional Cochlear Implant Candidacy EvaluationTeresa A. Zwolan, Kara C. Schvartz-Leyzac and Terrence Pleasant Otology & Neurotology41:7 (e795-e803)1 Aug 2020Explaining Speech Recognition and Quality of Life Outcomes in Adult Cochlear Implant Users: Complementary Contributions of Demographic, Sensory, and Cognitive FactorsJeffrey A. Skidmore, Kara J. Vasil, Shuman He and Aaron C. Moberly Otology & Neurotology41:9 (e1111-e1117)1 Oct 2020Are There Real-world Benefits to Bimodal Listening? Sarah Nyirjesy, Cole Rodman, Terrin N. Tamati and Aaron C. Moberly Journal of the American Academy of Audiology31:06 (412-441)1 Jun 2020Effects of the Carrier Phrase on Word Recognition Performances by Younger and Older Listeners Using Two Stimulus ParadigmsRichard H. Wilson and Victoria A. Sanchez Gerontology66:1 (24-32)Test Administration Methods and Cognitive Test Scores in Older Adults with Hearing LossJing Shen, Melissa Sherman and Pamela E. Souza Attention, Perception, & Psychophysics81:2 (558-570)1 Feb 2019Are there sex effects for speech intelligibility in American English? Examining the influence of talker, listener, and methodologySarah E. Yoho, Stephanie A. Borrie, Tyson S. Barrett and Dane B. Whittaker Canadian Journal on Aging / La Revue canadienne du vieillissement38:02 (245-252)1 Jun 2019Considering Age-Related Hearing Loss in Neuropsychological Practice: Findings from a Feasibility StudyKate Dupuis, Iris Yusupov, Susan Vandermorris, Kelly L. Murphy, Dmytro Rewilak, Kathryn A. Stokes and Marilyn Reed American Journal of Audiology28:2 (376-383)10 Jun 2019The Viability of Media Interviews as Materials for Auditory TrainingElizabeth D. Casserly, Thea Krizmanich and Hunter DrewsJournal of Speech, Language, and Hearing Research61:4 (936-944)17 Apr 2018Clinical Strategies for Sampling Word Recognition PerformanceRobert S. Schlauch and Edward Carney Journal of the Association for Research in Otolaryngology19:4 (331-352)1 Aug 2018Supra-Threshold Hearing and Fluctuation Profiles: Implications for Sensorineural and Hidden Hearing LossLaurel H. Carney Otology & Neurotology39:3 (e195-e202)1 Mar 2018\"Product\" Versus \"Process\" Measures in Assessing Speech Recognition Outcomes in Adults With Cochlear ImplantsAaron C. Moberly, Irina Castellanos, Kara J. Vasil, Oliver F. Adunka and David B. Pisoni The Journal of the Acoustical Society of America143:3 (1417-1426)1 Mar 2018Speech-material and talker effects in speech band importanceSarah E. Yoho, Eric W. Healy, Carla L. Youngdahl, Tyson S. Barrett and Frédéric Apoux International Journal of Audiology57:11 (838-850)2 Nov 2018Construction and evaluation of the Mandarin Chinese matrix (CMNmatrix) sentence test for the assessment of speech recognition in noiseHongmei Hu, Xin Xi, Lena L. N. Wong, Sabine Hochmuth, Anna Warzybok and Birger Kollmeier Ear and Hearing39:4 (720-745)Verbal Learning and Memory After Cochlear Implantation in Postlingually Deaf AdultsDavid B. Pisoni, Arthur Broadstock, Taylor Wucinich, Natalie Safdar, Kelly Miller, Luis R. Hernandez, Kara Vasil, Lauren Boyce, Alexandra Davies, Michael S. Harris, Irina Castellanos, Huiping Xu, William G. Kronenberger and Aaron C. Moberly Trends in Hearing22 (233121651876177)1 Jan 2018An Analysis of Individual Differences in Recognizing Monosyllabic Words Under the Speech Intelligibility Index FrameworkYi Shen and Allison B. Kern Otology & Neurotology39:8 (970-978)1 Sep 2018Human Otopathologic Findings in Cases of Folded Cochlear Implant ElectrodesDanielle R. Trakimas, Elliott D. Kozin, Iman Ghanad, Joseph B. Nadol and Aaron K. Remenschneider International Journal of Audiology57:8 (561-569)3 Aug 2018Modernising speech audiometry: using a smartphone application to test word recognitionMarianne van Zyl, De Wet Swanepoel and Hermanus C. Myburgh The Journal of the Acoustical Society of America144:3 (1392-1405)1 Sep 2018An ideal quantized mask to increase intelligibility and quality of speech in noiseEric W. Healy and Jordan L. Vasko The Laryngoscope128:4 (959-966)1 Apr 2018Relating quality of life to outcomes and predictors in adult cochlear implant users: Are we measuring the right things? Aaron C. Moberly, Michael S. Harris, Lauren Boyce, Kara Vasil, Taylor Wucinich, David B. Pisoni, Jodi Baxter, Christin Ray and Valeriy Shafiro The Laryngoscope1281 Nov 2018How does aging affect recognition of spectrally degraded speech? Aaron C. Moberly, Kara J. Vasil, Taylor L. Wucinich, Natalie Safdar, Lauren Boyce, Christina Roup, Rachael Frush Holt, Oliver F. Adunka, Irina Castellanos, Valeriy Shafiro, Derek M. Houston and David B. Pisoni IEEE/ACM Transactions on Audio, Speech, and Language Processing26:10 (1925-1939)Nonintrusive Speech Intelligibility Prediction Using Convolutional Neural NetworksAsger Heidemann Andersen, Jan Mark de Haan, Zheng-Hua Tan and Jesper Jensen Journal of Speech, Language, and Hearing Research60:6 (1674-1680)10 Jun 2017Sensitivity of the Speech Intelligibility Index to the Assumed Dynamic RangeIn-Ki Jin, James M. Kates and Kathryn H. ArehartJournal of Speech, Language, and Hearing Research60:1 (136-143)1 Jan 2017Pure-Tone–Spondee Threshold Relationships in Functional Hearing Loss: A Test of Loudness ContributionRobert S. Schlauch, Heekyung J. Han, Tzu-Ling J. Yu and Edward CarneyJournal of Speech, Language, and Hearing Research60:1 (159-171)1 Jan 2017Auditory Training With Multiple Talkers and Passage-Based Semantic CohesionElizabeth D. Casserly and Erin C. BarneyAmerican Journal of Audiology26:2 (143-154)13 Jun 2017Child–Adult Differences in Using Dual-Task Paradigms to Measure Listening EffortErin M. Picou, Lauren M. Charles and Todd A. Ricketts Hearing, Balance and Communication15:1 (38-47)2 Jan 2017Low frequency bi-syllabic wordlists in a South-Indian language, Kannada: development, standardization and validationAnimesh Barman, Vijaya Kumar Narne, Prashanth Prabhu, Niraj Kumar Singh and Spoorthi Thammaiah Laryngoscope Investigative Otolaryngology2:5 (262-268)1 Oct 2017Third-generation bisphosphonates for cochlear otosclerosis stabilizes sensorineural hearing loss in long-term follow-upTaha A. Jan, Aaron K. Remenschneider, Christopher Halpin, Margaret Seton, Michael J. McKenna and Alicia M. Quesnel International Journal of Audiology56:6 (424-430)3 Jun 2017The development of the University of Jordan word recognition testSoha N. Garadat, Khader J. Abdulbaqi and Maisa A. Haj-Tas International Journal of Audiology56:8 (525-537)3 Aug 2017Psychometrically equivalent bisyllabic words for speech recognition threshold testing in VietnameseRichard W. Harris, David L. McPherson, Claire M. Hanson and Dennis L. Eggett Ear and Hearing38:5 (568-576)Listening Effort Through Depth of Processing in School-Age ChildrenBenson Cheng-Lin Hsu, Filiep Vanpoucke and Astrid van Wieringen Trends in Hearing21 (233121651770959)1 Dec 2017Word Recognition and Learning: Effects of Hearing Loss and Amplification FeatureAndrea L. Pittman, Elizabeth C. Stewart, Amanda P. Willman and Ian S. Odgear Otology & Neurotology38:9 (e308-e314)1 Oct 2017The Relationship Between Environmental Sound Awareness and Speech Recognition Skills in Experienced Cochlear Implant UsersMichael S. Harris, Lauren Boyce, David B. Pisoni, Valeriy Shafiro and Aaron C. Moberly American Journal of Audiology26:1 (53-79)1 Mar 2017The Effects of Service-Delivery Model and Purchase Price on Hearing-Aid Outcomes in Older Adults: A Randomized Double-Blind Placebo-Controlled Clinical TrialLarry E. Humes, Sara E. Rogers, Tera M. Quigley, Anna K. Main, Dana L. Kinney and Christine Herring Hearing Research351 (68-79)1 Aug 2017Impact of stimulus-related factors and hearing impairment on listening effort as indicated by pupil dilationBarbara Ohlenforst, Adriana A. Zekveld, Thomas Lunner, Dorothea Wendt, Graham Naylor, Yang Wang, Niek J. Versfeld and Sophia E. Kramer American Journal of Audiology25:2 (85-99)1 Jun 2016Trials of a Contralateral Hearing Aid After Long-Term Unilateral Cochlear Implant Use in Early-Onset DeafnessLinda Gottermeier, Carol De Filippo and Catherine Clark European Annals of Otorhinolaryngology, Head and Neck Diseases133:2 (101-106)1 Apr 2016Validation of the French-language version of the OTOSPEECH automated scoring software package for speech audiometryF. Venail, E. Legris, B. Vaerenberg, J.-L. Puel, P.J. Govaerts and J.C. Ceccato The Laryngoscope126:3 (699-706)1 Mar 2016Does quality of life depend on speech recognition performance for adult cochlear implant users? Natalie R. Capretta and Aaron C. Moberly Otology & Neurotology37:5 (574-579)1 Jun 2016Health-related Quality of Life of Individuals With Neurofibromatosis Type 2Vanessa L. Merker, Amanda L. Bergner, Ana-Maria Vranceanu, Alona Muzikansky, William Slattery and Scott R. Plotkin Wai-Kim Leung, Jia Jia, Yuhao Wu, Jiayu Long and Lianhong Cai (2016) THear: Development of a mobile multimodal audiometry application on a cross-platform framework 2016 10th International Symposium on Chinese Spoken Language Processing (ISCSLP)10.1109/ISCSLP.2016.7918397978-1-5090-4294-4 Annales françaises d'Oto-rhino-laryngologie et de Pathologie Cervico-faciale133:2 (91-97)1 Apr 2016Notation automatisée des réponses en audiométrie vocale : validation en langue française du logiciel OTOSPEECHF. Venail, E. Legris, B. Vaerenberg, J.-L. Puel, P.J. Govaerts and J.-C. Ceccato Laryngoscope Investigative Otolaryngology1:3 (42-48)1 Jun 2016Postoperative Rehabilitation Strategies Used by Adults With Cochlear Implants: A Pilot StudyMichael S. Harris, Natalie R. Capretta, Shirley C. Henning, Laura Feeney, Mark A. Pitt and Aaron C. Moberly Ear and Hearing37:6 (e360-e376)Development of the Word Auditory Recognition and Recall MeasureSherri L. Smith, M. Kathleen Pichora-Fuller and Genevieve Alexander Ear and Hearing37:1 (14-26)Word Recognition Variability With Cochlear ImplantsAaron C. Moberly, Joanna H. Lowenstein and Susan Nittrouer Experimental Aging Research42:1 (14-30)1 Jan 2016Effects of Vocal Emotion on Memory in Younger and Older AdultsM. Kathleen Pichora-Fuller, Kate Dupuis and Sherri L. Smith Otology & Neurotology37:5 (470-477)1 Jun 2016Word Recognition Variability With Cochlear ImplantsAaron C. Moberly, Joanna H. Lowenstein and Susan Nittrouer The Journal of the Acoustical Society of America140:3 (2019-2026)1 Sep 2016Speech recognition for multiple bands: Implications for the Speech Intelligibility IndexLarry E. Humes and Gary R. Kidd Journal of Audiology and Otology20:2 (80-84)20 Sep 2016The Band-Importance Function for the Korean Standard Sentence Lists for AdultsIn-Ki Jin, Junghak Lee, Kyoungwon Lee, Jinsook Kim, Dongwook Kim, Junil Sohn and Kyung-Ju Lee World Journal of Head and Neck Sep in word recognition for sensorineural hearing A. Jan, Elliott D. Kozin, K. and David H. American Journal of Mar of Rehabilitation for Adults With Hearing and and J. of Speech, Language, and Hearing Apr Are The for the of Strategies in Children With Hearing H. Lowenstein and Susan of Speech, Language, and Hearing Jun of to a by Children With and Hearing Nittrouer and Joanna H. Lowenstein International Journal of Aug audiometry in words in noise and Jan speech audiometry test with the and E. A. F. L. E. and International Journal of Jul The speech recognition Joseph H. M. and A. International Journal of Pediatric Dec and effects on word recognition in noise in Xin and International Journal of Oct for scoring words test and Benjamin Journal of Speech, Language, and Hearing Jun Learning Using a D. Casserly and David B. of Speech, Language, and Hearing Apr of of Word Recognition S. Schlauch, Elizabeth S. and Journal of Dec of on of Clinical J. Han, Robert S. Schlauch and Journal of Jun Speech Recognition Threshold in Children with Hearing Julie M. and Journal of Sep Audiometry and in Clinical Journal of Nov of in J. E. William S. A. and Dana Journal of Nov of with cochlear and Nittrouer, Amanda Aaron C. Moberly and Joanna H. Lowenstein Otology & Jan of and Hearing in Neurofibromatosis Type R. L. Merker, Alona Muzikansky, G. and William Slattery Otology & Sep Measures Cochlear Implant Elizabeth S. R. Nancy E. Edward M. and Journal of Speech, Language, and Hearing Feb Phoneme and Word Recognition and the of Lexical in Word Robert E. and A. The Journal of the Acoustical Society of Jan for and words W. Healy, Sarah E. and Frédéric Apoux Journal of the Association for Research in Jun from the Auditory in a Cochlear Implant Christine P. F. Richard A. J. J. and A. Ear and for Children and J. and American Journal of Jun Ear Findings A. Harris, A. and Sarah L. of Speech, Language, and Hearing Dec Effects of Semantic and the Type and of on Lexical by Younger and Older and M. Kathleen on Rehabilitation and Dec of Auditory Training on Speech Perception of Adults With Hearing Valeriy Shafiro and International Journal of May of a of Mandarin in with Xi, Fei Yang Chen and Journal of Speech, Language and Mar Characteristics of Syllable Otology & Dec After Cochlear Implantation and Otology & Aug for in Neurofibromatosis Type R. L. Merker, Halpin, Michael J. J. and G. Journal of Speech, Language, and Hearing Jun Functions for of a Speech Recognition Using and A. and Jessica in and Oct of to of Adults on Hearing Aid and A. J. and David J. Annals of & Apr a Speech Audiometry Test with and and International Journal of Mar development of equivalent speech audiometry L. Richard W. Harris, W. and Lena International Journal of Feb of word in word and International Journal of Oct of word and S. Sep of a Mandarin test with Xin Xi, Jun and Yang International Journal of Sep does influence intelligibility in a sentence intelligibility Thomas and Birger Kollmeier American Journal of Dec of on Speech Intelligibility and of Hearing Aid J. Erin A. and K. of Speech, Language, and Hearing Oct and Listening Individual M. Picou, Todd A. Ricketts and Benjamin W. Y. The Hearing Apr the of and Otology & Sep for in Neurofibromatosis R. Halpin, Michael J. S. and G. Ear and Dec of the Syllable and R. and A. Audiology Head and Neck Journal of Jun of a of of Chen Xin and Journal of May for for R. Halpin, William H. D. Susan M. S. J. Harris, A. Michael J. McKenna and G. International Journal of Jan recognition of words in Ear and Feb of a Mandarin Recognition and Journal of Jul in Patients with Neurofibromatosis Type R. G. Halpin, P. A. K. and The Journal of the Acoustical Society of the of and in the intelligibility of C. and D. International Journal of Jan by and in and Brent and S. The Journal of the Acoustical Society of Jan in speech recognition in R. Lee, J. B. R. and H. International Journal of Jan in speech to in A of with and A. International Journal of Pediatric Jul development of Lexical Iris Sarah Hung and Michael Journal of Speech, Language, and Hearing Apr for Younger and Older Adults With R. B. and R. International Journal of Jan equivalent speech audiometry materials by and W. Harris, L. Melissa G. David L. McPherson, George A. and Dennis L. Eggett The Journal of the Acoustical Society of Oct of to sentence intelligibility for and and Lee International Journal of Jan of speech threshold materials for of L. Richard W. and B. Journal of Speech, Language, and Hearing Aug of the and Materials on Listeners With Hearing and Listeners With Hearing H. Wilson, A. and Sherri L. Smith Jul of and reverberation on speech perception by with L. J. M. M. and B. Ear and Apr Test Speech Intelligibility in D. and Ear and Jun of the Hearing In Test L. N. and D. Jan and in M. H. M. and S. M. International Journal of Jan equivalent words for speech threshold testing in L. Richard W. Harris, Dennis L. Eggett and International Journal of Jan of the in noise for adult Canadian D. and Christian and and Oct for the of word in Mandarin speech Y. K. and S. Ear and Apr Test and Relationship to H. Anna and A. Speech Perception Sep",
       "openalex_id": "W1989314007",
       "openalex_type": "article",
@@ -1440,12 +1440,12 @@
         "Randall C. O’Reilly",
         "Rajan Bhattacharyya",
         "Michael D. Howard",
-        "Nicholas Ketz"
+        "Nicholas A. Ketz"
       ],
       "year": 2011,
       "venue": "Cognitive Science",
       "doi": "10.1111/j.1551-6709.2011.01214.x",
-      "citations": 366,
+      "citations": 374,
       "abstract": "This paper reviews the fate of the central ideas behind the complementary learning systems (CLS) framework as originally articulated in McClelland, McNaughton, and O'Reilly (1995). This framework explains why the brain requires two differentially specialized learning and memory systems, and it nicely specifies their central properties (i.e., the hippocampus as a sparse, pattern-separated system for rapidly learning episodic memories, and the neocortex as a distributed, overlapping system for gradually integrating across episodes to extract latent semantic structure). We review the application of the CLS framework to a range of important topics, including the following: the basic neural processes of hippocampal memory encoding and recall, conjunctive encoding, human recognition memory, consolidation of initial hippocampal learning in cortex, dynamic modulation of encoding versus recall, and the synergistic interactions between hippocampus and neocortex. Overall, the CLS framework remains a vital theoretical force in the field, with the empirical data over the past 15 years generally confirming its key principles.",
       "openalex_id": "W2159345153",
       "openalex_type": "review",
@@ -1471,7 +1471,7 @@
       "year": 1994,
       "venue": "Journal of Clinical and Experimental Neuropsychology",
       "doi": "10.1080/01688639408402629",
-      "citations": 364,
+      "citations": 365,
       "abstract": "The present study was designed to examine whether verbal memory impairment in multiple sclerosis (MS) is attributable to impaired information acquisition or compromised retrieval. Twenty-three MS and 23 control subjects were administered a 10-item verbal list-learning task. Subjects were trained to a specific criterion on the verbal test in order to assure equal information acquisition. Following a 30-min delay, retrieval and recognition performance was evaluated. MS subjects required significantly more trials to reach criterion on the task relative to controls, but the groups did not differ on tests of recall and recognition. Performance was correlated with rate of information processing speed. These results suggest that verbal memory impairment among MS subjects is a consequence of inadequate initial learning and not a function of impaired retrieval.",
       "openalex_id": "W2047226578",
       "openalex_type": "article",
@@ -1490,12 +1490,12 @@
       "title": "User Control and Structural Isomorphism or Disorientation and Cognitive Load? Learning From the Web Versus Print",
       "authors": [
         "William P. Eveland",
-        "Sharon Dunwoody"
+        "Sharon L. Dunwoody"
       ],
       "year": 2001,
       "venue": "Communication Research",
       "doi": "10.1177/009365001028001002",
-      "citations": 340,
+      "citations": 344,
       "abstract": "User control theory predicts that providing freedom in learning increases learning compared to traditional instruction, implying that the Web is more effective for learning than print. Theorists have also argued that navigation through Web sites mimics the associative nature of human memory and information processing—structural isomorphism—suggesting Web superiority. However, studies indicate that hypermedia increases cognitive load and produces disorientation, implying that hypermedia increases cognitive load and produces disorientation, implying that the Web would be less effective for learning than would print. An experiment comparing learning in print versus several Web site designs demonstrated that learning from print as measured by recognition is better than learning from linear and nonlinear Web designs but no different from a design including advisement. No significant differences across media conditions were found using cued recall as the measure of learning. Additional findings suggest that cognitive load inhibits learning, whereas Web expertise facilitates it. Curiously, a learning motivation tended to reduce learning.",
       "openalex_id": "W2114174143",
       "openalex_type": "article",
@@ -1599,7 +1599,7 @@
       "year": 2000,
       "venue": "Cognitive Brain Research",
       "doi": "10.1016/s0926-6410(99)00050-6",
-      "citations": 292,
+      "citations": 296,
       "abstract": null,
       "openalex_id": "W2042488299",
       "openalex_type": "article",
@@ -1679,7 +1679,7 @@
       "year": 1998,
       "venue": "Psychopharmacology",
       "doi": "10.1007/s002130050675",
-      "citations": 274,
+      "citations": 275,
       "abstract": null,
       "openalex_id": "W2002637112",
       "openalex_type": "article",
@@ -1737,6 +1737,28 @@
       "record_id": "cr_661563b3f74d0a152085a038"
     },
     {
+      "title": "When does testing enhance retention? A distribution-based interpretation of retrieval as a memory modifier.",
+      "authors": [
+        "Vered Halamish",
+        "Robert A. Bjork"
+      ],
+      "year": 2011,
+      "venue": "Journal of Experimental Psychology: Learning, Memory, and Cognition",
+      "doi": "10.1037/a0023219",
+      "citations": 246,
+      "abstract": "Tests, as learning events, can enhance subsequent recall more than do additional study opportunities, even without feedback. Such advantages of testing tend to appear, however, only at long retention intervals and/or when criterion tests stress recall, rather than recognition, processes. We propose that the interaction of the benefits of testing versus restudying with final-test delay and format reflects not only that successful retrievals are more powerful learning events than are re-presentations but also that the distribution of memory strengths across items is shifted differentially by testing and restudying. The benefits of initial testing over restudying, in this view, should increase as the delay or format of the final test makes that test more difficult. Final-test difficulty, not the similarity of initial-test and final-test conditions, should determine the benefits of testing. In Experiments 1 and 2 we indeed found that initial cued-recall testing enhanced subsequent recall more than did restudying when the final test was a difficult (free-recall) test but not when it was an easier (cued-recall) test that matched the initial test. The results of Experiment 3 supported a new prediction of the distribution framework: namely, that the final cued-recall test that did not show a benefit of testing in Experiment 1 should show such a benefit when that test was made more difficult by introducing retroactive interference. Overall, our results suggest that the differential consequences of initial testing versus restudying reflect, in part, differences in how items distributions are shifted by testing and studying.",
+      "openalex_id": "W2063581074",
+      "openalex_type": "article",
+      "referenced_works_count": 55,
+      "categories": [],
+      "source_api": "openalex",
+      "search_angles": [
+        "canon",
+        "recent"
+      ],
+      "record_id": "cr_96eb798137b50ff663d75855"
+    },
+    {
       "title": "A Verbal Long Term Memory Deficit in Frontal Lobe Damaged Patients",
       "authors": [
         "Wolfgang Jetter",
@@ -1759,28 +1781,6 @@
         "recent"
       ],
       "record_id": "cr_cf1f53df40f6280022472b11"
-    },
-    {
-      "title": "When does testing enhance retention? A distribution-based interpretation of retrieval as a memory modifier.",
-      "authors": [
-        "Vered Halamish",
-        "Robert A. Bjork"
-      ],
-      "year": 2011,
-      "venue": "Journal of Experimental Psychology Learning Memory and Cognition",
-      "doi": "10.1037/a0023219",
-      "citations": 244,
-      "abstract": "Tests, as learning events, can enhance subsequent recall more than do additional study opportunities, even without feedback. Such advantages of testing tend to appear, however, only at long retention intervals and/or when criterion tests stress recall, rather than recognition, processes. We propose that the interaction of the benefits of testing versus restudying with final-test delay and format reflects not only that successful retrievals are more powerful learning events than are re-presentations but also that the distribution of memory strengths across items is shifted differentially by testing and restudying. The benefits of initial testing over restudying, in this view, should increase as the delay or format of the final test makes that test more difficult. Final-test difficulty, not the similarity of initial-test and final-test conditions, should determine the benefits of testing. In Experiments 1 and 2 we indeed found that initial cued-recall testing enhanced subsequent recall more than did restudying when the final test was a difficult (free-recall) test but not when it was an easier (cued-recall) test that matched the initial test. The results of Experiment 3 supported a new prediction of the distribution framework: namely, that the final cued-recall test that did not show a benefit of testing in Experiment 1 should show such a benefit when that test was made more difficult by introducing retroactive interference. Overall, our results suggest that the differential consequences of initial testing versus restudying reflect, in part, differences in how items distributions are shifted by testing and studying.",
-      "openalex_id": "W2063581074",
-      "openalex_type": "article",
-      "referenced_works_count": 55,
-      "categories": [],
-      "source_api": "openalex",
-      "search_angles": [
-        "canon",
-        "recent"
-      ],
-      "record_id": "cr_96eb798137b50ff663d75855"
     },
     {
       "title": "The role of memory biases in stereotype maintenance",
@@ -1833,6 +1833,27 @@
       "record_id": "cr_6bfa42dd702b6a1ebad66e80"
     },
     {
+      "title": "UNRWA and the Palestinian Refugees: A History within History",
+      "authors": [
+        "Riccardo Bocco"
+      ],
+      "year": 2009,
+      "venue": "Refugee Survey Quarterly",
+      "doi": "10.1093/rsq/hdq001",
+      "citations": 227,
+      "abstract": "It is difficult to conceive a sustainable, long-lasting solution to the Palestinian–Israeli conflict without examining the refugee issue and identifying a just solution to it for both sides. Over time, and beside its emotional dimensions, the refugee issue has been increasingly regarded as a “problem” for the Israeli and the Palestine Liberation Organization (PLO)/Palestinian Authority (PA) leaderships, who have generally taken uncompromising positions. The international stakeholders have been unable to suggest compromises acceptable to the parties concerned. In a recent work, M. Chiller Glaus reviews in detail the juridical debates and the political proposals of the last twenty years and concludes that “there will be no Israeli-Palestinian Peace agreement if the question of refugees remains unresolved, and the question of Palestinian refugees will not be resolved without the concrete prospect for an overall Israeli-Palestinian agreement”.1 Sometimes depicted as “the original sin” of the Israeli State,2 the displacement of more than 700,000 Palestinian civilians during the 1948 war contradicts the Zionist myth of the right to “a land without people for a people without a land”. Yet, for the Israeli population, the possible return of masses of Palestinian refugees is disconcerting as they view any such return as analogous to the effacement of Israel’s Jewish character.3 Denying, ignoring or sweeping the refugee issue under the rug, therefore, has been the main approach of most Israeli governments since 1948. On the Palestinian side, and during the secret Oslo talks, the Fatah leadership accepted not to include United Nations General Assembly (UNGA) Resolution 194 of 19484 in the Declaration of Principles, signed in September 1993, as a basis for negotiating a final peace agreement with the Israeli government. This decision sparked resentment and opposition among a majority of Palestinian refugees worldwide, who felt their right to return to their original homeland and/or their right to compensation had been betrayed. Although the Palestinian leadership has become progressively aware of the impossibility of return for millions of refugees, it has been seeking “principled” solutions related to at least a partial acknowledgement of responsibility by Israel.5 As Rashid Khalidi has pointed out, “[a] combination of factors has prevented the negotiating process to be successful, including: callous pragmatism of US policy-makers, a balance of forces massively favourable to Israel (whose leaders would prefer to ignore both history and international legitimacy) and profound weaknesses in Palestinian negotiating performance from Oslo onwards”.6 Since the early 1990s, the United States of America and the European Union, in particular, have been advocating a realpolitik approach to the Palestinian refugee issue and have been pushing the Israeli and the Palestinian leadership to reach “hard compromises”. While still awaiting positive developments, international donors have continued funding the United Nations Relief and Works Agency for Palestine Refugees in the Near East (UNRWA), which is commemorating its 60th anniversary in 2009 and is presently assisting nearly 4,700,000 people in the Near East.7 This introduction aims to provide a background to the contributions included in this special issue. In the first part, some short historical information on UNRWA and the Palestinian refugees helps to outline a number of characteristics of the two main actors under consideration. In the second part, some present challenges facing UNRWA and relevant future research topics are grouped in transversal themes that take into account the relationships between UNRWA and its clients. The literature on UNRWA is relatively abundant. Besides the internal UNRWA reports, which contain important material on the evolution of the Agency’s activities, as well as numerous evaluation and policy reports focusing on specific aspects of its work, one can find few analyses within social science research that have focused on UNRWA.8 In this section, the main features of the Agency’s mandate, role, and functioning are summarized. UNRWA was created in the aftermath of the 1948 war and its mandate, as specified by UNGA Resolution 302(IV) of 8 was to out, in with the and as by the and to with Near governments to be taken in for the of international for and UNRWA in and was created to that had been by the of the the of the and the it was with the of at the of Palestine The Agency has since become the international to a specific refugee in a specific and In of are by the United Nations for Refugees Palestine refugees the of the Agency’s has been from the by a number of related to the of its donors and the possible of its that the This has on the of the international to UNGA Resolution which was by the Palestinian refugees as a of their right of return and/or from in the early and its Works UNRWA the of which was than with political UNRWA has not been for the for a as this was to the United Nations for a UNRWA has been in a from the in its UNRWA has been conflict with its and in the are their and the Agency’s to at the of its mandate, and to the The Agency was with a specific or than the in the In the the UNGA has the evolution of On the one this has the Agency’s has had to take to the in which it On the the Agency’s has to positive and the political opposition to the of its in the UNRWA to the of and social and focused on This of on to the of Palestine refugees and their without the right to the has become the in of and The in a in the second of the in the and the not have a mandate, it has taken a number of in this This was the with the of during the first in the and Besides the of its this the for the Agency to its from a within political The funding is the and the of the The in is by the contributions of This that the of a or a United Nations has to activities, and from political Yet, at the time, in the of in and at of of political to realpolitik or to of international political during and the In this the of the second of the has not been a in the history of UNRWA a As a the Agency has had to to its and to UNRWA has been in the the for the peace process and its favourable for the has been by an for in of the at the time, the of that have on the of final is the that UNRWA is to be its has been years and the Agency has been in for more than a can that the of funding or the of its are to the that the Agency was to be within a few years its In this by a Palestine refugee UNRWA has become both a that a just of the refugee issue on international is possible and the of the of the international to the Palestine at the Agency’s and activities, the are the of the first of the UNRWA to the of 4,700,000 refugees, and in in its of The Agency and and by a with an of more than and by more than in In the Relief and more than special of and and The and has more than with a of US The the of UNRWA a the on and a without which has to its the and of the Agency the of the United Nations at have on the of in some in the and early and from the The of the during the on UNRWA can become in a of its by of the of a from the in political by the by the The of the was by the during the and the of the majority of of Palestinian with an number of the war of the early and during the the to a of political and Besides the was to and its in the The a majority of the of Palestinian the main of this policy was to the of the of the the of the not from the of the 1990s, two main On the one side, internal political with the of a the of the of and of political as well as the of On the side, the Peace to the of and to for a peace as well as to among Israeli and Palestinian the Peace some of the in the view that a possible peace would to the final of Palestinian refugees in the and the Peace both at the and international of in the peace the of an a of peace between the not between The of a for the of the the of a In the most Palestinian refugees have a are of a Palestinian than of refugees are during the refugees a has of Palestinian they of the the of UNRWA and the in a number of the Agency still a of for most refugees and for the among in particular, in the This was in with the of the of who from continued to be as a of international for one of the This was by to to the Peace and to to UNRWA more than of the have been among Palestinian refugees and This has been an for the in with in that the and of its in of can be by the relationships between its and the In this UNRWA a of Palestinian the Agency’s are to be of Palestinian and an important historical The history of UNRWA and the history of Palestinian refugees the is an in the and As has political and of Palestinian refugees in which UNRWA is are in Palestinian Palestinian refugees, and are by are not of international in of the historical conflict between and the of the refugees to UNRWA has been in their of as refugees, their for and their of the and of parties relevant to their and one the for have been by of or European has been in the or the the a of international the with a of have been to UNRWA as a such that international has been an of the Agency’s from by Palestinian political in the two the Agency has been to this possible of into a positive at the of the in particular, the of the Peace an number of Palestinian have been to in view of the of the Agency’s On the side, an number of international have been to UNRWA in its of In at who is a Palestinian is no The and the number of Palestinian refugees can to the approach to Palestinian refugees and to the social of between refugees or and and the actors at the of its mandate, a this to a to the number of the Agency its activities, it a of the United Nations the number of on the of the United Nations Relief for Palestine Refugees It is the that has become the accepted one and has “a Palestine refugee any of was Palestine during the to and who both and of as a of the 1948 be refugees who in or who the UNRWA of not the of original refugees of the that they have a and/or the Agency’s of UNRWA its and at the some of in the of its a refugee a for would it in the of or a refugee a would It is important to that the UNRWA of a Palestine refugee is an one and not into by international a to continued the Palestine refugee is to the of a to the Palestine refugee issue. In of to the UNRWA refugees nearly 4,700,000 people from As for their nearly in in in the in and in of than of the refugees are the most important and with and is the in which refugees more than of the Palestinian population, in their number for of the the of a Palestinian refugee by UNRWA not with the political of Palestinian refugees and It for with the in the of the Palestinian at the first of the in in and in to the UNRWA than of an are refugees to a political their number is to of the or the refugees the of the Palestinian the social of most the be The issue of is to the peace of its political in of and in to UNGA Resolution the of Palestinian refugees be in juridical their and well have both been of the Palestinian and among the main of the Palestinian at the in the of the and the of the the of under the and and prevented the of the that was not with a at the of from the most to in with political the progressively their in In in most it the for the in this refugees a a of the it is important to the of UNRWA to its and some of the of the to of the Agency the In this one can an can to identifying with the of it the issue has been more by of the that most of its are from among the refugee the most refugees in particular, of and its and activities, UNRWA the and the to in the of Palestinian its of in part, its and In the Palestinian political who and UNRWA to a of the of the in the of by the of an the of which not to the of the right of return to the of the of a and the of an in the second of the UNRWA was more both as the of the of refugee and as a for the of a specific Palestinian The to UNRWA and as as to the and material for the among this for within the Agency and with In most refugee for political in some and as between the and UNRWA in of the by the to for the as the and of refugees, and the the to UNRWA for its to and in with The it the Agency to among the of and the of the Palestinian the of which in in UNRWA a for the The by UNRWA the to in the and to as a of the Palestinian on the Israeli of between the Agency and the in UNRWA was to its from the This that in UNRWA was in the of its and by its In the of the the an at the Peace leadership was by the of the by the and by the of from the Although the had to a in the the not to be It was in a that the Palestinian leadership the Oslo the of the of in and the and in the in the of a Palestinian with one of for the the have not been to reach a final agreement on the of the and the which their Authority can its The of September was to the and the of Palestinian the and of Palestinian and the question who is to become of any are still awaiting In the of the peace to among among in the and The most of have been between the of the and the more between the of the Oslo and their on the one side, and the and Fatah on the The peace process not a for it to a of of and from and Palestinian In the 1990s, the for progressively a for peace the peace has a of the has not from remains and land and of the Palestinian had by since the of the Oslo US in had by and had functioning Palestinian continued to be a as the of had Palestinian on The refugees in the in a and to take positions. The Oslo had created a among 1948 and refugees by the right of as a to the of In to and to political most refugee felt and their Refugees since had been to the or to with the Refugees felt that the with was to in a final of their they not that the international would or their the Oslo the that the Palestinian Authority was in a process of and negotiating the of UNGA Resolution 194 the The of Palestinian in and in the by the peace related to a of refugee from UNRWA to the by refugee who their right of the to of UNRWA relationships with the they to The question of refugee has not been included in It is a issue of its at both and the and it is it the and of or it is it can with the of and with the of the as In the issue can be as an by donors or It was during the the and of which included a solution to the refugee that the for Palestinian and a in focusing on a approach to the refugee the of the in negotiating the future of the refugees and their right of return in The and the and to the and and of 1948 refugees and Palestinian in America in the to in a and advocating for Palestinian refugee The of by and the Israeli and Palestinian by and a in the refugee The secret of the of the had not and the was to in final was the of The from at and from refugee to Israeli of the right of return and acknowledgement of responsibility for created the The the of the of a in in the had by September the the at which the of both parties to a political solution to The of as and the of the United States in a Since the of the the of the Palestinian have been at This the of in the of in the by an international and the of by the in in which a of with the UNRWA as well as in the has become of the the of and the of the from international of an political to the The in the of with of and as well as of proposals on the refugee policy and and international political have to proposals to the has most has been the of refugee with from their in in the and In of Palestinian refugees have been in the their future the Oslo years and the leadership has to more as and than as or actors with to the and this approach have the of and opposition felt by Palestinian refugees their the to of This has and a recent research the for and political of the in the and in the the last of and the of UNRWA important The has to with a on and in the of In of evaluation and have been with the of to While its in advocating and for the and of the Palestinian refugees, and the will of and in the to the for the has to the of refugees, with on the most the will its of social and main challenges to be of not between UNRWA and the Palestinian refugees of for and and for and As the main of UNRWA both in of and As a of in to the of the has been a On of a most of of the refugees are years of The by UNRWA has been on a to future for a The Agency is not a it on of the United in and funding from international It is both an and an at the by refugees and at the by international The of is in their they are refugees and the of most as a for UNRWA a since a of actors is in the of refugee In to its the UNRWA was in with the and the by The for are to a and a of the and of with and to a the of has been a issue for and for Israel in the In the of UNRWA by the as a to a in refugee In this UNRWA has been under since is a process of and to to an of While the has to its it be important to the of UNRWA in the of a future of the peace to the of UNRWA more to a of peace and UNRWA well on the basis of the it In the the has been to a of most UNRWA on a basis both for and are and the to and are with most The which is a of the Agency’s can have no to in political the Oslo has refugees in final are the Palestinian among UNRWA from the to the has been progressively in and in refugee have been the of In the and the has the and the for most has not it has the of a in Palestine and in the for the and that of the in Palestine was in the This was important for under and in the refugee no to in social and as the and no the as in the and question the of in years of by a to become an with of who not is a to to the at the of this of is in the of the The of which for to the and in that the Agency was to in the The approach of the was by a among the of by the that was to social and political The of the of the Authority to the Near East was to as it was to its political have become more with time, most international donors the between and political a to a peace In the UNRWA its from the early to the it and an approach of and social The Agency its with the of and the Organization for the and the with United Nations on and a of social UNRWA has a to in and not by with of the UNRWA have been as a for a of the of activities, with the of the of refugees, has a This is for refugees in the and While a of or most have an in the they The of by UNRWA has to the of the from the the of the Agency was no more and than not for in by and the with the of the first UNRWA in the of and the for and the of and for The Peace in in the of the of the peace was of a of its in the and it was focused on and and to refugee This UNRWA a in for Palestinian in the have by the refugees the and in and are not as a to the of the right of between and has within refugee This has been by the While this is in refugee that this in their approach to a peace it is important to that UNRWA has its approach to as well as its the in the the in to in the and and from social and in the during the to the of and the history of UNRWA is a of and UNRWA to in in the and in the in and in are to or have become of the and the number of in from a few people to most refugee are by a it is not to find among refugees they or of who have the number of people who have been in has been of the number of Palestinian refugees, the most in and The or of not to the original In 1948 and to the some and they or that have into and they of or their have been in the since their the has a of refugee between the of the and the has been This for of refugees, the of in a has been by more people than the of would The and of refugees are not a for they social to be and the related among refugees to be of social and between refugees and their the The of the in the of Palestinian has in the have been they the of the Palestinian people and their Refugees not land in the they can it under the of Refugees are generally of the they on In a is a of land by the to refugees who can it from in and the in original land was years the 1948 in the The of was by generally in to has to or the of and and social a number of the future of refugee in has been that of to the of to it is not that the refugees that UNRWA land in to without their right of In the for the during the of by the refugee to both for their right of return and to in The and political of the question has been of the peace in the Oslo a more internal one for the and the governments a one for the future of the the early and with funding from international the issue has been into the Palestinian internal and in the few This the of since international donors European in have for on to be main research in social which have been in the are to the of the Palestinian refugees and to the on both Israeli and Palestinian on the UNRWA is to have an of its and to provide its its of into account the of The Palestinian refugees a from from a of years of and of refugees have of of to political and The of has in the with the of has been in of of and The Palestinian refugee question has generally been by juridical and political debates the possible policy for international the juridical have the Palestinian in have or the and of the As recent on and and refugees have is a to the of and its juridical into account the of their and their to to of have become the than the The and of the Palestinian the of some in the and have the of a number of more Palestinian and refugees have in the East and the their in Palestine has been or prevented by Israel its and in the of the and in this between the Palestinian on the one and the and on the are in the Palestinian refugees in the have been their relationships to the original and of and and to the right of return in have As in the of a recent on the Palestinian refugee issue with the be the for peace the years a number of have in a policy or in a more research to at the internal of both Palestinian and Israeli in a the of and and as by and international the of conflict that in the and the 1990s, the the of of and in from the and have had and the East in has from such one not the of in Israel and Palestine during the under the of the to of the Oslo of and the on not that the of be in to the and for that the refugee issue is and most at the of the debates and of the which the of The two research to the of not for at the and international for policy and peace the last two have to the of most have the have the for the in the of In this the Palestinian refugees, and more the Israeli and Palestinian with their and for peace and to have been by their political As a solution to the conflict to be increasingly as both to a possible peace to be more in their as Although the and the be in of of the and in of on the in both have a in the and the Palestinian in the one of the East be a the of peace in both actors and who have been advocating as the to their Peace will have its in the and be a for that have been the Palestinian to at It be for has been to a from the It is important to the of the Israeli their and in the of peace be and the can be as social and juridical to and have to one peace a number of compromises on the right of among such compromises be the by international and the most for a process and for a long-lasting of the Israeli and its future Palestinian can be by their actors in the their as a number of contributions in this the of and to a in the of the and the in by and political As in a recent to the the with the and and the of the with the the and of as they are",
+      "openalex_id": "W1999985342",
+      "openalex_type": "article",
+      "referenced_works_count": 0,
+      "categories": [],
+      "source_api": "openalex",
+      "search_angles": [
+        "canon",
+        "recent"
+      ],
+      "record_id": "cr_e26a6d17b165d650e6a799be"
+    },
+    {
       "title": "The Aging Physician: Changes in Cognitive Processing and Their Impact on Medical Practice",
       "authors": [
         "Kevin W. Eva"
@@ -1857,27 +1878,6 @@
       "record_id": "cr_fa39461d496aaed675211750"
     },
     {
-      "title": "UNRWA and the Palestinian Refugees: A History within History",
-      "authors": [
-        "Riccardo Bocco"
-      ],
-      "year": 2009,
-      "venue": "Refugee Survey Quarterly",
-      "doi": "10.1093/rsq/hdq001",
-      "citations": 225,
-      "abstract": "It is difficult to conceive a sustainable, long-lasting solution to the Palestinian–Israeli conflict without examining the refugee issue and identifying a just solution to it for both sides. Over time, and beside its emotional dimensions, the refugee issue has been increasingly regarded as a “problem” for the Israeli and the Palestine Liberation Organization (PLO)/Palestinian Authority (PA) leaderships, who have generally taken uncompromising positions. The international stakeholders have been unable to suggest compromises acceptable to the parties concerned. In a recent work, M. Chiller Glaus reviews in detail the juridical debates and the political proposals of the last twenty years and concludes that “there will be no Israeli-Palestinian Peace agreement if the question of refugees remains unresolved, and the question of Palestinian refugees will not be resolved without the concrete prospect for an overall Israeli-Palestinian agreement”.1 Sometimes depicted as “the original sin” of the Israeli State,2 the displacement of more than 700,000 Palestinian civilians during the 1948 war contradicts the Zionist myth of the right to “a land without people for a people without a land”. Yet, for the Israeli population, the possible return of masses of Palestinian refugees is disconcerting as they view any such return as analogous to the effacement of Israel’s Jewish character.3 Denying, ignoring or sweeping the refugee issue under the rug, therefore, has been the main approach of most Israeli governments since 1948. On the Palestinian side, and during the secret Oslo talks, the Fatah leadership accepted not to include United Nations General Assembly (UNGA) Resolution 194 of 19484 in the Declaration of Principles, signed in September 1993, as a basis for negotiating a final peace agreement with the Israeli government. This decision sparked resentment and opposition among a majority of Palestinian refugees worldwide, who felt their right to return to their original homeland and/or their right to compensation had been betrayed. Although the Palestinian leadership has become progressively aware of the impossibility of return for millions of refugees, it has been seeking “principled” solutions related to at least a partial acknowledgement of responsibility by Israel.5 As Rashid Khalidi has pointed out, “[a] combination of factors has prevented the negotiating process to be successful, including: callous pragmatism of US policy-makers, a balance of forces massively favourable to Israel (whose leaders would prefer to ignore both history and international legitimacy) and profound weaknesses in Palestinian negotiating performance from Oslo onwards”.6 Since the early 1990s, the United States of America and the European Union, in particular, have been advocating a realpolitik approach to the Palestinian refugee issue and have been pushing the Israeli and the Palestinian leadership to reach “hard compromises”. While still awaiting positive developments, international donors have continued funding the United Nations Relief and Works Agency for Palestine Refugees in the Near East (UNRWA), which is commemorating its 60th anniversary in 2009 and is presently assisting nearly 4,700,000 people in the Near East.7 This introduction aims to provide a background to the contributions included in this special issue. In the first part, some short historical information on UNRWA and the Palestinian refugees helps to outline a number of characteristics of the two main actors under consideration. In the second part, some present challenges facing UNRWA and relevant future research topics are grouped in transversal themes that take into account the relationships between UNRWA and its clients. The literature on UNRWA is relatively abundant. Besides the internal UNRWA reports, which contain important material on the evolution of the Agency’s activities, as well as numerous evaluation and policy reports focusing on specific aspects of its work, one can find few analyses within social science research that have focused on UNRWA.8 In this section, the main features of the Agency’s mandate, role, and functioning are summarized. UNRWA was created in the aftermath of the 1948 war and its mandate, as specified by UNGA Resolution 302(IV) of 8 was to out, in with the and as by the and to with Near governments to be taken in for the of international for and UNRWA in and was created to that had been by the of the the of the and the it was with the of at the of Palestine The Agency has since become the international to a specific refugee in a specific and In of are by the United Nations for Refugees Palestine refugees the of the Agency’s has been from the by a number of related to the of its donors and the possible of its that the This has on the of the international to UNGA Resolution which was by the Palestinian refugees as a of their right of return and/or from in the early and its Works UNRWA the of which was than with political UNRWA has not been for the for a as this was to the United Nations for a UNRWA has been in a from the in its UNRWA has been conflict with its and in the are their and the Agency’s to at the of its mandate, and to the The Agency was with a specific or than the in the In the the UNGA has the evolution of On the one this has the Agency’s has had to take to the in which it On the the Agency’s has to positive and the political opposition to the of its in the UNRWA to the of and social and focused on This of on to the of Palestine refugees and their without the right to the has become the in of and The in a in the second of the in the and the not have a mandate, it has taken a number of in this This was the with the of during the first in the and Besides the of its this the for the Agency to its from a within political The funding is the and the of the The in is by the contributions of This that the of a or a United Nations has to activities, and from political Yet, at the time, in the of in and at of of political to realpolitik or to of international political during and the In this the of the second of the has not been a in the history of UNRWA a As a the Agency has had to to its and to UNRWA has been in the the for the peace process and its favourable for the has been by an for in of the at the time, the of that have on the of final is the that UNRWA is to be its has been years and the Agency has been in for more than a can that the of funding or the of its are to the that the Agency was to be within a few years its In this by a Palestine refugee UNRWA has become both a that a just of the refugee issue on international is possible and the of the of the international to the Palestine at the Agency’s and activities, the are the of the first of the UNRWA to the of 4,700,000 refugees, and in in its of The Agency and and by a with an of more than and by more than in In the Relief and more than special of and and The and has more than with a of US The the of UNRWA a the on and a without which has to its the and of the Agency the of the United Nations at have on the of in some in the and early and from the The of the during the on UNRWA can become in a of its by of the of a from the in political by the by the The of the was by the during the and the of the majority of of Palestinian with an number of the war of the early and during the the to a of political and Besides the was to and its in the The a majority of the of Palestinian the main of this policy was to the of the of the the of the not from the of the 1990s, two main On the one side, internal political with the of a the of the of and of political as well as the of On the side, the Peace to the of and to for a peace as well as to among Israeli and Palestinian the Peace some of the in the view that a possible peace would to the final of Palestinian refugees in the and the Peace both at the and international of in the peace the of an a of peace between the not between The of a for the of the the of a In the most Palestinian refugees have a are of a Palestinian than of refugees are during the refugees a has of Palestinian they of the the of UNRWA and the in a number of the Agency still a of for most refugees and for the among in particular, in the This was in with the of the of who from continued to be as a of international for one of the This was by to to the Peace and to to UNRWA more than of the have been among Palestinian refugees and This has been an for the in with in that the and of its in of can be by the relationships between its and the In this UNRWA a of Palestinian the Agency’s are to be of Palestinian and an important historical The history of UNRWA and the history of Palestinian refugees the is an in the and As has political and of Palestinian refugees in which UNRWA is are in Palestinian Palestinian refugees, and are by are not of international in of the historical conflict between and the of the refugees to UNRWA has been in their of as refugees, their for and their of the and of parties relevant to their and one the for have been by of or European has been in the or the the a of international the with a of have been to UNRWA as a such that international has been an of the Agency’s from by Palestinian political in the two the Agency has been to this possible of into a positive at the of the in particular, the of the Peace an number of Palestinian have been to in view of the of the Agency’s On the side, an number of international have been to UNRWA in its of In at who is a Palestinian is no The and the number of Palestinian refugees can to the approach to Palestinian refugees and to the social of between refugees or and and the actors at the of its mandate, a this to a to the number of the Agency its activities, it a of the United Nations the number of on the of the United Nations Relief for Palestine Refugees It is the that has become the accepted one and has “a Palestine refugee any of was Palestine during the to and who both and of as a of the 1948 be refugees who in or who the UNRWA of not the of original refugees of the that they have a and/or the Agency’s of UNRWA its and at the some of in the of its a refugee a for would it in the of or a refugee a would It is important to that the UNRWA of a Palestine refugee is an one and not into by international a to continued the Palestine refugee is to the of a to the Palestine refugee issue. In of to the UNRWA refugees nearly 4,700,000 people from As for their nearly in in in the in and in of than of the refugees are the most important and with and is the in which refugees more than of the Palestinian population, in their number for of the the of a Palestinian refugee by UNRWA not with the political of Palestinian refugees and It for with the in the of the Palestinian at the first of the in in and in to the UNRWA than of an are refugees to a political their number is to of the or the refugees the of the Palestinian the social of most the be The issue of is to the peace of its political in of and in to UNGA Resolution the of Palestinian refugees be in juridical their and well have both been of the Palestinian and among the main of the Palestinian at the in the of the and the of the the of under the and and prevented the of the that was not with a at the of from the most to in with political the progressively their in In in most it the for the in this refugees a a of the it is important to the of UNRWA to its and some of the of the to of the Agency the In this one can an can to identifying with the of it the issue has been more by of the that most of its are from among the refugee the most refugees in particular, of and its and activities, UNRWA the and the to in the of Palestinian its of in part, its and In the Palestinian political who and UNRWA to a of the of the in the of by the of an the of which not to the of the right of return to the of the of a and the of an in the second of the UNRWA was more both as the of the of refugee and as a for the of a specific Palestinian The to UNRWA and as as to the and material for the among this for within the Agency and with In most refugee for political in some and as between the and UNRWA in of the by the to for the as the and of refugees, and the the to UNRWA for its to and in with The it the Agency to among the of and the of the Palestinian the of which in in UNRWA a for the The by UNRWA the to in the and to as a of the Palestinian on the Israeli of between the Agency and the in UNRWA was to its from the This that in UNRWA was in the of its and by its In the of the the an at the Peace leadership was by the of the by the and by the of from the Although the had to a in the the not to be It was in a that the Palestinian leadership the Oslo the of the of in and the and in the in the of a Palestinian with one of for the the have not been to reach a final agreement on the of the and the which their Authority can its The of September was to the and the of Palestinian the and of Palestinian and the question who is to become of any are still awaiting In the of the peace to among among in the and The most of have been between the of the and the more between the of the Oslo and their on the one side, and the and Fatah on the The peace process not a for it to a of of and from and Palestinian In the 1990s, the for progressively a for peace the peace has a of the has not from remains and land and of the Palestinian had by since the of the Oslo US in had by and had functioning Palestinian continued to be a as the of had Palestinian on The refugees in the in a and to take positions. The Oslo had created a among 1948 and refugees by the right of as a to the of In to and to political most refugee felt and their Refugees since had been to the or to with the Refugees felt that the with was to in a final of their they not that the international would or their the Oslo the that the Palestinian Authority was in a process of and negotiating the of UNGA Resolution 194 the The of Palestinian in and in the by the peace related to a of refugee from UNRWA to the by refugee who their right of the to of UNRWA relationships with the they to The question of refugee has not been included in It is a issue of its at both and the and it is it the and of or it is it can with the of and with the of the as In the issue can be as an by donors or It was during the the and of which included a solution to the refugee that the for Palestinian and a in focusing on a approach to the refugee the of the in negotiating the future of the refugees and their right of return in The and the and to the and and of 1948 refugees and Palestinian in America in the to in a and advocating for Palestinian refugee The of by and the Israeli and Palestinian by and a in the refugee The secret of the of the had not and the was to in final was the of The from at and from refugee to Israeli of the right of return and acknowledgement of responsibility for created the The the of the of a in in the had by September the the at which the of both parties to a political solution to The of as and the of the United States in a Since the of the the of the Palestinian have been at This the of in the of in the by an international and the of by the in in which a of with the UNRWA as well as in the has become of the the of and the of the from international of an political to the The in the of with of and as well as of proposals on the refugee policy and and international political have to proposals to the has most has been the of refugee with from their in in the and In of Palestinian refugees have been in the their future the Oslo years and the leadership has to more as and than as or actors with to the and this approach have the of and opposition felt by Palestinian refugees their the to of This has and a recent research the for and political of the in the and in the the last of and the of UNRWA important The has to with a on and in the of In of evaluation and have been with the of to While its in advocating and for the and of the Palestinian refugees, and the will of and in the to the for the has to the of refugees, with on the most the will its of social and main challenges to be of not between UNRWA and the Palestinian refugees of for and and for and As the main of UNRWA both in of and As a of in to the of the has been a On of a most of of the refugees are years of The by UNRWA has been on a to future for a The Agency is not a it on of the United in and funding from international It is both an and an at the by refugees and at the by international The of is in their they are refugees and the of most as a for UNRWA a since a of actors is in the of refugee In to its the UNRWA was in with the and the by The for are to a and a of the and of with and to a the of has been a issue for and for Israel in the In the of UNRWA by the as a to a in refugee In this UNRWA has been under since is a process of and to to an of While the has to its it be important to the of UNRWA in the of a future of the peace to the of UNRWA more to a of peace and UNRWA well on the basis of the it In the the has been to a of most UNRWA on a basis both for and are and the to and are with most The which is a of the Agency’s can have no to in political the Oslo has refugees in final are the Palestinian among UNRWA from the to the has been progressively in and in refugee have been the of In the and the has the and the for most has not it has the of a in Palestine and in the for the and that of the in Palestine was in the This was important for under and in the refugee no to in social and as the and no the as in the and question the of in years of by a to become an with of who not is a to to the at the of this of is in the of the The of which for to the and in that the Agency was to in the The approach of the was by a among the of by the that was to social and political The of the of the Authority to the Near East was to as it was to its political have become more with time, most international donors the between and political a to a peace In the UNRWA its from the early to the it and an approach of and social The Agency its with the of and the Organization for the and the with United Nations on and a of social UNRWA has a to in and not by with of the UNRWA have been as a for a of the of activities, with the of the of refugees, has a This is for refugees in the and While a of or most have an in the they The of by UNRWA has to the of the from the the of the Agency was no more and than not for in by and the with the of the first UNRWA in the of and the for and the of and for The Peace in in the of the of the peace was of a of its in the and it was focused on and and to refugee This UNRWA a in for Palestinian in the have by the refugees the and in and are not as a to the of the right of between and has within refugee This has been by the While this is in refugee that this in their approach to a peace it is important to that UNRWA has its approach to as well as its the in the the in to in the and and from social and in the during the to the of and the history of UNRWA is a of and UNRWA to in in the and in the in and in are to or have become of the and the number of in from a few people to most refugee are by a it is not to find among refugees they or of who have the number of people who have been in has been of the number of Palestinian refugees, the most in and The or of not to the original In 1948 and to the some and they or that have into and they of or their have been in the since their the has a of refugee between the of the and the has been This for of refugees, the of in a has been by more people than the of would The and of refugees are not a for they social to be and the related among refugees to be of social and between refugees and their the The of the in the of Palestinian has in the have been they the of the Palestinian people and their Refugees not land in the they can it under the of Refugees are generally of the they on In a is a of land by the to refugees who can it from in and the in original land was years the 1948 in the The of was by generally in to has to or the of and and social a number of the future of refugee in has been that of to the of to it is not that the refugees that UNRWA land in to without their right of In the for the during the of by the refugee to both for their right of return and to in The and political of the question has been of the peace in the Oslo a more internal one for the and the governments a one for the future of the the early and with funding from international the issue has been into the Palestinian internal and in the few This the of since international donors European in have for on to be main research in social which have been in the are to the of the Palestinian refugees and to the on both Israeli and Palestinian on the UNRWA is to have an of its and to provide its its of into account the of The Palestinian refugees a from from a of years of and of refugees have of of to political and The of has in the with the of has been in of of and The Palestinian refugee question has generally been by juridical and political debates the possible policy for international the juridical have the Palestinian in have or the and of the As recent on and and refugees have is a to the of and its juridical into account the of their and their to to of have become the than the The and of the Palestinian the of some in the and have the of a number of more Palestinian and refugees have in the East and the their in Palestine has been or prevented by Israel its and in the of the and in this between the Palestinian on the one and the and on the are in the Palestinian refugees in the have been their relationships to the original and of and and to the right of return in have As in the of a recent on the Palestinian refugee issue with the be the for peace the years a number of have in a policy or in a more research to at the internal of both Palestinian and Israeli in a the of and and as by and international the of conflict that in the and the 1990s, the the of of and in from the and have had and the East in has from such one not the of in Israel and Palestine during the under the of the to of the Oslo of and the on not that the of be in to the and for that the refugee issue is and most at the of the debates and of the which the of The two research to the of not for at the and international for policy and peace the last two have to the of most have the have the for the in the of In this the Palestinian refugees, and more the Israeli and Palestinian with their and for peace and to have been by their political As a solution to the conflict to be increasingly as both to a possible peace to be more in their as Although the and the be in of of the and in of on the in both have a in the and the Palestinian in the one of the East be a the of peace in both actors and who have been advocating as the to their Peace will have its in the and be a for that have been the Palestinian to at It be for has been to a from the It is important to the of the Israeli their and in the of peace be and the can be as social and juridical to and have to one peace a number of compromises on the right of among such compromises be the by international and the most for a process and for a long-lasting of the Israeli and its future Palestinian can be by their actors in the their as a number of contributions in this the of and to a in the of the and the in by and political As in a recent to the the with the and and the of the with the the and of as they are",
-      "openalex_id": "W1999985342",
-      "openalex_type": "article",
-      "referenced_works_count": 0,
-      "categories": [],
-      "source_api": "openalex",
-      "search_angles": [
-        "canon",
-        "recent"
-      ],
-      "record_id": "cr_e26a6d17b165d650e6a799be"
-    },
-    {
       "title": "Sub-chronic impact of cannabinoids in street cannabis on cognition, psychotic-like symptoms and psychological well-being",
       "authors": [
         "Celia J. A. Morgan",
@@ -1897,7 +1897,7 @@
       "year": 2011,
       "venue": "Psychological Medicine",
       "doi": "10.1017/s0033291711001322",
-      "citations": 221,
+      "citations": 222,
       "abstract": "BACKGROUND: Cannabis varies considerably in levels of its two major constituent cannabinoids - (delta-9-tetrahydrocannabinol (THC) and cannabidiol (CBD). Recently, we found evidence that those who smoked cannabis containing detectable levels of CBD had fewer psychotic-like symptoms than those whose cannabis had no CBD. The present study aimed, first, to replicate those findings and, second, to determine whether protective effects of CBD may extend to other harms of cannabis, such as memory impairment and reduced psychological well-being. METHOD: A total of 120 current cannabis smokers, 66 daily users and 54 recreational users were classified into groups according to whether analysis of their hair revealed the presence or absence of CBD and high versus low levels of THC. All were assessed on measures of psychosis-like symptoms, memory (prose recall; source memory) and depression/anxiety. RESULTS: Lower psychosis-like symptoms were found in those whose hair had CBD compared with those without. However, this was seen only in recreational users, who had higher levels of THC in their hair. Higher THC levels in hair were associated with increased depression and anxiety. Prose recall and source memory were poorer in daily users with high THC levels in hair while recognition memory was better in individuals with CBD present in hair. CONCLUSIONS: CBD attenuates the psychotic-like effects of cannabis over time in recreational users. Higher THC negatively impacts on memory and psychological well-being. These findings raise concerns for the harms stemming from use of varieties such as 'skunk' (sensimillia), which lack any CBD but currently dominate the supply of cannabis in many countries.",
       "openalex_id": "W2108405197",
       "openalex_type": "article",
@@ -1936,6 +1936,30 @@
       "record_id": "cr_644bea781beb68e72c4a1a28"
     },
     {
+      "title": "Immersive Versus Non-immersive Experience: Exploring the Feasibility of Memory Assessment Through 360° Technology",
+      "authors": [
+        "Sara Ventura",
+        "Eleonora Brivio",
+        "Giuseppe Riva",
+        "Rosa Baños"
+      ],
+      "year": 2019,
+      "venue": "Frontiers in Psychology",
+      "doi": "10.3389/fpsyg.2019.02509",
+      "citations": 208,
+      "abstract": "Episodic memory is essential to effectively perform a number of daily activities, as it enables individuals to consciously recall experiences within their spatial and temporal environments. Virtual Reality (VR) serves as an efficacious instrument to assess cognitive functions like attention and memory. Previous studies have adopted computer-simulated VR to assess memory, which realized greater benefits compared to traditional procedures (paper and pencil). One of the most recent trends of immersive VR experiences is the 360° technology. In order to evaluate its capabilities, this study aims to compare memory performance through two tasks: immersive task and non-immersive task. These tasks differ based on the participant's view of the 360° picture: (1) head-mounted display (HMD) for immersive task and (2) tablet for non-immersive task. This study seeks to compare how memory is facilitated in both the 360° immersive picture as well as the non-immersive 360° picture. A repeated measure design was carried out in a sample of 42 participants, randomized into two groups of 21. Group 1 first observed Picture A (immersive) followed by Picture B (non-immersive) while Group 2 began with Picture B and then looked at Picture A. Each 360° picture contains specific items with some items appearing in both. Memory evaluation is assessed immediately after the exposure (recall task), then again after a 10-min delay (recognition task). Results reveal that Group 1, which began with the immersive task, demonstrated stronger memory performance in the long term as compared to Group 2, which began with the non-immersive task. Preliminary data ultimately supports the efficacy of the 360° technology in evaluating cognitive function.",
+      "openalex_id": "W2983912827",
+      "openalex_type": "article",
+      "referenced_works_count": 39,
+      "categories": [],
+      "source_api": "openalex",
+      "search_angles": [
+        "canon",
+        "recent"
+      ],
+      "record_id": "cr_445c537c65a6fc19e53de664"
+    },
+    {
       "title": "Cognitive predictors of incident Alzheimer's disease: A prospective longitudinal study.",
       "authors": [
         "Brent J. Small",
@@ -1961,30 +1985,6 @@
       "record_id": "cr_e05170eeaaa906598e19e33e"
     },
     {
-      "title": "Immersive Versus Non-immersive Experience: Exploring the Feasibility of Memory Assessment Through 360° Technology",
-      "authors": [
-        "Sara Ventura",
-        "Eleonora Brivio",
-        "Giuseppe Riva",
-        "Rosa Baños"
-      ],
-      "year": 2019,
-      "venue": "Frontiers in Psychology",
-      "doi": "10.3389/fpsyg.2019.02509",
-      "citations": 203,
-      "abstract": "Episodic memory is essential to effectively perform a number of daily activities, as it enables individuals to consciously recall experiences within their spatial and temporal environments. Virtual Reality (VR) serves as an efficacious instrument to assess cognitive functions like attention and memory. Previous studies have adopted computer-simulated VR to assess memory, which realized greater benefits compared to traditional procedures (paper and pencil). One of the most recent trends of immersive VR experiences is the 360° technology. In order to evaluate its capabilities, this study aims to compare memory performance through two tasks: immersive task and non-immersive task. These tasks differ based on the participant's view of the 360° picture: (1) head-mounted display (HMD) for immersive task and (2) tablet for non-immersive task. This study seeks to compare how memory is facilitated in both the 360° immersive picture as well as the non-immersive 360° picture. A repeated measure design was carried out in a sample of 42 participants, randomized into two groups of 21. Group 1 first observed Picture A (immersive) followed by Picture B (non-immersive) while Group 2 began with Picture B and then looked at Picture A. Each 360° picture contains specific items with some items appearing in both. Memory evaluation is assessed immediately after the exposure (recall task), then again after a 10-min delay (recognition task). Results reveal that Group 1, which began with the immersive task, demonstrated stronger memory performance in the long term as compared to Group 2, which began with the non-immersive task. Preliminary data ultimately supports the efficacy of the 360° technology in evaluating cognitive function.",
-      "openalex_id": "W2983912827",
-      "openalex_type": "article",
-      "referenced_works_count": 39,
-      "categories": [],
-      "source_api": "openalex",
-      "search_angles": [
-        "canon",
-        "recent"
-      ],
-      "record_id": "cr_445c537c65a6fc19e53de664"
-    },
-    {
       "title": "Handwriting versus keyboard writing: Effect on word recall",
       "authors": [
         "Anne Mangen",
@@ -1995,7 +1995,7 @@
       "year": 2015,
       "venue": "Journal of Writing Research",
       "doi": "10.17239/jowr-2015.07.02.1",
-      "citations": 199,
+      "citations": 201,
       "abstract": "The objective of this study was to explore effects of writing modality on word recall and recognition. The following three writing modalities were used: handwriting with pen on paper; typewriting on a conventional laptop keyboard; and typewriting on an iPad touch keyboard. Thirty-six females aged 19-54 years participated in a fully counterbalanced within-subjects experimental design. Using a wordlist paradigm, participants were instructed to write down words (one list per writing modality) read out loud to them, in the three writing modalities. Memory for words written using handwriting, a conventional keyboard and a virtual iPad keyboard was assessed using oral free recall and recognition. The data was analyzed using non-parametric statistics. Results show that there was an omnibus effect of writing modality and follow-up analyses showed that, for the free recall measure, participants had significantly better free recall of words written in the handwriting condition, compared to both keyboard writing conditions. There was no effect of writing modality in the recognition condition. This indicates that, with respect to aspects of word recall, there may be certain cognitive benefits to handwriting which may not be fully retained in keyboard writing. Cognitive and educational implications of this finding are discussed.",
       "openalex_id": "W4212765464",
       "openalex_type": "article",
@@ -2125,7 +2125,7 @@
       "year": 2004,
       "venue": "Cognition & Emotion",
       "doi": "10.1080/02699930341000301",
-      "citations": 185,
+      "citations": 187,
       "abstract": "Recall of emotion words is superior to neutral words. Prior work reported in this journal (Anooshian & Hertel, 1994) found that this effect was absent in a second language. Words in a second language may thus lack the emotional associations of words acquired in childhood. To determine whether memory probes may be generally useful for assessing emotionality effects in a first versus a second language, Anooshian and Hertel's paradigm was extended in several ways. Recall was compared to recognition, and a variety of types of emotion words were studied, including taboo terms, and phrases likely to be learned in childhood (reprimands). Superior memory for emotion words was obtained in both the recall and recognition tasks, but this occurred in both the first and second language and indeed was stronger, for some stimuli, in the second language. This suggests that, even for bilingual speakers who acquire their second late (after age 12), words in the second language retain rich emotional associations.",
       "openalex_id": "W1980554723",
       "openalex_type": "article",
@@ -2295,7 +2295,7 @@
       "year": 2004,
       "venue": "PubMed",
       "doi": null,
-      "citations": 161,
+      "citations": 162,
       "abstract": "OBJECTIVE: The purpose of the study was to determine whether patients with Parkinson disease (PD) demonstrate different memory profiles. Specifically, we sought to ascertain whether the memory performance of PD patients can be categorized as fitting an unimpaired, an impaired retrieval, or an impaired encoding memory profile. BACKGROUND: Cognitive impairment in PD is usually described as subcortical-frontal in nature. However, neuropathophysiological changes consistent with diffuse cortical disease are also reported. Establishing memory subtypes in PD could potentially assist in reducing the observed heterogeneity of disease presentation, establishing prognosis, making clinical decisions, and defining endpoints in clinical trials. METHODS: : A sample of 63 PD patients was evaluated with the Hopkins Verbal Learning Test-Revised (HVLT-R). Cluster analysis was used to classify patients into three memory subgroups based on performance on free recall, intrusion errors, and recall enhancement with recognition. Subgroup comparisons were made for demographic and clinical characteristics. RESULTS: An \"unimpaired\" group (n = 30) demonstrated intact free recall and few intrusion errors. \"Impaired retrieval\" (n = 22) and \"impaired encoding\" (n = 11) subgroups with similar impairment on free recall were also identified, but the impaired retrieval group demonstrated greater memory improvement with recognition (P < 0.001) and had fewer intrusion errors (P < 0.001) than the impaired encoding group. CONCLUSIONS: A majority of PD patients demonstrate memory impairment, which can be categorized as either a primary retrieval or a primary encoding deficit. Further research is needed to confirm memory subtypes in PD and determine their diagnostic, prognostic, and therapeutic significance.",
       "openalex_id": "W173154737",
       "openalex_type": "article",
@@ -2598,7 +2598,7 @@
       "year": 2002,
       "venue": "Psychology and Marketing",
       "doi": "10.1002/mar.10028",
-      "citations": 119,
+      "citations": 121,
       "abstract": "Despite the common recommendation that brand names be memorable, little is known about the effect of brand name type on various forms of memory processing such as recall and recognition. As such, this article extends prior research by comparing recall and recognition for three sets of brand names: words versus nonwords, relevant (i.e., related to a product attribute) words versus irrelevant (i.e., unrelated to a product attribute) words, and relevant words cuing an advertised attribute versus relevant words cuing an unadvertised attribute. The results of an experimental study indicate that memory for these brand name types depends on whether it is accessed via recall or recognition. Based on these results, implications for naming new products are discussed. © 2002 Wiley Periodicals, Inc.",
       "openalex_id": "W2028280316",
       "openalex_type": "article",
@@ -3032,13 +3032,13 @@
         "Michael J. Serra"
       ],
       "year": 2016,
-      "venue": "Journal of Experimental Psychology Learning Memory and Cognition",
+      "venue": "Journal of Experimental Psychology: Learning, Memory, and Cognition",
       "doi": "10.1037/xlm0000174",
-      "citations": 86,
+      "citations": 87,
       "abstract": "Recent research suggests that human memory systems evolved to remember animate things better than inanimate things. In the present experiments, we examined whether these effects occur for both free recall and cued recall. In Experiment 1, we directly compared the effect of animacy on free recall and cued recall. Participants studied lists of objects and lists of animals for free-recall tests, and studied sets of animal-animal pairs and object-object pairs for cued-recall tests. In Experiment 2, we compared participants' cued recall for English-English, Swahili-English, and English-Swahili word pairs involving either animal or object English words. In Experiment 3, we compared participants' cued recall for animal-animal, object-object, animal-object, and object-animal pairs. Although we were able to replicate past effects of animacy aiding free recall, animacy typically impaired cued recall in the present experiments. More importantly, given the interactions found in the present experiments, we conclude that some factor associated with animacy (e.g., attention capture or mental arousal) is responsible for the present patterns of results. This factor seems to moderate the relationship between animacy and memory, producing a memory advantage for animate stimuli in scenarios where the moderator leads to enhanced target retrievability but a memory disadvantage for animate stimuli in scenarios where the moderator leads to impaired association memory.",
       "openalex_id": "W2417101190",
       "openalex_type": "article",
-      "referenced_works_count": 67,
+      "referenced_works_count": 66,
       "categories": [
         "replication"
       ],
@@ -5180,6 +5180,30 @@
       "record_id": "cr_1b5a31b543d4e75a53a8f658"
     },
     {
+      "title": "MEMTIER: Tiered Retrieval, Session-Level Injection, and Typed Consolidation for Long-Running LLM Agents",
+      "authors": [
+        "Bronislav Sidik",
+        "Lior Rokach"
+      ],
+      "year": 2026,
+      "venue": "Algorithms",
+      "doi": "10.3390/a19070607",
+      "citations": 7,
+      "abstract": "Long-running large language model (LLM) agents accumulate memory across many sessions, yet most agent runtimes store it as flat text. We present MEMTIER, a tiered memory architecture and consolidation framework for an open-source agent runtime and study three questions: what to store, what to inject, and what to keep. First, a tiered episodic–semantic memory reaches an accuracy of 0.382 and an F1 of 0.412 on LongMemEval-S (N = 500) with a 7B model on a 6 GB GPU—a +33-point gain over no retrieval. A controlled single-pipeline ablation shows the gains come from two components—semantic pre-population and two-stage scoping—while the multi-signal retrieval scaffold is, in this setting, an operational pass-through of BM25 top-k; removing it entirely leaves accuracy unchanged. An oracle analysis explains why the system is retrieval-limited: on the diagnostic subset, the correct session is present in the candidate set 98% of the time, so the primary binding constraint is which evidence reaches the reader. A larger generator helps but does not remove the retrieval bottleneck. Second, the bottleneck is injection granularity, not session recall (90.9% session coverage versus 4.5% fact recall@2). Injecting all facts from the top-k retrieved sessions improves multi-session accuracy by +0.120 and knowledge update accuracy by +0.205, and a controlled comparison isolates a structure effect distinct from token quantity. Third, we cast memory consolidation as a Markov decision process, characterize three structural failure modes that render a learned policy uninformative on single-subject benchmarks, and show preliminary evidence on a live agent benchmark that a typed, keyword-based policy recovers near-oracle performance for one memory type (threat pattern memory) without supervision. Type-dependent retention for other memory types is proposed but not yet evaluated. We frame these as related diagnostic studies rather than a single validated pipeline, and, together, they cast agent memory as a pattern recognition problem: recognizing which session patterns carry evidence and which knowledge types to retain.",
+      "openalex_id": "W7170067627",
+      "openalex_type": "article",
+      "referenced_works_count": 21,
+      "categories": [
+        "recent"
+      ],
+      "source_api": "openalex",
+      "search_angles": [
+        "canon",
+        "recent"
+      ],
+      "record_id": "cr_d7252ad86fa65104be41ecf8"
+    },
+    {
       "title": "User Profile Generation Based on a Memory Retrieval Theory",
       "authors": [
         "Fabio Gasparetti",
@@ -5401,30 +5425,6 @@
       "record_id": "cr_bcf483169de54f9d374c5bb8"
     },
     {
-      "title": "MEMTIER: Tiered Retrieval, Session-Level Injection, and Typed Consolidation for Long-Running LLM Agents",
-      "authors": [
-        "Bronislav Sidik",
-        "Lior Rokach"
-      ],
-      "year": 2026,
-      "venue": "Algorithms",
-      "doi": "10.3390/a19070607",
-      "citations": 5,
-      "abstract": "Long-running large language model (LLM) agents accumulate memory across many sessions, yet most agent runtimes store it as flat text. We present MEMTIER, a tiered memory architecture and consolidation framework for an open-source agent runtime and study three questions: what to store, what to inject, and what to keep. First, a tiered episodic–semantic memory reaches an accuracy of 0.382 and an F1 of 0.412 on LongMemEval-S (N = 500) with a 7B model on a 6 GB GPU—a +33-point gain over no retrieval. A controlled single-pipeline ablation shows the gains come from two components—semantic pre-population and two-stage scoping—while the multi-signal retrieval scaffold is, in this setting, an operational pass-through of BM25 top-k; removing it entirely leaves accuracy unchanged. An oracle analysis explains why the system is retrieval-limited: on the diagnostic subset, the correct session is present in the candidate set 98% of the time, so the primary binding constraint is which evidence reaches the reader. A larger generator helps but does not remove the retrieval bottleneck. Second, the bottleneck is injection granularity, not session recall (90.9% session coverage versus 4.5% fact recall@2). Injecting all facts from the top-k retrieved sessions improves multi-session accuracy by +0.120 and knowledge update accuracy by +0.205, and a controlled comparison isolates a structure effect distinct from token quantity. Third, we cast memory consolidation as a Markov decision process, characterize three structural failure modes that render a learned policy uninformative on single-subject benchmarks, and show preliminary evidence on a live agent benchmark that a typed, keyword-based policy recovers near-oracle performance for one memory type (threat pattern memory) without supervision. Type-dependent retention for other memory types is proposed but not yet evaluated. We frame these as related diagnostic studies rather than a single validated pipeline, and, together, they cast agent memory as a pattern recognition problem: recognizing which session patterns carry evidence and which knowledge types to retain.",
-      "openalex_id": "W7170067627",
-      "openalex_type": "article",
-      "referenced_works_count": 21,
-      "categories": [
-        "recent"
-      ],
-      "source_api": "openalex",
-      "search_angles": [
-        "canon",
-        "recent"
-      ],
-      "record_id": "cr_d7252ad86fa65104be41ecf8"
-    },
-    {
       "title": "Recognition and Recall in Slow Movements: Separate Memory States?",
       "authors": [
         "J. A. Scott Kelso"
@@ -5523,6 +5523,33 @@
         "canon"
       ],
       "record_id": "cr_48dfc3bdc09c9862eca73377"
+    },
+    {
+      "title": "Clinical value of the Montreal Cognitive Assessment free recall condition alone versus cued recall and recognition conditions to detect true memory impairment",
+      "authors": [
+        "Liselotte De Wit",
+        "Felicia C. Goldstein",
+        "David W. Loring"
+      ],
+      "year": 2022,
+      "venue": "Applied Neuropsychology: Adult",
+      "doi": "10.1080/23279095.2022.2161050",
+      "citations": 4,
+      "abstract": "The Montreal Cognitive Assessment (MoCA) is widely used as a screener to characterize cognition. Although only the delayed free recall condition is required for administration, performance on the optional cued recall and multiple-choice recognition conditions may improve diagnostic accuracy over free recall alone. Data on 719 individuals with MCI and 601 controls were obtained from the Alzheimer's Disease Neuroimaging Initiative (ADNI) database. The Rey Auditory Verbal Learning Test (AVLT) delayed free recall condition was used as the gold standard of memory status. Participants with T-scores ≤30 (≤2 SDs below the mean) were classified as memory \"impaired.\" Binary logistic regressions assessed if combined MoCA cued recall/recognition predicted impaired delayed recall on the AVLT beyond the contribution of MoCA free recall. Results showed that MoCA free recall predicted AVLT delayed recall, and that the addition of combined MoCA cued recall/recognition improved the ability to detect impaired AVLT recall, with a better overall model fit. The combined MoCA cued recall/recognition score also had higher specificity and likelihood ratios in detecting memory impairment than MoCA free recall, while higher sensitivity values were present for free recall. Thus, the additional administration of the MoCA cued recall and recognition is recommended.",
+      "openalex_id": "W4313312338",
+      "openalex_type": "article",
+      "referenced_works_count": 25,
+      "categories": [
+        "recent"
+      ],
+      "source_api": "openalex",
+      "search_angles": [
+        "canon",
+        "recent",
+        "critique",
+        "boundary"
+      ],
+      "record_id": "cr_46d37832418cfb55e17a5b31"
     },
     {
       "title": "Designing Tactile Cues: Factors Affecting Perceived Salience and Recognition",
@@ -5862,33 +5889,6 @@
         "replication"
       ],
       "record_id": "cr_8f013dd5a65424c63823dcb1"
-    },
-    {
-      "title": "Clinical value of the Montreal Cognitive Assessment free recall condition alone versus cued recall and recognition conditions to detect true memory impairment",
-      "authors": [
-        "Liselotte De Wit",
-        "Felicia C. Goldstein",
-        "David W. Loring"
-      ],
-      "year": 2022,
-      "venue": "Applied Neuropsychology Adult",
-      "doi": "10.1080/23279095.2022.2161050",
-      "citations": 3,
-      "abstract": "The Montreal Cognitive Assessment (MoCA) is widely used as a screener to characterize cognition. Although only the delayed free recall condition is required for administration, performance on the optional cued recall and multiple-choice recognition conditions may improve diagnostic accuracy over free recall alone. Data on 719 individuals with MCI and 601 controls were obtained from the Alzheimer’s Disease Neuroimaging Initiative (ADNI) database. The Rey Auditory Verbal Learning Test (AVLT) delayed free recall condition was used as the gold standard of memory status. Participants with T-scores ≤30 (≤2 SDs below the mean) were classified as memory “impaired.” Binary logistic regressions assessed if combined MoCA cued recall/recognition predicted impaired delayed recall on the AVLT beyond the contribution of MoCA free recall. Results showed that MoCA free recall predicted AVLT delayed recall, and that the addition of combined MoCA cued recall/recognition improved the ability to detect impaired AVLT recall, with a better overall model fit. The combined MoCA cued recall/recognition score also had higher specificity and likelihood ratios in detecting memory impairment than MoCA free recall, while higher sensitivity values were present for free recall. Thus, the additional administration of the MoCA cued recall and recognition is recommended.",
-      "openalex_id": "W4313312338",
-      "openalex_type": "article",
-      "referenced_works_count": 27,
-      "categories": [
-        "recent"
-      ],
-      "source_api": "openalex",
-      "search_angles": [
-        "canon",
-        "recent",
-        "critique",
-        "boundary"
-      ],
-      "record_id": "cr_46d37832418cfb55e17a5b31"
     },
     {
       "title": "Multi-Trial Episodic Recall and Recognition of Emotion-Laden Words in First Versus Second Language",
@@ -8395,6 +8395,36 @@
       "record_id": "cr_c50f6a4cd8ff00e1dc619db2"
     },
     {
+      "title": "Dissociating PET‐determined Amyloid Positive vs. Negative Memory Clinic Patients With Linus Digital Assessment of Cognition (DAC)",
+      "authors": [
+        "Mitchel A. Kling",
+        "Kallie M. Sweetman",
+        "Jacquelyn D. Nguyen",
+        "Amanda Bernardini",
+        "Alvaro Pascual-Leone",
+        "Rodney Allen Swenson",
+        "Christopher G. Janson",
+        "David J. Libon"
+      ],
+      "year": 2026,
+      "venue": "Alzheimer's & Dementia",
+      "doi": "10.1002/alz71967_007355",
+      "citations": 0,
+      "abstract": "Background PET scans are frequently used to determine amyloid status. The current research sought to characterize patterns of neuropsychological impairment among memory clinic patients determined to be amyloid positive versus amyloid negative by PET. Methods 79 patients from the New Jersey Institute for Successful Aging underwent neuropsychological assessment using the Linus Digital Assessment of Cognition (DAC), a brief, 7‐minute digitally administered/scored, protocol measuring verbal episodic memory (6‐word Philadelphia repeatable Verbal Learning Test [PrVLT], executive abilities (Backward Digit Span Test [BDST], and language (‘animal’ fluency test). Blood‐based dementia‐related biomarkers were obtained with a commercial ATN panel (Aβ42/Aβ40 ratio, p ‐tau181, NfL) 18 F‐florbetaben (Neuraceq ®) PET scans were used to determine amyloid status. Results 62 patients (78%) were amyloid positive, and 17 (22%) were amyloid negative. Groups (female = 63.2%) were equated for age/education (age = 75.91+4.89; education = 15.00+2.66; Table 1). On the P(r)VLT, the PET amyloid positive group scored lower on immediate free recall, delayed free recall, and recognition tests conditions (p < 0.032). The PET amyloid positive group also presented with a lower delayed free recall/immediate free recall savings index (p < 0.001), produced fewer free recall cluster responses (p < 0.039), and endorsed more semantic recognition foils (p < 0.001). Groups did not differ on the BDST indices assessing auditory span and verbal working memory. Regarding language, groups did not differ for output on the ‘animal’ fluency test. However, on this test the amyloid negative group were more likely to use semantic strategies (‘animal’ Association Index) to aid test performance (p < 0.023). When a stepwise nominal regression analysis using blood‐based ATN markers (Aβ42/Aβ40 ratio, p ‐tau181, NfL), was conducted to classify patients, only p ‐tau181 entered the final model (Wald = 4.58, p < 0.032). Conclusion The amyloid PET positive group presented with a mixed neuropsychological profile involving amnesia, degraded semantic functioning, and impaired executive abilities. The amyloid PET negative group was characterized primarily by executive dysfunction with better semantic abilities. The data reported above show how a brief digital neuropsychological protocol can effectively characterize neurocognitive strengths and weaknesses in a pathophysiologically‐relevant manner. The imaging and blood‐based biomarker results suggest that multiple neuropathologic substrates could underlie the neuropsychological problems in the PET amyloid positive group.",
+      "openalex_id": "W7252697819",
+      "openalex_type": "article",
+      "referenced_works_count": 0,
+      "categories": [
+        "dissent",
+        "recent"
+      ],
+      "source_api": "openalex",
+      "search_angles": [
+        "canon"
+      ],
+      "record_id": "cr_19251b2ef440a772321022bc"
+    },
+    {
       "title": "Dose-Dependent Cognitive Decline Across Hearing Loss Severity: Comparative Analysis of Screening Instruments in Older Adults",
       "authors": [
         "vishaldeep kaur*1, Dharam Vir1, Jaimanti Bakshi1, Shailendra Singh2, Krishan Kumar3, Sahil Mehta4, Satbir singh1"
@@ -9414,6 +9444,42 @@
       "record_id": "cr_b58cc93a5538a33dc4177b1c"
     },
     {
+      "title": "Overt vs. Non‐overt Units from Digital Cognitive Tests. 1 ‐ Relations Between Paper and Pencil Test: The i3C Childhood CV Consortium",
+      "authors": [
+        "Ileana De Anda‐Duran",
+        "Marta Russell",
+        "Yizhuo Liu",
+        "Bilen Mekonnen",
+        "Grecia García Flores",
+        "Jordan Sill",
+        "Kallie Sweetman",
+        "Achala S. Vagal",
+        "Elaine M. Urbina",
+        "Ganesh R. Baliga",
+        "Owen Thomas Carmichael",
+        "Sarah E. Henson",
+        "Jessica Graus Woo",
+        "Lydia Bazzano",
+        "David J. Libon"
+      ],
+      "year": 2026,
+      "venue": "Alzheimer's & Dementia",
+      "doi": "10.1002/alz71970_006139",
+      "citations": 0,
+      "abstract": "Background When digital neuropsychological tests yield output using a stylus, the amount of time needed to produce pen strokes and the latency between pen strokes can be separated. This study compares overt versus non‐overt latencies and assesses relations with paper/pencil (PP) neuropsychological tests. Methods 244 participants from the International Childhood Cardiovascular Cohort Consortium (i3C; age = 54.28+7.98; 62%=female; 64%=White). A protocol of PP tests was administered. Each PP test score was z‐scored using the grand mean of the full sample. Z‐scores were averaged within cognitive domains to derive index scores: executive index (letter fluency, digits backward), language index (Boston Naming, animal fluency), and memory index (Logical Memory delayed free recall and recognition). Digital assessment included the Rowan Cancellation Test and the Linus Digital Clock Drawing Test (dCDT), including free‐response command (dCDT‐command) and copying (dCDT‐copy) conditions. From each test, two digital outcome variables were analyzed, measuring overt‐’ink‐time’, the average time producing pen strokes, versus non‐overt ‘think time’, the average time between pen strokes. Linear regression analyses were conducted with digital outcomes as dependent variables, PP cognitive indices as independent variables, and demographic factors entered as covariates. Results On the Cancellation Test, slower ‘think‐time’ was associated with reduced PP language performance (beta= −0.366, p < 0.001). Slower ‘ink‐time’ was associated with reduced PP memory performance (beta= −0.225, p < 0.001). On the dTrB test ‘think‐time’, i.e., greater time spent inside target circles, was associated with reduced PP memory and language performance (beta= −0.223, p < 0.003; beta= −0.225, p < 0.006). ‘Ink‐time’, i.e., dTrB stroke velocity, was not significant. For dCDT‐command, slower ‘think’‐time, was associated with reduced language performance (beta= −0.244, p < 0.002). ‘ Ink‐time’, was not significant. For dCDT‐copy, neither the analysis of ‘think‐time’ nor ‘ink‐time’ was significant (Table 1). Conclusion The association between digital time‐based outcomes and paper/pencil test performance suggests that these measures reflect the efficiency with which neurocognitive resources are recruited during task performance. Although executive function is required to complete digital tests, paper/pencil executive indices were not strong predictors of digital performance, indicating that digital time‐based measures capture cognitive processes partially independent of traditional assessments and may help flag early vascular and dementia‐related illness",
+      "openalex_id": "W7252990549",
+      "openalex_type": "article",
+      "referenced_works_count": 0,
+      "categories": [
+        "recent"
+      ],
+      "source_api": "openalex",
+      "search_angles": [
+        "canon"
+      ],
+      "record_id": "cr_d5e0c06985a9bd2b5abcbfa9"
+    },
+    {
       "title": "Patterns of attentional and recognition-memory processing of emotional information among Chinese middle school students with different exercise volumes",
       "authors": [
         "Kaiyu Chen",
@@ -9619,6 +9685,29 @@
         "canon"
       ],
       "record_id": "cr_17edbe217e4e30e6979b818e"
+    },
+    {
+      "title": "Retrieval practice and prose recall at 5 minutes, 24 hours, and 7 days",
+      "authors": [
+        "Defne göktalay"
+      ],
+      "year": 2026,
+      "venue": "Open Science Framework",
+      "doi": "10.17605/osf.io/v8eqr",
+      "citations": 0,
+      "abstract": "A practice test requires students to use their memory to recall material. It can even change what they remember later. The testing effect is the benefit on a later test for material learners retrieved compared to material they restudied. The meta-analysis of Rowland (2014) showed that initial recall tests were more likely to produce larger retention benefits than initial recognition tests. This pattern is consistent with a role for effortful retrieval, and makes free recall an appropriate test of whether retrieving ideas from a text strengthens later access to those ideas. Roediger and Karpicke (2006) examined this effect with short expository passages. In Experiment 1, participants read two passages, restudied one passage, and completed a free-recall practice test (without feedback) on the other passage. Better final recall was achieved after 5 minutes with restudy. Retrieval practice improved recall after 2 days and 1 week. After 1 week, people remembered 56% of the ideas from the passage they had practiced retrieving and 42% of the ideas from the passage they had restudied. Both learning activities took the same amount of time. Thus, this comparison is directly relevant to a learner deciding how to distribute a fixed review period. The original experiment does not state whether the benefit of one whole-passage practice test is already present the next day. Chan et al. (2006) found benefits for related prose facts the next day after selective testing with short-answer questions. The result makes a benefit at 24 hours plausible, but use of fact-specific cues and scoring of related material leaves open the question of whether the same timing holds for title-prompted free recall of an entire passage. In the same experiment, it can be shown whether the relative value of retrieval practice has changed by the next day, by direct comparison with an immediate test. The present study will replicate the paired learning-method comparison at 5 minutes and 7 days and will add a randomized 24-hour group. Undergraduate subjects will read two new expository passages, retrieve one from memory without feedback, and restudy the other for the same length of time. Participants will then take a final test on each passage at their assigned delay. The study is to test if the week-long benefit that was published generalizes to new texts, and if there is any reason for a student to choose self-testing over rereading in preparation for an assessment the next day. A change between the periods studied is estimated by a comparison of the timing. References: Chan, J. C. K., McDermott, K. B., & Roediger, H. L., III. (2006). Retrieval-induced facilitation: Initially nontested material can benefit from prior testing of related material. Journal of Experimental Psychology: General, 135(4), 553–571. https://doi.org/10.1037/0096-3445.135.4.553 Roediger, H. L., III, & Karpicke, J. D. (2006). Test-enhanced learning: Taking memory tests improves long-term retention. Psychological Science, 17(3), 249–255. https://doi.org/10.1111/j.1467-9280.2006.01693.x Rowland, C. A. (2014). The effect of testing versus restudy on retention: A meta-analytic review of the testing effect. Psychological Bulletin, 140(6), 1432–1463. https://doi.org/10.1037/a0037559",
+      "openalex_id": "W7252586316",
+      "openalex_type": "study-registration",
+      "referenced_works_count": 0,
+      "categories": [
+        "replication",
+        "recent"
+      ],
+      "source_api": "openalex",
+      "search_angles": [
+        "canon"
+      ],
+      "record_id": "cr_5c76ab56d41c7d88330b914a"
     },
     {
       "title": "Retrieval-Enhanced Suggestibility in Forensic Contexts: A meta-analysis of practice effects on eyewitness memory contamination",
