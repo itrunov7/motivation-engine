@@ -6,28 +6,50 @@
   ],
   "connector_version": "3.0.0",
   "last_run": {
-    "timestamp": "2026-12-21T23:33:38.475Z",
+    "timestamp": "2026-12-21T23:36:06.405Z",
     "status": "partial",
     "params": {
       "mechanism": "RR-25",
       "terms": ""
     },
     "records_fetched": 392,
-    "files_written": 0,
-    "duration_s": 37.09,
-    "error": "upstream API quota requires a later continuation; logical run RR-25-mxxwvad0 checkpointed at query 29/1090",
+    "files_written": 1,
+    "duration_s": 10.32,
+    "error": "forward-citation openalex canon \"Modeling hippocampal and neocortical contributions to recognition memory: A complementary-learning-systems approach.\": api.openalex.org upstream cooldown is 6525s; checkpoint and resume later",
     "warnings": {
-      "resume_required": true
+      "low_novelty": true
     },
     "cost": {
-      "api_calls": 38,
-      "duration_s": 37.09,
+      "api_calls": 11,
+      "duration_s": 10.32,
       "tokens_in": null,
       "tokens_out": null,
       "estimated_usd": 0
     }
   },
   "run_history": [
+    {
+      "timestamp": "2026-12-21T23:36:06.405Z",
+      "status": "partial",
+      "params": {
+        "mechanism": "RR-25",
+        "terms": ""
+      },
+      "records_fetched": 392,
+      "files_written": 1,
+      "duration_s": 10.32,
+      "error": "forward-citation openalex canon \"Modeling hippocampal and neocortical contributions to recognition memory: A complementary-learning-systems approach.\": api.openalex.org upstream cooldown is 6525s; checkpoint and resume later",
+      "warnings": {
+        "low_novelty": true
+      },
+      "cost": {
+        "api_calls": 11,
+        "duration_s": 10.32,
+        "tokens_in": null,
+        "tokens_out": null,
+        "estimated_usd": 0
+      }
+    },
     {
       "timestamp": "2026-12-21T23:33:38.475Z",
       "status": "partial",
@@ -427,27 +449,6 @@
         "tokens_out": null,
         "estimated_usd": 0
       }
-    },
-    {
-      "timestamp": "2026-12-21T22:44:49.377Z",
-      "status": "success",
-      "params": {
-        "mechanism": "RR-25",
-        "terms": ""
-      },
-      "records_fetched": 392,
-      "files_written": 1,
-      "duration_s": 47.24,
-      "warnings": {
-        "low_novelty": true
-      },
-      "cost": {
-        "api_calls": 48,
-        "duration_s": 47.24,
-        "tokens_in": null,
-        "tokens_out": null,
-        "estimated_usd": 0
-      }
     }
   ],
   "data_files": [
@@ -718,7 +719,7 @@
     {
       "path": "RR-25.json",
       "records": 392,
-      "bytes": 1856347,
+      "bytes": 1856798,
       "categories": {
         "foundational": 13,
         "meta-analysis": 14,
