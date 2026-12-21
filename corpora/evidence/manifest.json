@@ -6,7 +6,7 @@
   ],
   "connector_version": "3.0.0",
   "last_run": {
-    "timestamp": "2026-12-21T06:25:27.335Z",
+    "timestamp": "2026-12-21T06:27:59.138Z",
     "status": "success",
     "params": {
       "mechanism": "RR-25",
@@ -14,19 +14,40 @@
     },
     "records_fetched": 392,
     "files_written": 1,
-    "duration_s": 47.33,
+    "duration_s": 47.41,
     "warnings": {
       "low_novelty": true
     },
     "cost": {
       "api_calls": 48,
-      "duration_s": 47.33,
+      "duration_s": 47.41,
       "tokens_in": null,
       "tokens_out": null,
       "estimated_usd": 0
     }
   },
   "run_history": [
+    {
+      "timestamp": "2026-12-21T06:27:59.138Z",
+      "status": "success",
+      "params": {
+        "mechanism": "RR-25",
+        "terms": ""
+      },
+      "records_fetched": 392,
+      "files_written": 1,
+      "duration_s": 47.41,
+      "warnings": {
+        "low_novelty": true
+      },
+      "cost": {
+        "api_calls": 48,
+        "duration_s": 47.41,
+        "tokens_in": null,
+        "tokens_out": null,
+        "estimated_usd": 0
+      }
+    },
     {
       "timestamp": "2026-12-21T06:25:27.335Z",
       "status": "success",
@@ -422,28 +443,6 @@
       "cost": {
         "api_calls": 51,
         "duration_s": 50.79,
-        "tokens_in": null,
-        "tokens_out": null,
-        "estimated_usd": 0
-      }
-    },
-    {
-      "timestamp": "2026-12-21T05:34:01.567Z",
-      "status": "partial",
-      "params": {
-        "mechanism": "RR-25",
-        "terms": ""
-      },
-      "records_fetched": 392,
-      "files_written": 0,
-      "duration_s": 0.1,
-      "error": "upstream API quota requires a later continuation; logical run RR-25-mxwuaw6g checkpointed at query 1/1050",
-      "warnings": {
-        "resume_required": true
-      },
-      "cost": {
-        "api_calls": 1,
-        "duration_s": 0.1,
         "tokens_in": null,
         "tokens_out": null,
         "estimated_usd": 0
