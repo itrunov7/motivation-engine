@@ -6,7 +6,7 @@
   ],
   "connector_version": "3.0.0",
   "last_run": {
-    "timestamp": "2026-12-28T08:19:15.638Z",
+    "timestamp": "2026-12-28T08:22:05.045Z",
     "status": "success",
     "params": {
       "mechanism": "RR-25",
@@ -14,19 +14,40 @@
     },
     "records_fetched": 399,
     "files_written": 1,
-    "duration_s": 48.37,
+    "duration_s": 48.5,
     "warnings": {
       "low_novelty": true
     },
     "cost": {
       "api_calls": 49,
-      "duration_s": 48.37,
+      "duration_s": 48.5,
       "tokens_in": null,
       "tokens_out": null,
       "estimated_usd": 0
     }
   },
   "run_history": [
+    {
+      "timestamp": "2026-12-28T08:22:05.045Z",
+      "status": "success",
+      "params": {
+        "mechanism": "RR-25",
+        "terms": ""
+      },
+      "records_fetched": 399,
+      "files_written": 1,
+      "duration_s": 48.5,
+      "warnings": {
+        "low_novelty": true
+      },
+      "cost": {
+        "api_calls": 49,
+        "duration_s": 48.5,
+        "tokens_in": null,
+        "tokens_out": null,
+        "estimated_usd": 0
+      }
+    },
     {
       "timestamp": "2026-12-28T08:19:15.638Z",
       "status": "success",
@@ -427,27 +448,6 @@
       "cost": {
         "api_calls": 49,
         "duration_s": 48.77,
-        "tokens_in": null,
-        "tokens_out": null,
-        "estimated_usd": 0
-      }
-    },
-    {
-      "timestamp": "2026-12-28T07:17:07.397Z",
-      "status": "success",
-      "params": {
-        "mechanism": "RR-25",
-        "terms": ""
-      },
-      "records_fetched": 395,
-      "files_written": 1,
-      "duration_s": 72.56,
-      "warnings": {
-        "low_novelty": true
-      },
-      "cost": {
-        "api_calls": 51,
-        "duration_s": 72.56,
         "tokens_in": null,
         "tokens_out": null,
         "estimated_usd": 0
