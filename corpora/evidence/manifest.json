@@ -6,28 +6,48 @@
   ],
   "connector_version": "3.0.0",
   "last_run": {
-    "timestamp": "2026-12-28T20:48:20.485Z",
-    "status": "partial",
+    "timestamp": "2026-12-28T20:54:43.519Z",
+    "status": "success",
     "params": {
       "mechanism": "RR-25",
       "terms": ""
     },
     "records_fetched": 399,
     "files_written": 1,
-    "duration_s": 261.11,
-    "error": "search openalex canon \"recognition versus recall memory\": Request failed after 3 attempts: HTTP 429 Too Many Requests for api.openalex.org/works",
+    "duration_s": 130.25,
     "warnings": {
       "low_novelty": true
     },
     "cost": {
-      "api_calls": 56,
-      "duration_s": 261.11,
+      "api_calls": 51,
+      "duration_s": 130.25,
       "tokens_in": null,
       "tokens_out": null,
       "estimated_usd": 0
     }
   },
   "run_history": [
+    {
+      "timestamp": "2026-12-28T20:54:43.519Z",
+      "status": "success",
+      "params": {
+        "mechanism": "RR-25",
+        "terms": ""
+      },
+      "records_fetched": 399,
+      "files_written": 1,
+      "duration_s": 130.25,
+      "warnings": {
+        "low_novelty": true
+      },
+      "cost": {
+        "api_calls": 51,
+        "duration_s": 130.25,
+        "tokens_in": null,
+        "tokens_out": null,
+        "estimated_usd": 0
+      }
+    },
     {
       "timestamp": "2026-12-28T20:48:20.485Z",
       "status": "partial",
@@ -431,27 +451,6 @@
         "tokens_out": null,
         "estimated_usd": 0
       }
-    },
-    {
-      "timestamp": "2026-12-28T19:57:22.801Z",
-      "status": "success",
-      "params": {
-        "mechanism": "RR-25",
-        "terms": ""
-      },
-      "records_fetched": 399,
-      "files_written": 1,
-      "duration_s": 48.23,
-      "warnings": {
-        "low_novelty": true
-      },
-      "cost": {
-        "api_calls": 49,
-        "duration_s": 48.23,
-        "tokens_in": null,
-        "tokens_out": null,
-        "estimated_usd": 0
-      }
     }
   ],
   "data_files": [
@@ -722,7 +721,7 @@
     {
       "path": "RR-25.json",
       "records": 399,
-      "bytes": 1885178,
+      "bytes": 1884671,
       "categories": {
         "foundational": 13,
         "meta-analysis": 14,
