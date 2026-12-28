@@ -1,6 +1,6 @@
 {
   "mechanism_id": "RR-25",
-  "fetched_at": "2026-12-28T07:59:39.352Z",
+  "fetched_at": "2026-12-28T08:12:25.963Z",
   "terms_source": "record",
   "terms": [
     "recognition versus recall memory",
@@ -18,12 +18,12 @@
       "bucket": "relevance",
       "kind": "search",
       "requested": 25,
-      "returned": 25,
-      "unique_returned": 25,
+      "returned": 0,
+      "unique_returned": 0,
       "records_added": 0,
       "novelty_rate": 0,
       "rolling_novelty_rate": null,
-      "upstream_total_results": 574
+      "upstream_total_results": null
     },
     {
       "query_id": "search:recency:openalex:canon:p1:recognition versus recall memory",
@@ -33,12 +33,12 @@
       "bucket": "recency",
       "kind": "search",
       "requested": 25,
-      "returned": 25,
-      "unique_returned": 25,
+      "returned": 0,
+      "unique_returned": 0,
       "records_added": 0,
       "novelty_rate": 0,
       "rolling_novelty_rate": null,
-      "upstream_total_results": 574
+      "upstream_total_results": null
     },
     {
       "query_id": "search:citation:openalex:canon:p1:recognition versus recall memory",
@@ -46,6 +46,36 @@
       "angle": "canon",
       "term": "recognition versus recall memory",
       "bucket": "citation",
+      "kind": "search",
+      "requested": 25,
+      "returned": 0,
+      "unique_returned": 0,
+      "records_added": 0,
+      "novelty_rate": 0,
+      "rolling_novelty_rate": null,
+      "upstream_total_results": null
+    },
+    {
+      "query_id": "search:relevance:semantic-scholar:recent:p1:recognition versus recall memory",
+      "api": "semantic-scholar",
+      "angle": "recent",
+      "term": "recognition versus recall memory",
+      "bucket": "relevance",
+      "kind": "search",
+      "requested": 25,
+      "returned": 25,
+      "unique_returned": 25,
+      "records_added": 0,
+      "novelty_rate": 0,
+      "rolling_novelty_rate": null,
+      "upstream_total_results": 15162
+    },
+    {
+      "query_id": "search:recency:openalex:recent:p1:recognition versus recall memory",
+      "api": "openalex",
+      "angle": "recent",
+      "term": "recognition versus recall memory",
+      "bucket": "recency",
       "kind": "search",
       "requested": 25,
       "returned": 25,
@@ -56,27 +86,12 @@
       "upstream_total_results": 574
     },
     {
-      "query_id": "graph:backward-reference:W2162062761",
+      "query_id": "search:citation:openalex:recent:p1:recognition versus recall memory",
       "api": "openalex",
-      "angle": "canon",
-      "term": "Effects of repeated collaborative retrieval on individual memory vary as a function of recall versus recognition tasks",
+      "angle": "recent",
+      "term": "recognition versus recall memory",
       "bucket": "citation",
-      "kind": "backward-reference",
-      "requested": 25,
-      "returned": 2,
-      "unique_returned": 2,
-      "records_added": 0,
-      "novelty_rate": 0,
-      "rolling_novelty_rate": null,
-      "upstream_total_results": null
-    },
-    {
-      "query_id": "graph:forward-citation:W2162062761",
-      "api": "openalex",
-      "angle": "canon",
-      "term": "Effects of repeated collaborative retrieval on individual memory vary as a function of recall versus recognition tasks",
-      "bucket": "recency",
-      "kind": "forward-citation",
+      "kind": "search",
       "requested": 25,
       "returned": 0,
       "unique_returned": 0,
@@ -86,40 +101,25 @@
       "upstream_total_results": null
     },
     {
-      "query_id": "graph:backward-reference:W2169424774",
+      "query_id": "search:relevance:openalex:application:p1:recognition versus recall memory applied intervention",
       "api": "openalex",
-      "angle": "canon",
-      "term": "Visual Memory in Unilateral Spatial Neglect: Immediate Recall versus Delayed Recognition",
-      "bucket": "citation",
-      "kind": "backward-reference",
+      "angle": "application",
+      "term": "recognition versus recall memory applied intervention",
+      "bucket": "relevance",
+      "kind": "search",
       "requested": 25,
-      "returned": 0,
-      "unique_returned": 0,
+      "returned": 15,
+      "unique_returned": 15,
       "records_added": 0,
       "novelty_rate": 0,
       "rolling_novelty_rate": null,
-      "upstream_total_results": null
+      "upstream_total_results": 15
     },
     {
-      "query_id": "graph:forward-citation:W2169424774",
+      "query_id": "graph:backward-reference:W7252586316",
       "api": "openalex",
-      "angle": "canon",
-      "term": "Visual Memory in Unilateral Spatial Neglect: Immediate Recall versus Delayed Recognition",
-      "bucket": "recency",
-      "kind": "forward-citation",
-      "requested": 25,
-      "returned": 0,
-      "unique_returned": 0,
-      "records_added": 0,
-      "novelty_rate": 0,
-      "rolling_novelty_rate": null,
-      "upstream_total_results": null
-    },
-    {
-      "query_id": "graph:backward-reference:W2068424080",
-      "api": "openalex",
-      "angle": "canon",
-      "term": "Children's Memory for Picture versus Word Responses in Paired Associates: Recall and Recognition Tests",
+      "angle": "recent",
+      "term": "Retrieval practice and prose recall at 5 minutes, 24 hours, and 7 days",
       "bucket": "citation",
       "kind": "backward-reference",
       "requested": 25,
@@ -131,25 +131,25 @@
       "upstream_total_results": null
     },
     {
-      "query_id": "graph:forward-citation:W2068424080",
+      "query_id": "graph:forward-citation:W7252586316",
       "api": "openalex",
-      "angle": "canon",
-      "term": "Children's Memory for Picture versus Word Responses in Paired Associates: Recall and Recognition Tests",
+      "angle": "recent",
+      "term": "Retrieval practice and prose recall at 5 minutes, 24 hours, and 7 days",
       "bucket": "recency",
       "kind": "forward-citation",
       "requested": 25,
-      "returned": 1,
-      "unique_returned": 1,
+      "returned": 0,
+      "unique_returned": 0,
       "records_added": 0,
       "novelty_rate": 0,
       "rolling_novelty_rate": null,
       "upstream_total_results": null
     },
     {
-      "query_id": "graph:backward-reference:W4380893782",
+      "query_id": "graph:backward-reference:W7238075441",
       "api": "openalex",
-      "angle": "canon",
-      "term": "Free recall versus combined cued recall and recognition to detect true memory impairment on the Montreal Cognitive Assessment",
+      "angle": "recent",
+      "term": "Non-Random Memory Recall, Selective Interpersonal Attraction, Reciprocal Devotee Synchronization, and Social-Media Visibility Governed by Hormonal Release Algorithms (V9)",
       "bucket": "citation",
       "kind": "backward-reference",
       "requested": 25,
@@ -157,14 +157,14 @@
       "unique_returned": 0,
       "records_added": 0,
       "novelty_rate": 0,
-      "rolling_novelty_rate": 0,
+      "rolling_novelty_rate": null,
       "upstream_total_results": null
     },
     {
-      "query_id": "graph:forward-citation:W4380893782",
+      "query_id": "graph:forward-citation:W7238075441",
       "api": "openalex",
-      "angle": "canon",
-      "term": "Free recall versus combined cued recall and recognition to detect true memory impairment on the Montreal Cognitive Assessment",
+      "angle": "recent",
+      "term": "Non-Random Memory Recall, Selective Interpersonal Attraction, Reciprocal Devotee Synchronization, and Social-Media Visibility Governed by Hormonal Release Algorithms (V9)",
       "bucket": "recency",
       "kind": "forward-citation",
       "requested": 25,
@@ -172,14 +172,14 @@
       "unique_returned": 0,
       "records_added": 0,
       "novelty_rate": 0,
-      "rolling_novelty_rate": 0,
+      "rolling_novelty_rate": null,
       "upstream_total_results": null
     },
     {
-      "query_id": "graph:backward-reference:W3107744300",
+      "query_id": "graph:backward-reference:W7223168660",
       "api": "openalex",
-      "angle": "canon",
-      "term": "Enhanced memory for sentences read aloud conversationally versus clearly: Evidence from sentence recognition memory and recall",
+      "angle": "recent",
+      "term": "Patterns of attentional and recognition-memory processing of emotional information among Chinese middle school students with different exercise volumes",
       "bucket": "citation",
       "kind": "backward-reference",
       "requested": 25,
@@ -187,14 +187,14 @@
       "unique_returned": 0,
       "records_added": 0,
       "novelty_rate": 0,
-      "rolling_novelty_rate": 0,
+      "rolling_novelty_rate": null,
       "upstream_total_results": null
     },
     {
-      "query_id": "graph:forward-citation:W3107744300",
+      "query_id": "graph:forward-citation:W7223168660",
       "api": "openalex",
-      "angle": "canon",
-      "term": "Enhanced memory for sentences read aloud conversationally versus clearly: Evidence from sentence recognition memory and recall",
+      "angle": "recent",
+      "term": "Patterns of attentional and recognition-memory processing of emotional information among Chinese middle school students with different exercise volumes",
       "bucket": "recency",
       "kind": "forward-citation",
       "requested": 25,
@@ -202,104 +202,14 @@
       "unique_returned": 0,
       "records_added": 0,
       "novelty_rate": 0,
-      "rolling_novelty_rate": 0,
+      "rolling_novelty_rate": null,
       "upstream_total_results": null
     },
     {
-      "query_id": "graph:backward-reference:W3119756513",
+      "query_id": "graph:backward-reference:W7214710613",
       "api": "openalex",
-      "angle": "canon",
-      "term": "A Comparative Analysis of Psychometric Properties of Memory Tasks and Their Relationships with Higher-Order Thinking Skills: Recognition Versus Recall",
-      "bucket": "citation",
-      "kind": "backward-reference",
-      "requested": 25,
-      "returned": 1,
-      "unique_returned": 1,
-      "records_added": 0,
-      "novelty_rate": 0,
-      "rolling_novelty_rate": 0,
-      "upstream_total_results": null
-    },
-    {
-      "query_id": "graph:forward-citation:W3119756513",
-      "api": "openalex",
-      "angle": "canon",
-      "term": "A Comparative Analysis of Psychometric Properties of Memory Tasks and Their Relationships with Higher-Order Thinking Skills: Recognition Versus Recall",
-      "bucket": "recency",
-      "kind": "forward-citation",
-      "requested": 25,
-      "returned": 0,
-      "unique_returned": 0,
-      "records_added": 0,
-      "novelty_rate": 0,
-      "rolling_novelty_rate": 0,
-      "upstream_total_results": null
-    },
-    {
-      "query_id": "graph:backward-reference:W4313312338",
-      "api": "openalex",
-      "angle": "canon",
-      "term": "Clinical value of the Montreal Cognitive Assessment free recall condition alone versus cued recall and recognition conditions to detect true memory impairment",
-      "bucket": "citation",
-      "kind": "backward-reference",
-      "requested": 25,
-      "returned": 4,
-      "unique_returned": 4,
-      "records_added": 0,
-      "novelty_rate": 0,
-      "rolling_novelty_rate": 0,
-      "upstream_total_results": null
-    },
-    {
-      "query_id": "graph:forward-citation:W4313312338",
-      "api": "openalex",
-      "angle": "canon",
-      "term": "Clinical value of the Montreal Cognitive Assessment free recall condition alone versus cued recall and recognition conditions to detect true memory impairment",
-      "bucket": "recency",
-      "kind": "forward-citation",
-      "requested": 25,
-      "returned": 0,
-      "unique_returned": 0,
-      "records_added": 0,
-      "novelty_rate": 0,
-      "rolling_novelty_rate": 0,
-      "upstream_total_results": null
-    },
-    {
-      "query_id": "graph:backward-reference:W176103531",
-      "api": "openalex",
-      "angle": "canon",
-      "term": "Recognition versus Recall",
-      "bucket": "citation",
-      "kind": "backward-reference",
-      "requested": 25,
-      "returned": 0,
-      "unique_returned": 0,
-      "records_added": 0,
-      "novelty_rate": 0,
-      "rolling_novelty_rate": 0,
-      "upstream_total_results": null
-    },
-    {
-      "query_id": "graph:forward-citation:W176103531",
-      "api": "openalex",
-      "angle": "canon",
-      "term": "Recognition versus Recall",
-      "bucket": "recency",
-      "kind": "forward-citation",
-      "requested": 25,
-      "returned": 1,
-      "unique_returned": 1,
-      "records_added": 0,
-      "novelty_rate": 0,
-      "rolling_novelty_rate": 0,
-      "upstream_total_results": null
-    },
-    {
-      "query_id": "graph:backward-reference:W2028280316",
-      "api": "openalex",
-      "angle": "canon",
-      "term": "Recall and recognition of brand names: A comparison of word and nonword name types",
+      "angle": "recent",
+      "term": "Misinformation resistance in memory reports of one instance of a repeated event: Post-warnings reduce misinformation endorsement in recognition",
       "bucket": "citation",
       "kind": "backward-reference",
       "requested": 25,
@@ -311,27 +221,12 @@
       "upstream_total_results": null
     },
     {
-      "query_id": "graph:forward-citation:W2028280316",
+      "query_id": "graph:forward-citation:W7214710613",
       "api": "openalex",
-      "angle": "canon",
-      "term": "Recall and recognition of brand names: A comparison of word and nonword name types",
+      "angle": "recent",
+      "term": "Misinformation resistance in memory reports of one instance of a repeated event: Post-warnings reduce misinformation endorsement in recognition",
       "bucket": "recency",
       "kind": "forward-citation",
-      "requested": 25,
-      "returned": 1,
-      "unique_returned": 1,
-      "records_added": 0,
-      "novelty_rate": 0,
-      "rolling_novelty_rate": 0,
-      "upstream_total_results": null
-    },
-    {
-      "query_id": "graph:backward-reference:W2100377190",
-      "api": "openalex",
-      "angle": "canon",
-      "term": "Modeling hippocampal and neocortical contributions to recognition memory: A complementary-learning-systems approach.",
-      "bucket": "citation",
-      "kind": "backward-reference",
       "requested": 25,
       "returned": 0,
       "unique_returned": 0,
@@ -341,72 +236,12 @@
       "upstream_total_results": null
     },
     {
-      "query_id": "graph:forward-citation:W2100377190",
+      "query_id": "graph:backward-reference:W7204470447",
       "api": "openalex",
-      "angle": "canon",
-      "term": "Modeling hippocampal and neocortical contributions to recognition memory: A complementary-learning-systems approach.",
-      "bucket": "recency",
-      "kind": "forward-citation",
-      "requested": 25,
-      "returned": 2,
-      "unique_returned": 2,
-      "records_added": 0,
-      "novelty_rate": 0,
-      "rolling_novelty_rate": 0,
-      "upstream_total_results": null
-    },
-    {
-      "query_id": "graph:backward-reference:W1980554723",
-      "api": "openalex",
-      "angle": "canon",
-      "term": "BRIEF REPORT Bilinguals' recall and recognition of emotion words",
+      "angle": "recent",
+      "term": "Retrieval-Enhanced Suggestibility in Forensic Contexts: A meta-analysis of practice effects on eyewitness memory contamination",
       "bucket": "citation",
       "kind": "backward-reference",
-      "requested": 25,
-      "returned": 1,
-      "unique_returned": 1,
-      "records_added": 0,
-      "novelty_rate": 0,
-      "rolling_novelty_rate": 0,
-      "upstream_total_results": null
-    },
-    {
-      "query_id": "graph:forward-citation:W1980554723",
-      "api": "openalex",
-      "angle": "canon",
-      "term": "BRIEF REPORT Bilinguals' recall and recognition of emotion words",
-      "bucket": "recency",
-      "kind": "forward-citation",
-      "requested": 25,
-      "returned": 1,
-      "unique_returned": 1,
-      "records_added": 0,
-      "novelty_rate": 0,
-      "rolling_novelty_rate": 0,
-      "upstream_total_results": null
-    },
-    {
-      "query_id": "graph:backward-reference:W2015026115",
-      "api": "openalex",
-      "angle": "canon",
-      "term": "Mixed- versus strong right-handedness is associated with biases towards \"remember\" versus \"know\" judgements in recognition memory: Role of interhemispheric interaction",
-      "bucket": "citation",
-      "kind": "backward-reference",
-      "requested": 25,
-      "returned": 0,
-      "unique_returned": 0,
-      "records_added": 0,
-      "novelty_rate": 0,
-      "rolling_novelty_rate": 0,
-      "upstream_total_results": null
-    },
-    {
-      "query_id": "graph:forward-citation:W2015026115",
-      "api": "openalex",
-      "angle": "canon",
-      "term": "Mixed- versus strong right-handedness is associated with biases towards \"remember\" versus \"know\" judgements in recognition memory: Role of interhemispheric interaction",
-      "bucket": "recency",
-      "kind": "forward-citation",
       "requested": 25,
       "returned": 3,
       "unique_returned": 3,
@@ -416,25 +251,10 @@
       "upstream_total_results": null
     },
     {
-      "query_id": "graph:backward-reference:W2565060173",
+      "query_id": "graph:forward-citation:W7204470447",
       "api": "openalex",
-      "angle": "canon",
-      "term": "Advertising Recognition and Recall by Age--Including Teens",
-      "bucket": "citation",
-      "kind": "backward-reference",
-      "requested": 25,
-      "returned": 0,
-      "unique_returned": 0,
-      "records_added": 0,
-      "novelty_rate": 0,
-      "rolling_novelty_rate": 0,
-      "upstream_total_results": null
-    },
-    {
-      "query_id": "graph:forward-citation:W2565060173",
-      "api": "openalex",
-      "angle": "canon",
-      "term": "Advertising Recognition and Recall by Age--Including Teens",
+      "angle": "recent",
+      "term": "Retrieval-Enhanced Suggestibility in Forensic Contexts: A meta-analysis of practice effects on eyewitness memory contamination",
       "bucket": "recency",
       "kind": "forward-citation",
       "requested": 25,
@@ -446,10 +266,10 @@
       "upstream_total_results": null
     },
     {
-      "query_id": "graph:backward-reference:W4387440511",
+      "query_id": "graph:backward-reference:W7169851714",
       "api": "openalex",
-      "angle": "canon",
-      "term": "B - 75 Recall Versus Recognition? A Systematic Review and Meta-Analysis of Recall Versus Recognition Testing to Differentiate Diagnostic Groups",
+      "angle": "recent",
+      "term": "Memory performance, hippocampal volumes and memory fMRI in frontal versus temporal lobe epilepsy",
       "bucket": "citation",
       "kind": "backward-reference",
       "requested": 25,
@@ -458,6 +278,261 @@
       "records_added": 0,
       "novelty_rate": 0,
       "rolling_novelty_rate": 0,
+      "upstream_total_results": null
+    },
+    {
+      "query_id": "graph:forward-citation:W7169851714",
+      "api": "openalex",
+      "angle": "recent",
+      "term": "Memory performance, hippocampal volumes and memory fMRI in frontal versus temporal lobe epilepsy",
+      "bucket": "recency",
+      "kind": "forward-citation",
+      "requested": 25,
+      "returned": 0,
+      "unique_returned": 0,
+      "records_added": 0,
+      "novelty_rate": 0,
+      "rolling_novelty_rate": 0,
+      "upstream_total_results": null
+    },
+    {
+      "query_id": "graph:backward-reference:W7167808384",
+      "api": "openalex",
+      "angle": "recent",
+      "term": "Examination of Retention and Recall of Polytheistic Versus Monotheistic Religious Concepts",
+      "bucket": "citation",
+      "kind": "backward-reference",
+      "requested": 25,
+      "returned": 1,
+      "unique_returned": 1,
+      "records_added": 0,
+      "novelty_rate": 0,
+      "rolling_novelty_rate": 0,
+      "upstream_total_results": null
+    },
+    {
+      "query_id": "graph:forward-citation:W7167808384",
+      "api": "openalex",
+      "angle": "recent",
+      "term": "Examination of Retention and Recall of Polytheistic Versus Monotheistic Religious Concepts",
+      "bucket": "recency",
+      "kind": "forward-citation",
+      "requested": 25,
+      "returned": 0,
+      "unique_returned": 0,
+      "records_added": 0,
+      "novelty_rate": 0,
+      "rolling_novelty_rate": 0,
+      "upstream_total_results": null
+    },
+    {
+      "query_id": "search:recency:openalex:application:p1:recognition versus recall memory applied intervention",
+      "api": "openalex",
+      "angle": "application",
+      "term": "recognition versus recall memory applied intervention",
+      "bucket": "recency",
+      "kind": "search",
+      "requested": 25,
+      "returned": 0,
+      "unique_returned": 0,
+      "records_added": 0,
+      "novelty_rate": 0,
+      "rolling_novelty_rate": null,
+      "upstream_total_results": null
+    },
+    {
+      "query_id": "search:citation:openalex:application:p1:recognition versus recall memory applied intervention",
+      "api": "openalex",
+      "angle": "application",
+      "term": "recognition versus recall memory applied intervention",
+      "bucket": "citation",
+      "kind": "search",
+      "requested": 25,
+      "returned": 15,
+      "unique_returned": 15,
+      "records_added": 0,
+      "novelty_rate": 0,
+      "rolling_novelty_rate": 0,
+      "upstream_total_results": 15
+    },
+    {
+      "query_id": "search:relevance:semantic-scholar:critique:p1:recognition versus recall memory critique criticism",
+      "api": "semantic-scholar",
+      "angle": "critique",
+      "term": "recognition versus recall memory critique criticism",
+      "bucket": "relevance",
+      "kind": "search",
+      "requested": 25,
+      "returned": 25,
+      "unique_returned": 25,
+      "records_added": 0,
+      "novelty_rate": 0,
+      "rolling_novelty_rate": 0,
+      "upstream_total_results": 675
+    },
+    {
+      "query_id": "search:recency:openalex:critique:p1:recognition versus recall memory critique criticism",
+      "api": "openalex",
+      "angle": "critique",
+      "term": "recognition versus recall memory critique criticism",
+      "bucket": "recency",
+      "kind": "search",
+      "requested": 25,
+      "returned": 1,
+      "unique_returned": 1,
+      "records_added": 0,
+      "novelty_rate": 0,
+      "rolling_novelty_rate": 0,
+      "upstream_total_results": 1
+    },
+    {
+      "query_id": "search:citation:openalex:critique:p1:recognition versus recall memory critique criticism",
+      "api": "openalex",
+      "angle": "critique",
+      "term": "recognition versus recall memory critique criticism",
+      "bucket": "citation",
+      "kind": "search",
+      "requested": 25,
+      "returned": 1,
+      "unique_returned": 1,
+      "records_added": 0,
+      "novelty_rate": 0,
+      "rolling_novelty_rate": 0,
+      "upstream_total_results": 1
+    },
+    {
+      "query_id": "search:relevance:openalex:replication:p1:recognition versus recall memory replication",
+      "api": "openalex",
+      "angle": "replication",
+      "term": "recognition versus recall memory replication",
+      "bucket": "relevance",
+      "kind": "search",
+      "requested": 25,
+      "returned": 25,
+      "unique_returned": 25,
+      "records_added": 1,
+      "novelty_rate": 0.04,
+      "rolling_novelty_rate": 0.004,
+      "upstream_total_results": 50
+    },
+    {
+      "query_id": "search:recency:openalex:replication:p1:recognition versus recall memory replication",
+      "api": "openalex",
+      "angle": "replication",
+      "term": "recognition versus recall memory replication",
+      "bucket": "recency",
+      "kind": "search",
+      "requested": 25,
+      "returned": 25,
+      "unique_returned": 25,
+      "records_added": 1,
+      "novelty_rate": 0.04,
+      "rolling_novelty_rate": 0.008,
+      "upstream_total_results": 50
+    },
+    {
+      "query_id": "search:citation:openalex:replication:p1:recognition versus recall memory replication",
+      "api": "openalex",
+      "angle": "replication",
+      "term": "recognition versus recall memory replication",
+      "bucket": "citation",
+      "kind": "search",
+      "requested": 25,
+      "returned": 25,
+      "unique_returned": 25,
+      "records_added": 1,
+      "novelty_rate": 0.04,
+      "rolling_novelty_rate": 0.012,
+      "upstream_total_results": 50
+    },
+    {
+      "query_id": "graph:backward-reference:W2058249424",
+      "api": "openalex",
+      "angle": "replication",
+      "term": "The effect of semantic relatedness on immediate serial recall and serial recognition",
+      "bucket": "citation",
+      "kind": "backward-reference",
+      "requested": 25,
+      "returned": 5,
+      "unique_returned": 5,
+      "records_added": 0,
+      "novelty_rate": 0,
+      "rolling_novelty_rate": 0.012,
+      "upstream_total_results": null
+    },
+    {
+      "query_id": "graph:backward-reference:W7170118287",
+      "api": "openalex",
+      "angle": "replication",
+      "term": "Disentangling storage from retrieval in associative long-term memory : aging- and working memory-related differences and measurement issues",
+      "bucket": "citation",
+      "kind": "backward-reference",
+      "requested": 25,
+      "returned": 0,
+      "unique_returned": 0,
+      "records_added": 0,
+      "novelty_rate": 0,
+      "rolling_novelty_rate": 0.012,
+      "upstream_total_results": null
+    },
+    {
+      "query_id": "graph:forward-citation:W7170118287",
+      "api": "openalex",
+      "angle": "replication",
+      "term": "Disentangling storage from retrieval in associative long-term memory : aging- and working memory-related differences and measurement issues",
+      "bucket": "recency",
+      "kind": "forward-citation",
+      "requested": 25,
+      "returned": 0,
+      "unique_returned": 0,
+      "records_added": 0,
+      "novelty_rate": 0,
+      "rolling_novelty_rate": 0.012,
+      "upstream_total_results": null
+    },
+    {
+      "query_id": "graph:forward-citation:W2058249424",
+      "api": "openalex",
+      "angle": "replication",
+      "term": "The effect of semantic relatedness on immediate serial recall and serial recognition",
+      "bucket": "recency",
+      "kind": "forward-citation",
+      "requested": 25,
+      "returned": 1,
+      "unique_returned": 1,
+      "records_added": 0,
+      "novelty_rate": 0,
+      "rolling_novelty_rate": 0.012,
+      "upstream_total_results": null
+    },
+    {
+      "query_id": "graph:backward-reference:W7112383828",
+      "api": "openalex",
+      "angle": "replication",
+      "term": "Collaborative facilitation and social contagion revisited: Collaborative free recall in a recognition-based memory paradigm",
+      "bucket": "citation",
+      "kind": "backward-reference",
+      "requested": 25,
+      "returned": 0,
+      "unique_returned": 0,
+      "records_added": 0,
+      "novelty_rate": 0,
+      "rolling_novelty_rate": 0.012,
+      "upstream_total_results": null
+    },
+    {
+      "query_id": "graph:forward-citation:W7112383828",
+      "api": "openalex",
+      "angle": "replication",
+      "term": "Collaborative facilitation and social contagion revisited: Collaborative free recall in a recognition-based memory paradigm",
+      "bucket": "recency",
+      "kind": "forward-citation",
+      "requested": 25,
+      "returned": 0,
+      "unique_returned": 0,
+      "records_added": 0,
+      "novelty_rate": 0,
+      "rolling_novelty_rate": 0.012,
       "upstream_total_results": null
     }
   ],
@@ -490,8 +565,8 @@
   "category_counts": {
     "foundational": 13,
     "meta-analysis": 14,
-    "replication": 66,
-    "dissent": 89,
+    "replication": 69,
+    "dissent": 91,
     "recent": 174
   },
   "diversity_report": {
@@ -499,37 +574,67 @@
       {
         "angle": "canon",
         "queries": 3,
+        "returned": 0,
+        "unique_records": 0
+      },
+      {
+        "angle": "recent",
+        "queries": 3,
+        "returned": 50,
+        "unique_records": 47
+      },
+      {
+        "angle": "application",
+        "queries": 3,
+        "returned": 30,
+        "unique_records": 15
+      },
+      {
+        "angle": "critique",
+        "queries": 3,
+        "returned": 27,
+        "unique_records": 26
+      },
+      {
+        "angle": "replication",
+        "queries": 3,
         "returned": 75,
-        "unique_records": 71
+        "unique_records": 46
       }
     ],
     "source_spread": [
       {
         "api": "openalex",
-        "queries": 3,
-        "returned": 75,
-        "unique_records": 71
+        "queries": 13,
+        "returned": 132,
+        "unique_records": 79
+      },
+      {
+        "api": "semantic-scholar",
+        "queries": 2,
+        "returned": 50,
+        "unique_records": 28
       }
     ],
-    "recent_records": 30,
-    "recency_rate": 0.4225,
+    "recent_records": 57,
+    "recency_rate": 0.5644,
     "novelty": {
       "previous_corpus_records": 396,
-      "unique_records": 71,
-      "already_in_corpus": 71,
-      "new_records": 0,
-      "novelty_rate": 0,
+      "unique_records": 101,
+      "already_in_corpus": 98,
+      "new_records": 3,
+      "novelty_rate": 0.0297,
       "low_novelty": true,
       "known_share_threshold": 0.8
     }
   },
   "saturation_report": {
     "queries_issued": 30,
-    "records_added": 0,
+    "records_added": 3,
     "novelty_curve": [
       {
         "query_index": 1,
-        "query_id": "search:relevance:openalex:canon:p1:recognition versus recall memory",
+        "query_id": "search:relevance:semantic-scholar:recent:p1:recognition versus recall memory",
         "bucket": "relevance",
         "kind": "search",
         "returned": 25,
@@ -541,7 +646,7 @@
       },
       {
         "query_index": 2,
-        "query_id": "search:recency:openalex:canon:p1:recognition versus recall memory",
+        "query_id": "search:recency:openalex:recent:p1:recognition versus recall memory",
         "bucket": "recency",
         "kind": "search",
         "returned": 25,
@@ -553,11 +658,11 @@
       },
       {
         "query_index": 3,
-        "query_id": "search:citation:openalex:canon:p1:recognition versus recall memory",
-        "bucket": "citation",
+        "query_id": "search:relevance:openalex:application:p1:recognition versus recall memory applied intervention",
+        "bucket": "relevance",
         "kind": "search",
-        "returned": 25,
-        "unique_returned": 25,
+        "returned": 15,
+        "unique_returned": 15,
         "records_added": 0,
         "novelty_rate": 0,
         "rolling_novelty_rate": null,
@@ -565,11 +670,11 @@
       },
       {
         "query_index": 4,
-        "query_id": "graph:backward-reference:W2162062761",
+        "query_id": "graph:backward-reference:W7252586316",
         "bucket": "citation",
         "kind": "backward-reference",
-        "returned": 2,
-        "unique_returned": 2,
+        "returned": 0,
+        "unique_returned": 0,
         "records_added": 0,
         "novelty_rate": 0,
         "rolling_novelty_rate": null,
@@ -577,7 +682,7 @@
       },
       {
         "query_index": 5,
-        "query_id": "graph:forward-citation:W2162062761",
+        "query_id": "graph:forward-citation:W7252586316",
         "bucket": "recency",
         "kind": "forward-citation",
         "returned": 0,
@@ -589,7 +694,7 @@
       },
       {
         "query_index": 6,
-        "query_id": "graph:backward-reference:W2169424774",
+        "query_id": "graph:backward-reference:W7238075441",
         "bucket": "citation",
         "kind": "backward-reference",
         "returned": 0,
@@ -601,7 +706,7 @@
       },
       {
         "query_index": 7,
-        "query_id": "graph:forward-citation:W2169424774",
+        "query_id": "graph:forward-citation:W7238075441",
         "bucket": "recency",
         "kind": "forward-citation",
         "returned": 0,
@@ -613,7 +718,7 @@
       },
       {
         "query_index": 8,
-        "query_id": "graph:backward-reference:W2068424080",
+        "query_id": "graph:backward-reference:W7223168660",
         "bucket": "citation",
         "kind": "backward-reference",
         "returned": 0,
@@ -625,11 +730,11 @@
       },
       {
         "query_index": 9,
-        "query_id": "graph:forward-citation:W2068424080",
+        "query_id": "graph:forward-citation:W7223168660",
         "bucket": "recency",
         "kind": "forward-citation",
-        "returned": 1,
-        "unique_returned": 1,
+        "returned": 0,
+        "unique_returned": 0,
         "records_added": 0,
         "novelty_rate": 0,
         "rolling_novelty_rate": null,
@@ -637,11 +742,11 @@
       },
       {
         "query_index": 10,
-        "query_id": "graph:backward-reference:W4380893782",
+        "query_id": "graph:backward-reference:W7214710613",
         "bucket": "citation",
         "kind": "backward-reference",
-        "returned": 0,
-        "unique_returned": 0,
+        "returned": 1,
+        "unique_returned": 1,
         "records_added": 0,
         "novelty_rate": 0,
         "rolling_novelty_rate": 0,
@@ -649,7 +754,7 @@
       },
       {
         "query_index": 11,
-        "query_id": "graph:forward-citation:W4380893782",
+        "query_id": "graph:forward-citation:W7214710613",
         "bucket": "recency",
         "kind": "forward-citation",
         "returned": 0,
@@ -661,11 +766,11 @@
       },
       {
         "query_index": 12,
-        "query_id": "graph:backward-reference:W3107744300",
+        "query_id": "graph:backward-reference:W7204470447",
         "bucket": "citation",
         "kind": "backward-reference",
-        "returned": 0,
-        "unique_returned": 0,
+        "returned": 3,
+        "unique_returned": 3,
         "records_added": 0,
         "novelty_rate": 0,
         "rolling_novelty_rate": 0,
@@ -673,7 +778,7 @@
       },
       {
         "query_index": 13,
-        "query_id": "graph:forward-citation:W3107744300",
+        "query_id": "graph:forward-citation:W7204470447",
         "bucket": "recency",
         "kind": "forward-citation",
         "returned": 0,
@@ -685,11 +790,11 @@
       },
       {
         "query_index": 14,
-        "query_id": "graph:backward-reference:W3119756513",
+        "query_id": "graph:backward-reference:W7169851714",
         "bucket": "citation",
         "kind": "backward-reference",
-        "returned": 1,
-        "unique_returned": 1,
+        "returned": 0,
+        "unique_returned": 0,
         "records_added": 0,
         "novelty_rate": 0,
         "rolling_novelty_rate": 0,
@@ -697,7 +802,7 @@
       },
       {
         "query_index": 15,
-        "query_id": "graph:forward-citation:W3119756513",
+        "query_id": "graph:forward-citation:W7169851714",
         "bucket": "recency",
         "kind": "forward-citation",
         "returned": 0,
@@ -709,11 +814,11 @@
       },
       {
         "query_index": 16,
-        "query_id": "graph:backward-reference:W4313312338",
+        "query_id": "graph:backward-reference:W7167808384",
         "bucket": "citation",
         "kind": "backward-reference",
-        "returned": 4,
-        "unique_returned": 4,
+        "returned": 1,
+        "unique_returned": 1,
         "records_added": 0,
         "novelty_rate": 0,
         "rolling_novelty_rate": 0,
@@ -721,7 +826,7 @@
       },
       {
         "query_index": 17,
-        "query_id": "graph:forward-citation:W4313312338",
+        "query_id": "graph:forward-citation:W7167808384",
         "bucket": "recency",
         "kind": "forward-citation",
         "returned": 0,
@@ -733,11 +838,11 @@
       },
       {
         "query_index": 18,
-        "query_id": "graph:backward-reference:W176103531",
+        "query_id": "search:citation:openalex:application:p1:recognition versus recall memory applied intervention",
         "bucket": "citation",
-        "kind": "backward-reference",
-        "returned": 0,
-        "unique_returned": 0,
+        "kind": "search",
+        "returned": 15,
+        "unique_returned": 15,
         "records_added": 0,
         "novelty_rate": 0,
         "rolling_novelty_rate": 0,
@@ -745,11 +850,11 @@
       },
       {
         "query_index": 19,
-        "query_id": "graph:forward-citation:W176103531",
-        "bucket": "recency",
-        "kind": "forward-citation",
-        "returned": 1,
-        "unique_returned": 1,
+        "query_id": "search:relevance:semantic-scholar:critique:p1:recognition versus recall memory critique criticism",
+        "bucket": "relevance",
+        "kind": "search",
+        "returned": 25,
+        "unique_returned": 25,
         "records_added": 0,
         "novelty_rate": 0,
         "rolling_novelty_rate": 0,
@@ -757,9 +862,9 @@
       },
       {
         "query_index": 20,
-        "query_id": "graph:backward-reference:W2028280316",
-        "bucket": "citation",
-        "kind": "backward-reference",
+        "query_id": "search:recency:openalex:critique:p1:recognition versus recall memory critique criticism",
+        "bucket": "recency",
+        "kind": "search",
         "returned": 1,
         "unique_returned": 1,
         "records_added": 0,
@@ -769,9 +874,9 @@
       },
       {
         "query_index": 21,
-        "query_id": "graph:forward-citation:W2028280316",
-        "bucket": "recency",
-        "kind": "forward-citation",
+        "query_id": "search:citation:openalex:critique:p1:recognition versus recall memory critique criticism",
+        "bucket": "citation",
+        "kind": "search",
         "returned": 1,
         "unique_returned": 1,
         "records_added": 0,
@@ -781,133 +886,133 @@
       },
       {
         "query_index": 22,
-        "query_id": "graph:backward-reference:W2100377190",
-        "bucket": "citation",
-        "kind": "backward-reference",
-        "returned": 0,
-        "unique_returned": 0,
-        "records_added": 0,
-        "novelty_rate": 0,
-        "rolling_novelty_rate": 0,
-        "cumulative_records": 396
+        "query_id": "search:relevance:openalex:replication:p1:recognition versus recall memory replication",
+        "bucket": "relevance",
+        "kind": "search",
+        "returned": 25,
+        "unique_returned": 25,
+        "records_added": 1,
+        "novelty_rate": 0.04,
+        "rolling_novelty_rate": 0.004,
+        "cumulative_records": 397
       },
       {
         "query_index": 23,
-        "query_id": "graph:forward-citation:W2100377190",
+        "query_id": "search:recency:openalex:replication:p1:recognition versus recall memory replication",
         "bucket": "recency",
-        "kind": "forward-citation",
-        "returned": 2,
-        "unique_returned": 2,
-        "records_added": 0,
-        "novelty_rate": 0,
-        "rolling_novelty_rate": 0,
-        "cumulative_records": 396
+        "kind": "search",
+        "returned": 25,
+        "unique_returned": 25,
+        "records_added": 1,
+        "novelty_rate": 0.04,
+        "rolling_novelty_rate": 0.008,
+        "cumulative_records": 398
       },
       {
         "query_index": 24,
-        "query_id": "graph:backward-reference:W1980554723",
+        "query_id": "search:citation:openalex:replication:p1:recognition versus recall memory replication",
         "bucket": "citation",
-        "kind": "backward-reference",
-        "returned": 1,
-        "unique_returned": 1,
-        "records_added": 0,
-        "novelty_rate": 0,
-        "rolling_novelty_rate": 0,
-        "cumulative_records": 396
+        "kind": "search",
+        "returned": 25,
+        "unique_returned": 25,
+        "records_added": 1,
+        "novelty_rate": 0.04,
+        "rolling_novelty_rate": 0.012,
+        "cumulative_records": 399
       },
       {
         "query_index": 25,
-        "query_id": "graph:forward-citation:W1980554723",
+        "query_id": "graph:backward-reference:W2058249424",
+        "bucket": "citation",
+        "kind": "backward-reference",
+        "returned": 5,
+        "unique_returned": 5,
+        "records_added": 0,
+        "novelty_rate": 0,
+        "rolling_novelty_rate": 0.012,
+        "cumulative_records": 399
+      },
+      {
+        "query_index": 26,
+        "query_id": "graph:backward-reference:W7170118287",
+        "bucket": "citation",
+        "kind": "backward-reference",
+        "returned": 0,
+        "unique_returned": 0,
+        "records_added": 0,
+        "novelty_rate": 0,
+        "rolling_novelty_rate": 0.012,
+        "cumulative_records": 399
+      },
+      {
+        "query_index": 27,
+        "query_id": "graph:forward-citation:W7170118287",
+        "bucket": "recency",
+        "kind": "forward-citation",
+        "returned": 0,
+        "unique_returned": 0,
+        "records_added": 0,
+        "novelty_rate": 0,
+        "rolling_novelty_rate": 0.012,
+        "cumulative_records": 399
+      },
+      {
+        "query_index": 28,
+        "query_id": "graph:forward-citation:W2058249424",
         "bucket": "recency",
         "kind": "forward-citation",
         "returned": 1,
         "unique_returned": 1,
         "records_added": 0,
         "novelty_rate": 0,
-        "rolling_novelty_rate": 0,
-        "cumulative_records": 396
-      },
-      {
-        "query_index": 26,
-        "query_id": "graph:backward-reference:W2015026115",
-        "bucket": "citation",
-        "kind": "backward-reference",
-        "returned": 0,
-        "unique_returned": 0,
-        "records_added": 0,
-        "novelty_rate": 0,
-        "rolling_novelty_rate": 0,
-        "cumulative_records": 396
-      },
-      {
-        "query_index": 27,
-        "query_id": "graph:forward-citation:W2015026115",
-        "bucket": "recency",
-        "kind": "forward-citation",
-        "returned": 3,
-        "unique_returned": 3,
-        "records_added": 0,
-        "novelty_rate": 0,
-        "rolling_novelty_rate": 0,
-        "cumulative_records": 396
-      },
-      {
-        "query_index": 28,
-        "query_id": "graph:backward-reference:W2565060173",
-        "bucket": "citation",
-        "kind": "backward-reference",
-        "returned": 0,
-        "unique_returned": 0,
-        "records_added": 0,
-        "novelty_rate": 0,
-        "rolling_novelty_rate": 0,
-        "cumulative_records": 396
+        "rolling_novelty_rate": 0.012,
+        "cumulative_records": 399
       },
       {
         "query_index": 29,
-        "query_id": "graph:forward-citation:W2565060173",
-        "bucket": "recency",
-        "kind": "forward-citation",
-        "returned": 0,
-        "unique_returned": 0,
-        "records_added": 0,
-        "novelty_rate": 0,
-        "rolling_novelty_rate": 0,
-        "cumulative_records": 396
-      },
-      {
-        "query_index": 30,
-        "query_id": "graph:backward-reference:W4387440511",
+        "query_id": "graph:backward-reference:W7112383828",
         "bucket": "citation",
         "kind": "backward-reference",
         "returned": 0,
         "unique_returned": 0,
         "records_added": 0,
         "novelty_rate": 0,
-        "rolling_novelty_rate": 0,
-        "cumulative_records": 396
+        "rolling_novelty_rate": 0.012,
+        "cumulative_records": 399
+      },
+      {
+        "query_index": 30,
+        "query_id": "graph:forward-citation:W7112383828",
+        "bucket": "recency",
+        "kind": "forward-citation",
+        "returned": 0,
+        "unique_returned": 0,
+        "records_added": 0,
+        "novelty_rate": 0,
+        "rolling_novelty_rate": 0.012,
+        "cumulative_records": 399
       }
     ],
     "window_queries": 10,
     "novelty_threshold": 0.05,
     "minimum_queries": 30,
     "retrieval_counts": {
-      "relevance": 1,
-      "recency": 1,
-      "citation": 1
+      "relevance": 5,
+      "recency": 5,
+      "citation": 5
     },
-    "topical_candidates": 25,
-    "topical_confirmed": 20,
-    "topical_rejected": 5,
-    "topical_confirmation_rate": 0.8,
-    "graph_anchors_expanded": 14,
+    "topical_candidates": 123,
+    "topical_confirmed": 15,
+    "topical_rejected": 108,
+    "topical_confirmation_rate": 0.122,
+    "graph_anchors_expanded": 10,
     "field_union_estimate": {
-      "estimate": 574,
+      "estimate": 12147,
       "method": "sample_overlap_adjusted_union",
-      "measured_queries": 1,
-      "total_search_queries": 3,
-      "summed_upstream_results": 574,
-      "observed_sample_multiplicity": 1
+      "measured_queries": 6,
+      "total_search_queries": 10,
+      "summed_upstream_results": 16477,
+      "observed_sample_multiplicity": 1.3564
     },
     "saturation_reached": true,
     "stop_reason": "saturation",
@@ -1029,7 +1134,7 @@
       "year": 1995,
       "venue": "Psychological Review",
       "doi": "10.1037/0033-295x.102.1.68",
-      "citations": 944,
+      "citations": 945,
       "abstract": "Theories of cognition frequently assume the existence of inhibitory mechanisms that deactivate mental representations. Justifying this assumption is difficult because cognitive effects thought to reflect inhibition can often be explained without recourse to inhibitory processes. This article addresses the uncertain status of cognitive inhibitory mechanisms, focusing on their function in memory retrieval. On the basis of a novel form of forgetting reported herein, it is shown that classical associative theories of interference are insufficient as accounts of forgetting and that inhibitory processes must be at work. It is argued that inhibitory processes are used to resolve computational problems of selection common to memory retrieval and selective attention and that retrieval is best regarded as conceptually focused selective attention.",
       "openalex_id": "W1978015585",
       "openalex_type": "article",
@@ -1307,9 +1412,9 @@
         "George P. Stuart"
       ],
       "year": 1997,
-      "venue": "Journal of Experimental Psychology Learning Memory and Cognition",
+      "venue": "Journal of Experimental Psychology: Learning, Memory, and Cognition",
       "doi": "10.1037/0278-7393.23.5.1217",
-      "citations": 491,
+      "citations": 493,
       "abstract": "Four experiments investigated the mechanisms responsible for the advantage enjoyed by high-frequency words in short-term memory tasks. Experiment 1 demonstrated effects of word frequency on memory span that were independent of differences in speech rate. Experiments 2 and 3 showed that word frequency has an increasing effect on serial recall across serial positions, but Experiment 4 showed that this effect was abolished for backward recall. A model that includes a redintegration process that operates to \"clean up\" decayed short-term memory traces is proposed, and the multinomial processing tree model described by R. Schweickert (1993) is used to provide a quantitative fit to data from Experiments 2, 3, and 4.",
       "openalex_id": "W2042424112",
       "openalex_type": "article",
@@ -2739,7 +2844,7 @@
         "Tuomo Mäki‐Marttunen",
         "Daniel X. Keller",
         "Klas Henning Pettersen",
-        "Ole A. Andreassen",
+        "Ole Andreas Andreassen",
         "Gaute T. Einevoll",
         "Yasunori Yamada",
         "Moira L. Steyn‐Ross",
@@ -2751,12 +2856,12 @@
         "Alexandra Kruscha",
         "Jan Grewe",
         "Jan Benda",
-        "Benjamin Lindner",
+        "Benjamin D. Lindner",
         "Laurent Badel",
         "Kazumi Ohta",
         "Yoshiko Tsuchimoto",
         "Hokto Kazama",
-        "B. Kahng",
+        "Byungnam Kahng",
         "David C. Tam",
         "Luca Pollonini",
         "George Zouridakis",
@@ -2766,11 +2871,11 @@
       "year": 2016,
       "venue": "BMC Neuroscience",
       "doi": "10.1186/s12868-016-0283-6",
-      "citations": 112,
+      "citations": 113,
       "abstract": "A1 Functional advantages of cell-type heterogeneity in neural circuits Tatyana O. Sharpee A2 Mesoscopic modeling of propagating waves in visual cortex Alain Destexhe A3 Dynamics and biomarkers of mental disorders Mitsuo Kawato F1 Precise recruitment of spiking output at theta frequencies requires dendritic h-channels in multi-compartment models of oriens-lacunosum/moleculare hippocampal interneurons Vladislav Sekulić, Frances K. Skinner F2 Kernel methods in reconstruction of current sources from extracellular potentials for single cells and the whole brains Daniel K. Wójcik, Chaitanya Chintaluri, Dorottya Cserpán, Zoltán Somogyvári F3 The synchronized periods depend on intracellular transcriptional repression mechanisms in circadian clocks. Jae Kyoung Kim, Zachary P. Kilpatrick, Matthew R. Bennett, Kresimir Josić O1 Assessing irregularity and coordination of spiking-bursting rhythms in central pattern generators Irene Elices, David Arroyo, Rafael Levi, Francisco B. Rodriguez, Pablo Varona O2 Regulation of top-down processing by cortically-projecting parvalbumin positive neurons in basal forebrain Eunjin Hwang, Bowon Kim, Hio-Been Han, Tae Kim, James T. McKenna, Ritchie E. Brown, Robert W. McCarley, Jee Hyun Choi O3 Modeling auditory stream segregation, build-up and bistability James Rankin, Pamela Osborn Popp, John Rinzel O4 Strong competition between tonotopic neural ensembles explains pitch-related dynamics of auditory cortex evoked fields Alejandro Tabas, André Rupp, Emili Balaguer-Ballester O5 A simple model of retinal response to multi-electrode stimulation Matias I. Maturana, David B. Grayden, Shaun L. Cloherty, Tatiana Kameneva, Michael R. Ibbotson, Hamish Meffin O6 Noise correlations in V4 area correlate with behavioral performance in visual discrimination task Veronika Koren, Timm Lochmann, Valentin Dragoi, Klaus Obermayer O7 Input-location dependent gain modulation in cerebellar nucleus neurons Maria Psarrou, Maria Schilstra, Neil Davey, Benjamin Torben-Nielsen, Volker Steuber O8 Analytic solution of cable energy function for cortical axons and dendrites Huiwen Ju, Jiao Yu, Michael L. Hines, Liang Chen, Yuguo Yu O9 C. elegans interactome: interactive visualization of Caenorhabditis elegans worm neuronal network Jimin Kim, Will Leahy, Eli Shlizerman O10 Is the model any good? Objective criteria for computational neuroscience model selection Justas Birgiolas, Richard C. Gerkin, Sharon M. Crook O11 Cooperation and competition of gamma oscillation mechanisms Atthaphon Viriyopase, Raoul-Martin Memmesheimer, Stan Gielen O12 A discrete structure of the brain waves Yuri Dabaghian, Justin DeVito, Luca Perotti O13 Direction-specific silencing of the Drosophila gaze stabilization system Anmo J. Kim, Lisa M. Fenk, Cheng Lyu, Gaby Maimon O14 What does the fruit fly think about values? A model of olfactory associative learning Chang Zhao, Yves Widmer, Simon Sprecher,Walter Senn O15 Effects of ionic diffusion on power spectra of local field potentials (LFP) Geir Halnes, Tuomo Mäki-Marttunen, Daniel Keller, Klas H. Pettersen,Ole A. Andreassen, Gaute T. Einevoll O16 Large-scale cortical models towards understanding relationship between brain structure abnormalities and cognitive deficits Yasunori Yamada O17 Spatial coarse-graining the brain: origin of minicolumns Moira L. Steyn-Ross, D. Alistair Steyn-Ross O18 Modeling large-scale cortical networks with laminar structure Jorge F. Mejias, John D. Murray, Henry Kennedy, Xiao-Jing Wang O19 Information filtering by partial synchronous spikes in a neural population Alexandra Kruscha, Jan Grewe, Jan Benda, Benjamin Lindner O20 Decoding context-dependent olfactory valence in Drosophila Laurent Badel, Kazumi Ohta, Yoshiko Tsuchimoto, Hokto Kazama P1 Neural network as a scale-free network: the role of a hub B. Kahng P2 Hemodynamic responses to emotions and decisions using near-infrared spectroscopy optical imaging Nicoladie D. Tam P3 Phase space analysis of hemodynamic responses to intentional movement directions using functional near-infrared spectroscopy (fNIRS) optical imaging technique Nicoladie D.Tam, Luca Pollonini, George Zouridakis P4 Modeling jamming avoidance of weakly electric fish Jaehyun Soh, DaeEun Kim P5 Synergy and redundancy of retinal ganglion cells in prediction Minsu Yoo, S. E. Palmer P6 A neural field model with a third dimension representing cortical depth Viviana Culmone, Ingo Bojak P7 Network analysis of a probabilistic connectivity model of the Xenopus tadpole spinal cord Andrea Ferrario, Robert Merrison-Hort, Roman Borisyuk P8 The recognition dynamics in the brain Chang Sub Kim P9 Multivariate spike train analysis using a positive definite kernel Taro Tezuka P10 Synchronization of burst periods may govern slow brain dynamics during general anesthesia Pangyu Joo P11 The ionic basis of heterogeneity affects stochastic synchrony Young-Ah Rho, Shawn D. Burton, G. Bard Ermentrout, Jaeseung Jeong, Nathaniel N. Urban P12 Circular statistics of noise in spike trains with a periodic component Petr Marsalek P14 Representations of directions in EEG-BCI using Gaussian readouts Hoon-Hee Kim, Seok-hyun Moon, Do-won Lee, Sung-beom Lee, Ji-yong Lee, Jaeseung Jeong P15 Action selection and reinforcement learning in basal ganglia during reaching movements Yaroslav I. Molkov, Khaldoun Hamade, Wondimu Teka, William H. Barnett, Taegyo Kim, Sergey Markin, Ilya A. Rybak P17 Axon guidance: modeling axonal growth in T-Junction assay Csaba Forro, Harald Dermutz, László Demkó, János Vörös P19 Transient cell assembly networks encode persistent spatial memories Yuri Dabaghian, Andrey Babichev P20 Theory of population coupling and applications to describe high order correlations in large populations of interacting neurons Haiping Huang P21 Design of biologically-realistic simulations for motor control Sergio Verduzco-Flores P22 Towards understanding the functional impact of the behavioural variability of neurons Filipa Dos Santos, Peter Andras P23 Different oscillatory dynamics underlying gamma entrainment deficits in schizophrenia Christoph Metzner, Achim Schweikard, Bartosz Zurowski P24 Memory recall and spike frequency adaptation James P. Roach, Leonard M. Sander, Michal R. Zochowski P25 Stability of neural networks and memory consolidation preferentially occur near criticality Quinton M. Skilling, Nicolette Ognjanovski, Sara J. Aton, Michal Zochowski P26 Stochastic Oscillation in Self-Organized Critical States of Small Systems: Sensitive Resting State in Neural Systems Sheng-Jun Wang, Guang Ouyang, Jing Guang, Mingsha Zhang, K. Y. Michael Wong, Changsong Zhou P27 Neurofield: a C++ library for fast simulation of 2D neural field models Peter A. Robinson, Paula Sanz-Leon, Peter M. Drysdale, Felix Fung, Romesh G. Abeysuriya, Chris J. Rennie, Xuelong Zhao P28 Action-based grounding: Beyond encoding/decoding in neural code Yoonsuck Choe, Huei-Fang Yang P29 Neural computation in a dynamical system with multiple time scales Yuanyuan Mi, Xiaohan Lin, Si Wu P30 Maximum entropy models for 3D layouts of orientation selectivity Joscha Liedtke, Manuel Schottdorf, Fred Wolf P31 A behavioral assay for probing computations underlying curiosity in rodents Yoriko Yamamura, Jeffery R. Wickens P32 Using statistical sampling to balance error function contributions to optimization of conductance-based models Timothy Rumbell, Julia Ramsey, Amy Reyes, Danel Draguljić, Patrick R. Hof, Jennifer Luebke, Christina M. Weaver P33 Exploration and implementation of a self-growing and self-organizing neuron network building algorithm Hu He, Xu Yang, Hailin Ma, Zhiheng Xu, Yuzhe Wang P34 Disrupted resting state brain network in obese subjects: a data-driven graph theory analysis Kwangyeol Baek, Laurel S. Morris, Prantik Kundu, Valerie Voon P35 Dynamics of cooperative excitatory and inhibitory plasticity Everton J. Agnes, Tim P. Vogels P36 Frequency-dependent oscillatory signal gating in feed-forward networks of integrate-and-fire neurons William F. Podlaski, Tim P. Vogels P37 Phenomenological neural model for adaptation of neurons in area IT Martin Giese, Pradeep Kuravi, Rufin Vogels P38 ICGenealogy: towards a common topology of neuronal ion channel function and genealogy in model and experiment Alexander Seeholzer, William Podlaski, Rajnish Ranjan, Tim Vogels P39 Temporal input discrimination from the interaction between dynamic synapses and neural subthreshold oscillations Joaquin J. Torres, Fabiano Baroni, Roberto Latorre, Pablo Varona P40 Different roles for transient and sustained activity during active visual processing Bart Gips, Eric Lowet, Mark J. Roberts, Peter de Weerd, Ole Jensen, Jan van der Eerden P41 Scale-free functional networks of 2D Ising model are highly robust against structural defects: neuroscience implications Abdorreza Goodarzinick, Mohammad D. Niry, Alireza Valizadeh P42 High frequency neuron can facilitate propagation of signal in neural networks Aref Pariz, Shervin S. Parsi, Alireza Valizadeh P43 Investigating the effect of Alzheimer’s disease related amyloidopathy on gamma oscillations in the CA1 region of the hippocampus Julia M. Warburton, Lucia Marucci, Francesco Tamagnini, Jon Brown, Krasimira Tsaneva-Atanasova P44 Long-tailed distributions of inhibitory and excitatory weights in a balanced network with eSTDP and iSTDP Florence I. Kleberg, Jochen Triesch P45 Simulation of EMG recording from hand muscle due to TMS of motor cortex Bahar Moezzi, Nicolangelo Iannella, Natalie Schaworonkow, Lukas Plogmacher, Mitchell R. Goldsworthy, Brenton Hordacre, Mark D. McDonnell, Michael C. Ridding, Jochen Triesch P46 Structure and dynamics of axon network formed in primary cell culture Martin Zapotocky, Daniel Smit, Coralie Fouquet, Alain Trembleau P47 Efficient signal processing and sampling in random networks that generate variability Sakyasingha Dasgupta, Isao Nishikawa, Kazuyuki Aihara, Taro Toyoizumi P48 Modeling the effect of riluzole on bursting in respiratory neural networks Daniel T. Robb, Nick Mellen, Natalia Toporikova P49 Mapping relaxation training using effective connectivity analysis Rongxiang Tang, Yi-Yuan Tang P50 Modeling neuron oscillation of implicit sequence learning Guangsheng Liang, Seth A. Kiser, James H. Howard, Jr., Yi-Yuan Tang P51 The role of cerebellar short-term synaptic plasticity in the pathology and medication of downbeat nystagmus Julia Goncharenko, Neil Davey, Maria Schilstra, Volker Steuber P52 Nonlinear response of noisy neurons Sergej O. Voronenko, Benjamin Lindner P53 Behavioral embedding suggests multiple chaotic dimensions underlie C. elegans locomotion Tosif Ahamed, Greg Stephens P54 Fast and scalable spike sorting for large and dense multi-electrodes recordings Pierre Yger, Baptiste Lefebvre, Giulia Lia Beatrice Spampinato, Elric Esposito, Marcel Stimberg et Olivier Marre P55 Sufficient sampling rates for fast hand motion tracking Hansol Choi, Min-Ho Song P56 Linear readout of object manifolds SueYeon Chung, Dan D. Lee, Haim Sompolinsky P57 Differentiating models of intrinsic bursting and rhythm generation of the respiratory pre-Bötzinger complex using phase response curves Ryan S. Phillips, Jeffrey Smith P58 The effect of inhibitory cell network interactions during theta rhythms on extracellular field potentials in CA1 hippocampus Alexandra Pierri Chatzikalymniou, Katie Ferguson, Frances K. Skinner P59 Expansion recoding through sparse sampling in the cerebellar input layer speeds learning N. Alex Cayco Gajic, Claudia Clopath, R. Angus Silver P60 A set of curated cortical models at multiple scales on Open Source Brain Padraig Gleeson, Boris Marin, Sadra Sadeh, Adrian Quintana, Matteo Cantarelli, Salvador Dura-Bernal, William W. Lytton, Andrew Davison, R. Angus Silver P61 A synaptic story of dynamical information encoding in neural adaptation Luozheng Li, Wenhao Zhang, Yuanyuan Mi, Dahui Wang, Si Wu P62 Physical modeling of rule-observant rodent behavior Youngjo Song, Sol Park, Ilhwan Choi, Jaeseung Jeong, Hee-sup Shin P64 Predictive coding in area V4 and prefrontal cortex explains dynamic discrimination of partially occluded shapes Hannah Choi, Anitha Pasupathy, Eric Shea-Brown P65 Stability of FORCE learning on spiking and rate-based networks Dongsung Huh, Terrence J. Sejnowski P66 Stabilising STDP in striatal neurons for reliable fast state recognition in noisy environments Simon M. Vogt, Arvind Kumar, Robert Schmidt P67 Electrodiffusion in one- and two-compartment neuron models for characterizing cellular effects of electrical stimulation Stephen Van Wert, Steven J. Schiff P68 STDP improves speech recognition capabilities in spiking recurrent circuits parameterized via differential evolution Markov Chain Monte Carlo Richard Veale, Matthias Scheutz P69 Bidirectional transformation between dominant cortical neural activities and phase difference distributions Sang Wan Lee P70 Maturation of sensory networks through homeostatic structural plasticity Júlia Gallinaro, Stefan Rotter P71 Corticothalamic dynamics: structure, number of solutions and stability of steady-state solutions in the space of synaptic couplings Paula Sanz-Leon, Peter A. Robinson P72 Optogenetic versus electrical stimulation of the parkinsonian basal ganglia. Computational study Leonid L. Rubchinsky, Chung Ching Cheung, interactions of neurons S. Neural of visual learning using a neural network Zhao, J. spiking dynamics from to distributions in the brain from of embedding and on the memory of single spiking neurons T. A for entropy between spike trains T. Richard E. Michael learning of with models Hyun network dynamics with Gaussian Computational of energy in the resting state brain network interaction between retinal ganglion cells can generate a spatial of orientation Phase of intrinsic time of noisy Choi, between and primary visual cortex can the structure of orientation Lee, Computational neural network activity for imaging Song, Lee, of of memory Park, Choi, Effects of coupling on the dynamics of a scale-free network of stochastic neurons of spiking responses in and V4 the and are highly for behavioral performance Veronika Koren, Klaus Obermayer for building models of neurons Daniel A model of the olfactory system of of oscillations in spiking neural networks Christoph S. M. Murray, of neural activity in balanced random networks by sensory input of by of cell activity H. Lee, Stefan The functional role of cell during locomotion H. Lee, Stefan Stochastic with spiking neural networks A. David Roman Modeling electrical stimulation with retinal Timothy B. N. David B. Grayden, Robert R. Hamish Meffin channel noise can in auditory Bahar Moezzi, Nicolangelo Iannella, Mark D. of encoding of in a Michael W. Henry the of reaching a computational model A computational model for the role of in and of motor behavior The of from a large-scale brain network of K. M. modeling of for A. Salvador Dura-Bernal, Alexandra Peter D. William W. of network on computational Salvador Dura-Bernal, J. J. van David J. William W. Lytton, C. a for to facilitate and simulation of neuronal networks Salvador Dura-Bernal, Benjamin A. A. C. Adrian Quintana, Padraig Gleeson, M. G. William W. and in of in visual Lee of the dynamics of cortical activity in the during Lee, Lee and of sensory and information in Lee, Lee A algorithm for and neural implementation Lee of during by and Wang, Lee criticality of neural in a neural model on complex networks Tae Lee, Jae Lee in topology of the hippocampal network during activity in in model Park, Moon, Choi, Kim, Sang Lee, Lee Computational model to effect by electrical stimulation Yu, Lee, Sang Lee excitatory and inhibitory synapses in neuronal networks from spike trains using local entropy Felix Neural network model for avoidance on computational model of cell and cell Kim, gating of spike pattern propagation by and spike plasticity in excitatory network model Hyun Jae of input correlations of cells state in the Arvind of the functional brain the of Alzheimer’s disease Claudia Kim R. sparse in the olfactory Daniel Steven Alex Functional of networks Arvind Kumar, memory on Tim A model and simulation for motor Kim, Kim Decoding information from Park, Kim Phase of activity for Lee, Kim Investigating in using time in a large-scale brain network model Matias J. K. in the of a Maria L. F. William C. K. Jeong A model of movements and memory in visual Lee, Jaeseung Jeong network analysis of structural of Hyun Kim, Jeong, Jaeseung Jeong and the neural underlying information Lee, D. Jaeseung Jeong neural oscillation for the interaction during the Hwang, Jaeseung Jeong on of the Park, Jaeseung Jeong and in the Caenorhabditis elegans Kim, Kim, D. Jaeseung Jeong analysis neurons in C. elegans Kim, Kim, Kim, Jaeseung Jeong Computational to dynamics: and memory Jaeseung Jeong neural network affects and learning in Park, Katie A. and for neural connectivity from neural activity Baek, Shin synaptic coding in sensory S. Martin F. networks Michal from oscillatory and solutions Hannah of brain network dynamics during cognitive using and learning M. Zachary J. analysis for the of Kim, Baek, A model of Fred H. stimulation in parkinsonian networks in Tatiana Kameneva, Hamish N. David B. Phase in spiking due to synaptic connectivity and analysis of frequency Mark D. McDonnell, P. in brain the of J. L. Dynamics of networks with excitatory and inhibitory populations L. F. A model for dynamics in recognition by of and Leonid A. Martin A. model for the interaction between recognition and Mohammad Martin to Mohammad A stochastic and model of auditory responses to stimulation J. van J. K. H. M. of graph of and functional brain networks Lee, of in schizophrenia using highly analysis D. H. P. Alex of oscillations from activity during and oscillations Stephen William C. A. G. in structure and of and of retinal ganglion cells in the S. Kim, L. H. the and of transient in area in response to Lisa A. model for spatial of a layer cell model with Tuomo Mäki-Marttunen, Geir Halnes, Christoph Metzner, M. Ole A. Andreassen, Gaute T. Einevoll of to neuron and a modeling Tuomo Mäki-Marttunen, T. M. Gaute T. Ole A. field potentials in a network model J. van A spiking network model explains of cortical dynamics Jennifer van Using dependent plasticity to neuronal Felix in resting state in the a for activity in on Maria Eric F. L. Peter for simulation on for complex spatial stochastic simulation in Chen, Modeling the generation and propagation of cell dendritic spikes by synaptic input dendrites are functional A model of activity in at cells Andrew R. learning of for in Sakyasingha neural models connectivity of J. R. Daniel Mark neural models state and R. J. Daniel Mark and spatial information processing in auditory Lee, I. E. A for the effects of local in neural Mapping the of the brain L. James A. Roberts, Luca homeostatic responses to visual by neural ensembles Claudia a for functional in brain on and high Lee, Jee Hyun Choi responses of gamma network to during Bowon Kim, Kim, Eunjin Hwang, Jee Hyun Choi correlate and cortical connectivity for gamma oscillations in top-down by auditory steady-state response Eunjin Hwang, Song, Jee Hyun Choi Neural field model of orientation in James Rankin, oscillatory network model of and cells using A computational model of hippocampus by the functional of basal ganglia A computational to model the of the and functional A scalable ganglia model to the neural dynamics of reaching B. of orientation selectivity from synaptic plasticity E. Davey, David B. Grayden, N. effective between A. W. Fred Eric Michael of neural in the of of in a large-scale network model of brain dynamics James A. Roberts, L. Michael of methods to and discrimination from neural population recordings D. C. P. the for evoked and synaptic at synapses T. Justin oscillation via integrate-and-fire neurons during memory to Lee, A. Chris I. modulation of activity using dynamics Kazuyuki network sparse the of dynamics Ryan T.",
       "openalex_id": "W2512118283",
       "openalex_type": "article",
-      "referenced_works_count": 607,
+      "referenced_works_count": 606,
       "categories": [],
       "source_api": "openalex",
       "search_angles": [
@@ -3119,6 +3224,36 @@
       "record_id": "cr_47b5df2dc7d41237f695329f"
     },
     {
+      "title": "Outsourcing cognition: the psychological costs of AI-era convenience",
+      "authors": [
+        "Binny Jose",
+        "Deepak Joseph",
+        "Visakh Mohan",
+        "Elizabeth A. Alexander",
+        "Subi K. Varghese",
+        "Abhijith Roy"
+      ],
+      "year": 2025,
+      "venue": "Frontiers in Psychology",
+      "doi": "10.3389/fpsyg.2025.1645237",
+      "citations": 78,
+      "abstract": "While AI technology is increasingly integrated into all aspects of thinking, learning, and decisionmaking, the technologies supporting those processes are going from simply enhancing our cognitive abilities to changing them. Such technologies as generative writing, searching for information on the Internet, voice recognition systems, and adaptive tutoring systems; all have made possible unprecedented efficiency in doing so. However, the increasing use of such technology has raised questions about the relationship between the field of psychology and the impact of such technology. In particular, if the need to remember, to think about what we have done, or to engage in higher order thought is lessened by the use of AI technology, then are we creating a culture of convenience that reduces our ability to be resilient cognitively? This article examines the developing trend of \"cognitive off-loading\" through the use of AI technology, and the implications for the memory, attention, metacognition, and identity domains that collectively define cognitive autonomy. The approach of this article is integration; that combines current findings in cognitive offloading with existing psychological theories related to memory, metacognition and motivation. A systematic taxonomy of different forms of offloading is analyzed, distinguishing between assistive, substitutive, and disruptive forms of delegating tasks, and examining the psychological costs associated with each. This paper, as an Opinion Article aims to synthesize emerging psychological frameworks and empirical findings on cognitive offloading to propose an integrative conceptual taxonomy. Cognitive offloading refers to using external tools to ease internal cognitive demands. Classic research such as the \"Google Effect\" demonstrated that when people expect information to be easily accessible online, they are less likely to remember it themselves (Sparrow et al., 2011). Later replication studies revealed that people tend to remember where information is stored rather than what it is (Camerer et al., 2016). Building on these findings, Risko and Gilbert (2016) argued that digital technologies not only alter memory but also redistribute attention and mental effort. More recent work extends this to AI tools, showing shifts in memory encoding, problem-solving strategies, and even goal formation (Grinschgl & Neubauer, 2022). The research shows there is a spectrum of how much an external aid will affect someone's cognition (assistive, substitutive and sometimes disruptive). Assistive offloading happens when technology helps cognition but does not interfere with cognition (example would be reminders apps or digital sticky note reminders for memory cues). Substitutive offloading occurs when technology replaces cognition; examples include auto-suggest or predictive search which reduces cognitive processing, thus also reducing the amount of cognitive energy applied to the original source material. Disruptive offloading is the same as substitutive offloading, however, it encourages a paradigm of passive interaction where one loses their ability to mentally control what they think about and the ability to reflect upon what they think about through automated results. Eventually regular reliance on AI for basic cognitive tasks, over time, can cause the relationship between external help and internal mental control to become unbalanced. In turn, the type of thinking people develop can become optimized for speed rather than comprehension. Understanding the differences in levels of influence for technology is important in determining when a person relies on technology to assist their cognition versus when technology substitutes for cognition. Historically, cognition was supplemented by tools like notebooks or calculators. These served as scaffolds-tools external to cognition but that facilitated greater internal processing. Contemporary AI tools, however, circumvent as opposed to augment internal cognition. Models like ChatGPT aid in essay writing, choice making, and problem solving and operate as cognitive surrogates rather than as scaffolds providing ready-made solutions. Unlike the past generation of instruments that required the active participation of the user, and a high level of critical and reflective thought to produce original output; generative AI systems are able to automatically generate output with minimal need for ideation or reflection on part of the user. An example is the difference between an outline software that assists the user in creating ideas, and an AI tool capable of producing a full essay without the need for any thought at all. Users who start with AI generated work may avoid some of the important cognitive processes that occur when writing, such as synthesizing new thoughts, or revising existing ones (Huff & Ulakçı, 2024). These lost cognitive processes can also cause the loss of neural pathways associated with higher order thought over time, particularly if the user uses the AI tools frequently and with no discretion. The use of cognitive offloading is detrimental to the ability to remember information long-term (Lu et al., 2020), as well as the willingness to become engaged in content (Kelly & Risko, 2022) because individuals will have an expectation that the information is being held outside of themselves and therefore will be less likely to commit it to memory. A relationship exists between excessive use of artificially generated answers in educational environments, and surface-level learning, poor self-evaluation, and shallow conceptual understanding (Chiu, 2024). Furthermore, the retrieval process -a critical component of durable learning (Karpicke & Blunt, 2011)-will most certainly be avoided if a learner relies on artificial intelligence-based explanations for their work instead of generating the knowledge through independent means. AI systems that are designed to emphasize correct answers at the expense of cognitive expenditure may also facilitate this trend, and encourage learners to move away from the pursuit of expertise toward the production of answers. Together, these patterns of digital memory use reveal that offloading rarely affects recall in isolation; it reshapes how attention is allocated to information in the first place. Cognitive offloading is successful based on metacognitive regulation -The ability to observe and control when and how you are going to offload your cognitive workload. The AI system creates an illusion of competence and contributes to a user overestimating their awareness of what was generated and/or reviewed by the AI system. As a result, introspection accuracy and user control decrease (Hoch et al., 2023). Both decreased introspection accuracy and user control impede adolescents and young adults whose executive functioning has not yet been developed (Iley & Medimorec, 2024;X. Sun, 2024). The results of research conducted using Judgment Of Learning (JOL) tests reveal that users typically overestimate the amount of knowledge they possess regarding the output produced by an AI (Hu et al., 2019). This miscalibration may reduce the need for feedback loop revisions, and therefore limit the depth of learning. In addition, as AI continues to eliminate ambiguity, the users will become increasingly intolerant of ambiguity -reducing the developmental potential of epistemological resilience. As metacognitive regulation becomes increasingly externalized, the broader question arises of how such dependency influences sustained attention and the capacity for self-directed learning. As people routinely use AI tools for their everyday needs, their mental expectations about how much effort is required to accomplish something are altered. As an example, when there is an abundance of accessible information, what constitutes \"effort\" becomes elevated. In addition, as AI tools become easier to use and provide instant gratification, many will choose to avoid those activities that appear to require higher levels of cognitive engagement. Research has demonstrated that frequent exposure to digital multitasking and continuous availability of information negatively affect sustained attention and cognitive flexibility. Multitasking in a digital environment creates an unstable state of affairs among the various attentional networks. This instability makes maintaining focus and adapting to changing cognitive requirements more difficult (Lee & Schumacher, 2024). On the other hand, while some individuals may rapidly respond to a multitude of tasks simultaneously, research indicates these same individuals make more mistakes and demonstrate poorer attentional control (Figueroa et al., 2014). Developmentally-based research also supports the idea that sustained attention is fundamental to developing cognitive flexibility, therefore early or prolonged distractions can have negative long-term effects (Benitez et al., 2017). The reward systems used by AI tools (i.e., rapid feedback, little resistance, and expected outcomes) create an inclination toward ease versus depth. When ease is attained with less effort (e.g., difficulty in formulating a question), one may discontinue engaging in high-level thinking. These patterns of attentional adaptation under AI influence set the stage for understanding how developing minds, particularly adolescents, navigate delegated cognition. Cognitive offloading impacts all age ranges; however, it is possible that cognitive offloading has a greater impact on individuals at developmental stages where their Executive Functions are continuing to develop (Meunier-Duperray et al., 2025). Therefore, while there are many different types of developmental stages that exist in terms of how the brain develops and matures, adolescence represents a unique example of a developmental stage -where both the substitutes and disruptions of offloading can have significant and lasting impacts on the individual's cognitive abilities and identity formation (Bai et al., 2023). During adolescence, many adolescents use AI technology for both academic and recreational uses; therefore, they are often among the first generation of \"early adopters\" of delegated cognition. The core executive functions (i.e., planning, impulse control, and self-regulation), which are the foundation of many of the cognitive processes necessary for effective learning and decisionmaking, are still developing throughout adolescence (Iley & Medimorec, 2024). Therefore, relying consistently on AI to either generate, organize, or evaluate information may interfere with the normal maturation process of these skills. This type of phenomenon represents what we have termed a developmental displacement effect, which refers to a situation where one of the fundamental cognitive processes (in this case, internal processing) is externally displaced prior to achieving internal mastery (X. Sun, 2024). There are now empirical studies that have demonstrated this phenomenon. For example, a study by Sun et al. (2024) found that heavy AI use in school-related tasks resulted in lower levels of selfmonitoring and poorer metacognitive accuracy over time. The results of this study represent one of the examples of the Disruptive Offloading level of our taxonomy, which involves the substitution of automation for internal regulation and reflection. In addition to the negative impact that premature delegation can have on short-term learning, it also can result in delayed development of independent cognitive agency, which is an important aspect of both autonomy and motivation. Therefore, framing adolescence as a specific example to illustrate our points does not limit, but instead supports our position that the psychological consequences of cognitive offloading are developmentally graded, and that understanding these gradients is essential to creating educational and technological systems that foster -and do not impede -mental independence and selfreliance. These developmental differences highlight why a structured taxonomy of cognitive offloading is necessary-to clarify when delegation supports growth and when it begins to undermine cognitive autonomy. Cognitive offloading is not a homogeneous process, and its psychological effects depend on the number of internal operations replaced and which cognitive operations are operant. Drawing on previous literature, we present a taxonomy which separates three kinds of offloading-assistive, substitutive and disruptive-and relates each type to the different basic domains of cognition: memory, metacognition, attention, and learning autonomy. (Jose et al., 2025). Supports focus by reducing overload without fragmenting attention (Bai et al., 2023). Strengthens autonomy through scaffolding; tool remains under conscious control. Encoding and retrieval decline when AI provides ready answers. (Risko & Gilbert, 2016) Creates an illusion of competence; users overestimate understanding. (Tezer, 2025) Promotes shallow engagement or multitasking (Jose et al., 2025). Reduces agency as effort shifts to the system rather than the self (Bai et al., 2023). Long-term recall and reconstruction skills erode through chronic reliance. Self-monitoring diminishes; reflection loops collapse. (Jose et al., 2025) Attention becomes externally driven and rewardseeking (Murtaza et al., 2022). Undermines selfregulation, fostering dependency and passivity (Murtaza et al., 2022). The three types of assistive off-loading that occur are in-line with the principles of scaffolded learning as they provide an increase in task performance with a continued level of internal engagement by the learner. Substitute off-loading has identified the presence of measurable cognitive cost associated with using off-loads. This finding is consistent with research concerning the Google Effect and the reduction in semantic effort (Kelly & Risko, 2022;Sparrow et al., 2011). Disruptive off-loading is a form of off-loading which results in a qualitatively different type of impact than either of the two other forms of off-loading. Specifically, Disruptive off-loading results in an undermining of metacognitive accuracy and sustained attention as well as creating a higher risk of cognitive disengagement among developing minds (J. Sun et al., 2024b). Using this taxonomy allows researchers to develop a theoretical framework to examine how technology is used to delegate tasks, as well as when the use of technology for delegating tasks is likely to be beneficial or detrimental to learners' cognitive development. In addition, future empirical studies will be able to operationalize the levels of off-loading, to help define at what point in time each of the three levels of off-loading result in an increase in task completion, but also an increase in cognitive costs, and to ultimately guide educators in designing responsible and effective technologies for supporting learners.A visual overview of the proposed taxonomy is presented in Figure 1 The figure illustrates the continuum of cognitive offloading from assistive to disruptive forms, showing how increasing external automation progressively reduces internal control. Each level interacts with four core cognitive domains-memory, metacognition, attention, and learning autonomy-indicating that as offloading becomes more substitutive or disruptive, dependence on internal processes declines. Designers will have to consider both what current AI systems enable as well as what they might replace when AI becomes integrated into our day-to-day decision making. As it relates to psychology, one of the primary concerns has been the potential for AI based decision support tools to gradually reduce the amount of effortful thinking required of users through their very nature as being low-friction and fast to produce results. Cognitive Load Theory (Sweller, 1988), for example, stresses the importance of achieving a cognitive \"balance\" of mental effort in order to optimize learning. Self-Determination Theory (Deci & Ryan, 2013), on the other hand, emphasizes that users require both competence and autonomy in order to develop motivationally and psychologically. If AI-based design consistently thwart this \"cognitive balance,\" then the likelihood increases that AI-based design could create an environment that encourages efficiency at the expense of personal growth and development. In order to promote cognitive sustainability, AI-based interfaces need to incorporate \"constructive friction\" (Estaphan et al., 2025) -features that momentarily halt user interactions and prompt users to reflect upon their thoughts and/or recall past experiences. For example, AI-based interfaces could utilize delayed automatic suggested responses, confidence rating mechanisms, or brief prompts for minimal reflection before presenting AI-generated content. While these types of interface features may assist in maintaining cognitive engagement with users, they do so without hindering accessibility. Therefore, future research needs to assess how these seemingly minor design decisions affect cognitive processes in educational and health care environments, where internal agency is most important. In order to diminish reliance on AI, all future psychological interventions will focus on utilizing internal cognitive approaches that support a variety of cognitive processes. The following methods are examples of cognitive interventions that provide evidence of cognitive control; metacognitive training (Hertzog & Dunlosky, 2011), retrieval based learning and productive struggle. All digital literacy efforts should focus on providing more than technical ability. Efforts to develop \"AI aware cognition\" -the ability to identify when to use AI and when to continue with an effort-will foster learning resilience in an increasingly AI-enriched environment. While Cognitive Offloading is an intuitive and adaptable feature of human intelligence, it now represents a significant escalation in terms of frequency, scale, and psychological impact as a result of AI tools. The proposed conceptual framework identifies three forms of cognitive offloading (assistive, substitutive, and disruptive) to help clarify the ways in which delegating tasks can either support, replace, or diminish cognitive integrity. While the nature of the relationship between offloading and cognitive integrity is not directly relevant to the type of offloading occurring (i.e., assistive, substitutive, etc.), the degree to which individuals are aware of their actions and the extent to which they engage in such behavior are both crucial factors. As we move through the four domains of memory, metacognition, attention and learning autonomy, the potential risks associated with offloading without purposeful consideration of the consequences become increasingly apparent. The cognitive tools that replace rather than enhance internal cognitive effort, also modify user's conceptions of task difficulty and distort perceptions of competence. Although adolescence presents a prime example of the potential for early delegation to impede the development of self-regulation and independent thought, these characteristics are not unique to adolescents; they represent a broad human tendency towards convenient cognition. Psychologically speaking, these findings suggest a transition from a focus on the benefits of intelligent systems to the need for a new paradigm of cognitive sustainability; i.e., designing technologies and learning environments that preserve the effortful aspects of mental processing, promote reflection, and foster agency. Intelligent systems must therefore be judged not solely based upon their performance, but based on their impact on the quality of human thought surrounding that performance (Norman, 2024). There are many ways to encourage users to pause and reflect, including using interface features such as delayed suggestions, confidence checks, or reflection prompts, as well as integrating metacognitive training and retrieval-based learning into educational practices, to improve users' abilities to differentiate between times when to delegate and times when to continue the effortful mental work. Ultimately, the future of human cognition in a world saturated with artificial will depend on the of both technological and As we increasingly on to more of our mental the fundamental question much of our thinking should our In this framework the need for that reflection rather than passive reliance. should for cognitive sustainability, that AI systems are designed to not replace, human learning and",
+      "openalex_id": "W4417024233",
+      "openalex_type": "article",
+      "referenced_works_count": 25,
+      "categories": [
+        "replication",
+        "dissent",
+        "recent"
+      ],
+      "source_api": "openalex",
+      "search_angles": [
+        "application",
+        "replication"
+      ],
+      "record_id": "cr_71a9c7f3068f5bf54dca2485"
+    },
+    {
       "title": "Paradoxical effects of testing: Retrieval enhances both accurate recall and suggestibility in eyewitnesses.",
       "authors": [
         "Jason C. K. Chan",
@@ -3255,36 +3390,6 @@
       "record_id": "cr_ccabf4c984e3f662fb4662bf"
     },
     {
-      "title": "Outsourcing cognition: the psychological costs of AI-era convenience",
-      "authors": [
-        "Binny Jose",
-        "Deepak Joseph",
-        "Visakh Mohan",
-        "Elizabeth A. Alexander",
-        "Subi K. Varghese",
-        "Abhijith Roy"
-      ],
-      "year": 2025,
-      "venue": "Frontiers in Psychology",
-      "doi": "10.3389/fpsyg.2025.1645237",
-      "citations": 67,
-      "abstract": "While AI technology is increasingly integrated into all aspects of thinking, learning, and decisionmaking, the technologies supporting those processes are going from simply enhancing our cognitive abilities to changing them. Such technologies as generative writing, searching for information on the Internet, voice recognition systems, and adaptive tutoring systems; all have made possible unprecedented efficiency in doing so. However, the increasing use of such technology has raised questions about the relationship between the field of psychology and the impact of such technology. In particular, if the need to remember, to think about what we have done, or to engage in higher order thought is lessened by the use of AI technology, then are we creating a culture of convenience that reduces our ability to be resilient cognitively? This article examines the developing trend of \"cognitive off-loading\" through the use of AI technology, and the implications for the memory, attention, metacognition, and identity domains that collectively define cognitive autonomy. The approach of this article is integration; that combines current findings in cognitive offloading with existing psychological theories related to memory, metacognition and motivation. A systematic taxonomy of different forms of offloading is analyzed, distinguishing between assistive, substitutive, and disruptive forms of delegating tasks, and examining the psychological costs associated with each. This paper, as an Opinion Article aims to synthesize emerging psychological frameworks and empirical findings on cognitive offloading to propose an integrative conceptual taxonomy. Cognitive offloading refers to using external tools to ease internal cognitive demands. Classic research such as the \"Google Effect\" demonstrated that when people expect information to be easily accessible online, they are less likely to remember it themselves (Sparrow et al., 2011). Later replication studies revealed that people tend to remember where information is stored rather than what it is (Camerer et al., 2016). Building on these findings, Risko and Gilbert (2016) argued that digital technologies not only alter memory but also redistribute attention and mental effort. More recent work extends this to AI tools, showing shifts in memory encoding, problem-solving strategies, and even goal formation (Grinschgl & Neubauer, 2022). The research shows there is a spectrum of how much an external aid will affect someone's cognition (assistive, substitutive and sometimes disruptive). Assistive offloading happens when technology helps cognition but does not interfere with cognition (example would be reminders apps or digital sticky note reminders for memory cues). Substitutive offloading occurs when technology replaces cognition; examples include auto-suggest or predictive search which reduces cognitive processing, thus also reducing the amount of cognitive energy applied to the original source material. Disruptive offloading is the same as substitutive offloading, however, it encourages a paradigm of passive interaction where one loses their ability to mentally control what they think about and the ability to reflect upon what they think about through automated results. Eventually regular reliance on AI for basic cognitive tasks, over time, can cause the relationship between external help and internal mental control to become unbalanced. In turn, the type of thinking people develop can become optimized for speed rather than comprehension. Understanding the differences in levels of influence for technology is important in determining when a person relies on technology to assist their cognition versus when technology substitutes for cognition. Historically, cognition was supplemented by tools like notebooks or calculators. These served as scaffolds-tools external to cognition but that facilitated greater internal processing. Contemporary AI tools, however, circumvent as opposed to augment internal cognition. Models like ChatGPT aid in essay writing, choice making, and problem solving and operate as cognitive surrogates rather than as scaffolds providing ready-made solutions. Unlike the past generation of instruments that required the active participation of the user, and a high level of critical and reflective thought to produce original output; generative AI systems are able to automatically generate output with minimal need for ideation or reflection on part of the user. An example is the difference between an outline software that assists the user in creating ideas, and an AI tool capable of producing a full essay without the need for any thought at all. Users who start with AI generated work may avoid some of the important cognitive processes that occur when writing, such as synthesizing new thoughts, or revising existing ones (Huff & Ulakçı, 2024). These lost cognitive processes can also cause the loss of neural pathways associated with higher order thought over time, particularly if the user uses the AI tools frequently and with no discretion. The use of cognitive offloading is detrimental to the ability to remember information long-term (Lu et al., 2020), as well as the willingness to become engaged in content (Kelly & Risko, 2022) because individuals will have an expectation that the information is being held outside of themselves and therefore will be less likely to commit it to memory. A relationship exists between excessive use of artificially generated answers in educational environments, and surface-level learning, poor self-evaluation, and shallow conceptual understanding (Chiu, 2024). Furthermore, the retrieval process -a critical component of durable learning (Karpicke & Blunt, 2011)-will most certainly be avoided if a learner relies on artificial intelligence-based explanations for their work instead of generating the knowledge through independent means. AI systems that are designed to emphasize correct answers at the expense of cognitive expenditure may also facilitate this trend, and encourage learners to move away from the pursuit of expertise toward the production of answers. Together, these patterns of digital memory use reveal that offloading rarely affects recall in isolation; it reshapes how attention is allocated to information in the first place. Cognitive offloading is successful based on metacognitive regulation -The ability to observe and control when and how you are going to offload your cognitive workload. The AI system creates an illusion of competence and contributes to a user overestimating their awareness of what was generated and/or reviewed by the AI system. As a result, introspection accuracy and user control decrease (Hoch et al., 2023). Both decreased introspection accuracy and user control impede adolescents and young adults whose executive functioning has not yet been developed (Iley & Medimorec, 2024;X. Sun, 2024). The results of research conducted using Judgment Of Learning (JOL) tests reveal that users typically overestimate the amount of knowledge they possess regarding the output produced by an AI (Hu et al., 2019). This miscalibration may reduce the need for feedback loop revisions, and therefore limit the depth of learning. In addition, as AI continues to eliminate ambiguity, the users will become increasingly intolerant of ambiguity -reducing the developmental potential of epistemological resilience. As metacognitive regulation becomes increasingly externalized, the broader question arises of how such dependency influences sustained attention and the capacity for self-directed learning. As people routinely use AI tools for their everyday needs, their mental expectations about how much effort is required to accomplish something are altered. As an example, when there is an abundance of accessible information, what constitutes \"effort\" becomes elevated. In addition, as AI tools become easier to use and provide instant gratification, many will choose to avoid those activities that appear to require higher levels of cognitive engagement. Research has demonstrated that frequent exposure to digital multitasking and continuous availability of information negatively affect sustained attention and cognitive flexibility. Multitasking in a digital environment creates an unstable state of affairs among the various attentional networks. This instability makes maintaining focus and adapting to changing cognitive requirements more difficult (Lee & Schumacher, 2024). On the other hand, while some individuals may rapidly respond to a multitude of tasks simultaneously, research indicates these same individuals make more mistakes and demonstrate poorer attentional control (Figueroa et al., 2014). Developmentally-based research also supports the idea that sustained attention is fundamental to developing cognitive flexibility, therefore early or prolonged distractions can have negative long-term effects (Benitez et al., 2017). The reward systems used by AI tools (i.e., rapid feedback, little resistance, and expected outcomes) create an inclination toward ease versus depth. When ease is attained with less effort (e.g., difficulty in formulating a question), one may discontinue engaging in high-level thinking. These patterns of attentional adaptation under AI influence set the stage for understanding how developing minds, particularly adolescents, navigate delegated cognition. Cognitive offloading impacts all age ranges; however, it is possible that cognitive offloading has a greater impact on individuals at developmental stages where their Executive Functions are continuing to develop (Meunier-Duperray et al., 2025). Therefore, while there are many different types of developmental stages that exist in terms of how the brain develops and matures, adolescence represents a unique example of a developmental stage -where both the substitutes and disruptions of offloading can have significant and lasting impacts on the individual's cognitive abilities and identity formation (Bai et al., 2023). During adolescence, many adolescents use AI technology for both academic and recreational uses; therefore, they are often among the first generation of \"early adopters\" of delegated cognition. The core executive functions (i.e., planning, impulse control, and self-regulation), which are the foundation of many of the cognitive processes necessary for effective learning and decisionmaking, are still developing throughout adolescence (Iley & Medimorec, 2024). Therefore, relying consistently on AI to either generate, organize, or evaluate information may interfere with the normal maturation process of these skills. This type of phenomenon represents what we have termed a developmental displacement effect, which refers to a situation where one of the fundamental cognitive processes (in this case, internal processing) is externally displaced prior to achieving internal mastery (X. Sun, 2024). There are now empirical studies that have demonstrated this phenomenon. For example, a study by Sun et al. (2024) found that heavy AI use in school-related tasks resulted in lower levels of selfmonitoring and poorer metacognitive accuracy over time. The results of this study represent one of the examples of the Disruptive Offloading level of our taxonomy, which involves the substitution of automation for internal regulation and reflection. In addition to the negative impact that premature delegation can have on short-term learning, it also can result in delayed development of independent cognitive agency, which is an important aspect of both autonomy and motivation. Therefore, framing adolescence as a specific example to illustrate our points does not limit, but instead supports our position that the psychological consequences of cognitive offloading are developmentally graded, and that understanding these gradients is essential to creating educational and technological systems that foster -and do not impede -mental independence and selfreliance. These developmental differences highlight why a structured taxonomy of cognitive offloading is necessary-to clarify when delegation supports growth and when it begins to undermine cognitive autonomy. Cognitive offloading is not a homogeneous process, and its psychological effects depend on the number of internal operations replaced and which cognitive operations are operant. Drawing on previous literature, we present a taxonomy which separates three kinds of offloading-assistive, substitutive and disruptive-and relates each type to the different basic domains of cognition: memory, metacognition, attention, and learning autonomy. (Jose et al., 2025). Supports focus by reducing overload without fragmenting attention (Bai et al., 2023). Strengthens autonomy through scaffolding; tool remains under conscious control. Encoding and retrieval decline when AI provides ready answers. (Risko & Gilbert, 2016) Creates an illusion of competence; users overestimate understanding. (Tezer, 2025) Promotes shallow engagement or multitasking (Jose et al., 2025). Reduces agency as effort shifts to the system rather than the self (Bai et al., 2023). Long-term recall and reconstruction skills erode through chronic reliance. Self-monitoring diminishes; reflection loops collapse. (Jose et al., 2025) Attention becomes externally driven and rewardseeking (Murtaza et al., 2022). Undermines selfregulation, fostering dependency and passivity (Murtaza et al., 2022). The three types of assistive off-loading that occur are in-line with the principles of scaffolded learning as they provide an increase in task performance with a continued level of internal engagement by the learner. Substitute off-loading has identified the presence of measurable cognitive cost associated with using off-loads. This finding is consistent with research concerning the Google Effect and the reduction in semantic effort (Kelly & Risko, 2022;Sparrow et al., 2011). Disruptive off-loading is a form of off-loading which results in a qualitatively different type of impact than either of the two other forms of off-loading. Specifically, Disruptive off-loading results in an undermining of metacognitive accuracy and sustained attention as well as creating a higher risk of cognitive disengagement among developing minds (J. Sun et al., 2024b). Using this taxonomy allows researchers to develop a theoretical framework to examine how technology is used to delegate tasks, as well as when the use of technology for delegating tasks is likely to be beneficial or detrimental to learners' cognitive development. In addition, future empirical studies will be able to operationalize the levels of off-loading, to help define at what point in time each of the three levels of off-loading result in an increase in task completion, but also an increase in cognitive costs, and to ultimately guide educators in designing responsible and effective technologies for supporting learners.A visual overview of the proposed taxonomy is presented in Figure 1 The figure illustrates the continuum of cognitive offloading from assistive to disruptive forms, showing how increasing external automation progressively reduces internal control. Each level interacts with four core cognitive domains-memory, metacognition, attention, and learning autonomy-indicating that as offloading becomes more substitutive or disruptive, dependence on internal processes declines. Designers will have to consider both what current AI systems enable as well as what they might replace when AI becomes integrated into our day-to-day decision making. As it relates to psychology, one of the primary concerns has been the potential for AI based decision support tools to gradually reduce the amount of effortful thinking required of users through their very nature as being low-friction and fast to produce results. Cognitive Load Theory (Sweller, 1988), for example, stresses the importance of achieving a cognitive \"balance\" of mental effort in order to optimize learning. Self-Determination Theory (Deci & Ryan, 2013), on the other hand, emphasizes that users require both competence and autonomy in order to develop motivationally and psychologically. If AI-based design consistently thwart this \"cognitive balance,\" then the likelihood increases that AI-based design could create an environment that encourages efficiency at the expense of personal growth and development. In order to promote cognitive sustainability, AI-based interfaces need to incorporate \"constructive friction\" (Estaphan et al., 2025) -features that momentarily halt user interactions and prompt users to reflect upon their thoughts and/or recall past experiences. For example, AI-based interfaces could utilize delayed automatic suggested responses, confidence rating mechanisms, or brief prompts for minimal reflection before presenting AI-generated content. While these types of interface features may assist in maintaining cognitive engagement with users, they do so without hindering accessibility. Therefore, future research needs to assess how these seemingly minor design decisions affect cognitive processes in educational and health care environments, where internal agency is most important. In order to diminish reliance on AI, all future psychological interventions will focus on utilizing internal cognitive approaches that support a variety of cognitive processes. The following methods are examples of cognitive interventions that provide evidence of cognitive control; metacognitive training (Hertzog & Dunlosky, 2011), retrieval based learning and productive struggle. All digital literacy efforts should focus on providing more than technical ability. Efforts to develop \"AI aware cognition\" -the ability to identify when to use AI and when to continue with an effort-will foster learning resilience in an increasingly AI-enriched environment. While Cognitive Offloading is an intuitive and adaptable feature of human intelligence, it now represents a significant escalation in terms of frequency, scale, and psychological impact as a result of AI tools. The proposed conceptual framework identifies three forms of cognitive offloading (assistive, substitutive, and disruptive) to help clarify the ways in which delegating tasks can either support, replace, or diminish cognitive integrity. While the nature of the relationship between offloading and cognitive integrity is not directly relevant to the type of offloading occurring (i.e., assistive, substitutive, etc.), the degree to which individuals are aware of their actions and the extent to which they engage in such behavior are both crucial factors. As we move through the four domains of memory, metacognition, attention and learning autonomy, the potential risks associated with offloading without purposeful consideration of the consequences become increasingly apparent. The cognitive tools that replace rather than enhance internal cognitive effort, also modify user's conceptions of task difficulty and distort perceptions of competence. Although adolescence presents a prime example of the potential for early delegation to impede the development of self-regulation and independent thought, these characteristics are not unique to adolescents; they represent a broad human tendency towards convenient cognition. Psychologically speaking, these findings suggest a transition from a focus on the benefits of intelligent systems to the need for a new paradigm of cognitive sustainability; i.e., designing technologies and learning environments that preserve the effortful aspects of mental processing, promote reflection, and foster agency. Intelligent systems must therefore be judged not solely based upon their performance, but based on their impact on the quality of human thought surrounding that performance (Norman, 2024). There are many ways to encourage users to pause and reflect, including using interface features such as delayed suggestions, confidence checks, or reflection prompts, as well as integrating metacognitive training and retrieval-based learning into educational practices, to improve users' abilities to differentiate between times when to delegate and times when to continue the effortful mental work. Ultimately, the future of human cognition in a world saturated with artificial will depend on the of both technological and As we increasingly on to more of our mental the fundamental question much of our thinking should our In this framework the need for that reflection rather than passive reliance. should for cognitive sustainability, that AI systems are designed to not replace, human learning and",
-      "openalex_id": "W4417024233",
-      "openalex_type": "article",
-      "referenced_works_count": 25,
-      "categories": [
-        "replication",
-        "dissent",
-        "recent"
-      ],
-      "source_api": "openalex",
-      "search_angles": [
-        "application",
-        "replication"
-      ],
-      "record_id": "cr_71a9c7f3068f5bf54dca2485"
-    },
-    {
       "title": "Introduction: Historians and Historical Reconciliation",
       "authors": [
         "Elazar Barkan"
@@ -3319,7 +3424,7 @@
       "year": 2013,
       "venue": "Journal of Cognitive Neuroscience",
       "doi": "10.1162/jocn_a_00418",
-      "citations": 62,
+      "citations": 63,
       "abstract": "Although investigations of memory and the dynamics of ERP components and neural oscillations as assessed through EEG have been well utilized, little research into the volitional nature of suppression over memory retrieval have used these methods. Oscillation analyses conducted on the Think/No-Think (TNT) task and volitional suppression of retrieval are of interest to broaden our knowledge of neural oscillations associated not only during successful memory retrieval but also when retrieval is unwanted or suppressed. In the current study, we measured EEG during a TNT task and performed ERP and EEG spectral power band analyses. ERP results replicated other researchers' observations of increases in 500-800 msec parietal effects for items where retrieval was instructed to be elaborated compared with being suppressed. Furthermore, EEG analyses indicated increased alpha (8-12 Hz) and theta (3-8 Hz) oscillations across parietal electrodes for items that were instructed to be suppressed versus those to be elaborated. Additionally, during the second half of the experiment (after repeated attempts at control), increases in theta oscillations were found across both frontal and parietal electrodes for items that were instructed to be suppressed and that were ultimately forgotten versus those ultimately remembered. Increased alpha power for items that were instructed to be suppressed versus elaborated may indicate reductions of retrieval attempts or lack of retrieval success. Increased theta power for items that were instructed to be suppressed versus elaborated may indicate increased or prolonged cognitive control to monitor retrieval events.",
       "openalex_id": "W2086488340",
       "openalex_type": "article",
@@ -4084,6 +4189,28 @@
       "record_id": "cr_9cea2ea33aee67316c79a14b"
     },
     {
+      "title": "Self-referent encoding facilitates memory binding in young children: New insights into the self-reference effect in memory development",
+      "authors": [
+        "Glenda Andrews",
+        "Karen A. Murphy",
+        "Michele Dunbar"
+      ],
+      "year": 2020,
+      "venue": "Journal of Experimental Child Psychology",
+      "doi": "10.1016/j.jecp.2020.104919",
+      "citations": 27,
+      "abstract": null,
+      "openalex_id": "W3040674511",
+      "openalex_type": "article",
+      "referenced_works_count": 35,
+      "categories": [],
+      "source_api": "openalex",
+      "search_angles": [
+        "replication"
+      ],
+      "record_id": "cr_a2eb1ddc4d045649f573f5ce"
+    },
+    {
       "title": "How the Brain Thinks in Autism: Implications for Language Intervention",
       "authors": [
         "Diane L. Williams",
@@ -4103,28 +4230,6 @@
         "application"
       ],
       "record_id": "cr_ac9082bddb5ad2ec00a24c6e"
-    },
-    {
-      "title": "Self-referent encoding facilitates memory binding in young children: New insights into the self-reference effect in memory development",
-      "authors": [
-        "Glenda Andrews",
-        "Karen A. Murphy",
-        "Michele Dunbar"
-      ],
-      "year": 2020,
-      "venue": "Journal of Experimental Child Psychology",
-      "doi": "10.1016/j.jecp.2020.104919",
-      "citations": 25,
-      "abstract": null,
-      "openalex_id": "W3040674511",
-      "openalex_type": "article",
-      "referenced_works_count": 36,
-      "categories": [],
-      "source_api": "openalex",
-      "search_angles": [
-        "replication"
-      ],
-      "record_id": "cr_a2eb1ddc4d045649f573f5ce"
     },
     {
       "title": "Configural Processing in Memory Retrieval: Multiple Cues and Ensemble Representations",
@@ -4449,6 +4554,30 @@
       "record_id": "cr_39ada4e9263ecec49b688deb"
     },
     {
+      "title": "Raloxifene Improves Cognition in Schizophrenia: Spurious Result or Valid Effect?",
+      "authors": [
+        "Thomas Wesley Weickert",
+        "Cynthia Shannon Weickert"
+      ],
+      "year": 2017,
+      "venue": "Frontiers in Psychiatry",
+      "doi": "10.3389/fpsyt.2017.00202",
+      "citations": 18,
+      "abstract": "Schizophrenia is a heterogeneous disorder characterized by psychotic symptoms and disabling cognitive deficits. The cognitive deficits may appear early in the illness prior to psychosis and are related to functional disability. Currently, there are no approved treatments to restore cognitive abilities in schizophrenia. Thus, there is an urgent unmet need: to reverse cognitive impairments in people with schizophrenia which may also ameliorate social and vocational difficulties. Despite many failed clinical trials of cognitive treatments in schizophrenia, there are some potential candidates. Four clinical trials, including one by our own group, have reported the effects of the selective estrogen receptor modulator (SERM) raloxifene as an adjunctive treatment for symptom severity reduction and cognitive restoration in schizophrenia [1-4]. Two [1-2] out of these four studies have shown cognitive benefits of adjunctive raloxifene treatment. In one study, oral administration of 60 mg daily raloxifene treatment improved memory and executive function in postmenopausal women with schizophrenia [1] and in our study, oral administration of 120 mg daily raloxifene improved attention and verbal memory in men and women with schizophrenia [2]. In a series of three additional reports based on patients who were part of our clinical trial showing a benefit of 120 mg daily raloxifene on verbal memory and attention in schizophrenia [2], we found that groups of 20 to 30 people with schizophrenia showed increased brain activity (cortex and hippocampus) during raloxifene treatment while performing different cognitive tasks (probabilistic association learning, emotional face recognition, and emotional word inhibition) [5-7]. However, two studies did not demonstrate cognitive benefits of orally administered, 120 mg daily raloxifene treatment in postmenopausal women with schizophrenia [3-4] casting some questions on the generalizability of the beneficial effects. Here, we critically assess some potential factors for discrepant results among these trials in relation to the effects of raloxifene administration on cognition in schizophrenia. As to why these study results may differ, Kulkarni and colleagues [3] suggest that “mixed sex analyses may not demonstrate the actual potential of hormone treatments such as raloxifene.\" This interpretation is unclear given that in our work [2] a mixed sex analysis revealed that oral raloxifene administration at 120 mg daily improved verbal memory and attention in both men and women with schizophrenia. Given that a raloxifene effect was demonstrated in a mixed sex sample, we suggest several alternative considerations as potential key differences between these raloxifene studies which may account for the discrepant findings. Comparison of the raloxifene trials reveals several design differences. While the cognitive tests used in Weickert et al. [2] and Kulkarni et al. [3] were not identical, the same cognitive domains (e.g., immediate and delayed verbal memory) using very similar assays (i.e., story/paragraph recall also known as logical memory) were assessed in both trials yielding different results: raloxifene benefits on verbal memory and attention in Weickert et al. [2] and a failure to find raloxifene benefits in Kulkarni et al. [3]. Although the Brief Assessment of Cognition in Schizophrenia battery [8] used in Weiser et al. [4] included list learning as a measure of verbal memory (which may be more dependent on working memory) and symbol coding as a measure of attention, which were different tests than those used in Weickert et al. [2] and Kulkarni et al. [3], these tests are generally thought to assess the same cognitive domains assessed in the other raloxifene trials. Thus, in one comparison, [2] versus [4], the tests were somewhat different while in the other comparison, [2] versus [3], the tests were more similar, yet both comparisons of the tests used in these trials assessed similar cognitive domains, but yielded different effects of raloxifene on cognition in schizophrenia. Given the similarity between the tests used in [2] versus [4], it seems unlikely that test differences would account for different outcomes among the studies. While other studies used a parallel group design [1,3,4], we used a cross-over design [2] (for further discussion on the advantages and disadvantages of between-subjects/parallel groups versus within-subjects/cross-over designs see [9]); however, we also analysed our data at 6 weeks of treatment (before the cross-over) using a parallel group design analysis. Our study [2] recruited both sexes, whereas other null effect trials [3-4] only assessed postmenopausal females. In the event that younger men with schizophrenia respond more robustly than older women with schizophrenia to the cognitive-enhancing effects of raloxifene, a male only or a mixed sex analysis (rather than a female only analysis) could be advantageous towards finding an effect. Another factor pertains to the number of participants evaluated. In our parallel group analyses, we had a relatively larger sample (raloxifene n = 40, placebo n = 39) [2] than Kulkarni and colleagues (raloxifene n = 26, placebo n = 30) [3], but a smaller sample than Weiser and colleagues (raloxifene n = 92, placebo n = 85) [4]. The Kulkarni and colleagues sample size [3] may have been insufficient to detect significant raloxifene effects on cognition; although Huerta-Ramos and colleagues [1] found raloxifene-related cognitive benefits in a small sample of postmenopausal women with schizophrenia (raloxifene n = 16, placebo n = 17), while Weiser et al. [4] did not obtain a raloxifene benefit in a substantially larger sample of postmenopausal women with schizophrenia. Thus, overall these findings suggest that analysis and sample size factors may not account for differences in trial outcomes. Other important considerations are related to dose (60 mg/day versus 120 mg/day) and duration of treatment. Other trials showing no raloxifene effects on cognition administered 120 mg/day of raloxifene for longer durations (12 or 16 weeks) [3-4] than our trial in which raloxifene was administered at 120 mg/day for 6 weeks [2]. In contrast to other longer duration treatment trials showing no cognitive benefit following 12 or 16 weeks of raloxifene treatment [3-4], Huerta-Ramos and colleagues reported cognitive benefits of 60 mg daily raloxifene after 12 weeks of treatment [1]. A longer treatment duration may be more likely to reveal beneficial effects; however, our trial showed sustained cognitive benefits with a shorter treatment duration [2], suggesting that treatment duration differences alone are not likely to explain the differential raloxifene effects on cognition. However, a combination of treatment duration and dosage may explain the differences among trials, with a lower dosage over a longer duration or higher dosage over a shorter duration yielding beneficial cognitive effects of raloxifene. Another important factor that could potentially explain differential cognitive effects of raloxifene pertains to the age of the participants. The mean patient age of 53 years [3] and 56 years [4] was substantially older than the mean age of 35 years old in our trial [2]. Raloxifene administration in a younger sample may elicit a greater raloxifene cognitive response [2]; although the Huerta-Ramos and colleagues trial did demonstrate cognitive improvement with raloxifene in older women with schizophrenia [1]. Thus, similarities of participant age between the null effect trials [3-4] and the Huerta-Ramos et al. [1] trial suggests that participant age may not contribute to the differential effects demonstrated among the studies. Perhaps the most critical factor pertains to symptom severity scores at time of recruitment into each trial. Studies targeting symptom severity reduction usually recruit severely symptomatic patients [10]. Trials that failed to show cognitive benefits of raloxifene had mean PANSS positive, negative, general and total symptom severity scores of: 18, 20, 40, and 78, [3] and 24, 27, 52, 103 [4] respectively which were clearly higher than trials showing raloxifene cognitive benefits in which participants had substantially lower mean PANSS scores (15, 14, 31, 60) [2] and (10, 22, 30, 62) [1]. Thus, it is the baseline symptom severity scores on which the trials that failed to show cognitive benefits of raloxifene [3-4] and other raloxifene trials showing cognitive benefits [1-2] specifically diverge, and it is the baseline symptom severity which we propose would be the key factor influencing the differential treatment effects among the trials. High symptom severity ratings would be expected to favour finding raloxifene effects on symptom severity reduction over cognitive benefits [10]. In studies designed to test drugs for benefits on cognition, symptom severity (especially positive and general symptom severity) should not be acute and severe, but instead, symptom severity should optimally be constrained to a reduced and relatively stable level. It is important to note that even when the symptom severity is reduced, patients still display substantial and enduring cognitive deficits [2]. However, minimizing symptom severity during the sample selection/recruitment process would impair the ability to detect symptom severity reduction with raloxifene (or other) treatments [10]. In support of this key design difference, we found that raloxifene improves cognition but did not significantly influence symptom severity [2]. Thus, these clinical trials of raloxifene in people with schizophrenia [1-4] generally found effects on symptoms and cognition in schizophrenia as would be expected (although one trial [4] failed to find significant symptom severity reduction) given the very important clinical differences (especially symptom severity at intake) that exist as outlined above. Therefore, these trials [1-4] may all be correct and both the reduction in symptoms and cognitive improvement could both be accurate and reproducible if similar methods and designs are used to replicate these trials. However, as noted, the evidence for raloxifene cognitive benefits in schizophrenia to date is somewhat mixed and not conclusive. Thus, further studies in larger samples, using baseline symptom severity to target appropriate (symptom or cognitive) outcome measures, would be warranted to replicate existing reports and identification of responder characteristics may be useful to address heterogenous treatment response. Given careful screening/monitoring to prevent adverse events, raloxifene may be useful for either cognitive restoration or symptom severity reduction in schizophrenia, or possibly even both. In writing this critique, we hope to generate further hypotheses (e.g., regarding dosage, treatment duration, and baseline symptom severity levels) that can be tested to better determine the effects of raloxifene treatment on cognition in schizophrenia. Further research on estrogen and estrogen-based treatments (such as SERMs), may reveal other related compounds with the dual benefits for cognition and symptoms in schizophrenia. Given that the cognitive deficits of schizophrenia are related to functional disability and have been generally unresponsive to various treatments, a treatment such as the SERM raloxifene showing medium to large effect sizes of .64 [2] that can normalize performance and brain activity [5, 7] provides encouraging support for further studies of raloxifene to restore cognitive abilities in people with schizophrenia.",
+      "openalex_id": "W2757425553",
+      "openalex_type": "article",
+      "referenced_works_count": 9,
+      "categories": [
+        "replication",
+        "dissent"
+      ],
+      "source_api": "openalex",
+      "search_angles": [
+        "replication"
+      ],
+      "record_id": "cr_c2827720c0530e05010d7c2f"
+    },
+    {
       "title": "Exploring the memory advantage for moving scenes",
       "authors": [
         "W. J. Matthews",
@@ -4636,6 +4765,29 @@
       "record_id": "cr_195b41c7f92bed21c92c7030"
     },
     {
+      "title": "RESIDUAL NEUROCOGNITIVE FEATURES OF ECSTASY USE: A RE‐INTERPRETATION OF HALPERN ET AL. (2011) CONSISTENT WITH SEROTONERGIC NEUROTOXICITY",
+      "authors": [
+        "Andrew C. Parrott"
+      ],
+      "year": 2011,
+      "venue": "Addiction",
+      "doi": "10.1111/j.1360-0443.2011.03437.x",
+      "citations": 15,
+      "abstract": "Halpern et al. 1 presented some interesting findings from a study of abstinent ecstasy users in Salt Lake City, USA. Their ecstasy group reported comparatively slight use of all psychoactive drugs, both legal and illicit, and were therefore different from the typical user who often takes a range of other drugs. Their control group comprised similar-aged occasional rave attendees, who had never taken ecstasy/3,4-methylenedioxymethamphetamine (MDMA) but had some slight use of other drugs. Halpern et al. 1 reported that ‘we failed to demonstrate marked residual cognitive effects in ecstasy users’, and in their Discussion they suggested that their findings ‘might instead reflect correctly that illicit ecstasy use, by itself, does not generally produce lasting residual neurotoxicity’. I would like to present a rather different interpretation of their findings, as I believe that their data are consistent with current knowledge about the adverse cognitive effects of MDMA and its neurotoxic properties. First, it should be noted that a number of previous studies have also found comparatively slight neurocognitive changes. In a comprehensive meta-analysis of the ecstasy and cognition literature, Rogers et al. 2 noted marked variation across studies. One of the tasks used by Halpern et al. 1 was digit span, and in the meta-analysis by Rogers et al. 2 their Figure 16 revealed a mixture of non-significant and significant changes, although the pooled data showed a significant overall impairment for ecstasy users compared to polydrug controls (P = 0.017). This same pattern emerged with many of the other cognitive tasks. For instance, with the composite index for verbal memory immediate recall (Fig. 21), several studies showed similar group means, others showed moderate significant impairments, while some showed more pronounced deficits. The pooled findings from the 27 published studies again showed a significant overall impairment, in comparison with polydrug control (P < 0.001). Rogers et al. 2 conducted a meta-analysis on seven dependent variables, and six of these showed significant deficits for ecstasy-exposed individuals: Rey Auditory Verbal Learning Test (RAVLT) immediate word recall, RAVLT delayed word recall, Rivermead Behavioural Memory Test (RBMT) immediate prose recall, RBMT delayed prose recall, digit span forwards and digit span backwards. The only measure where ecstasy users did not differ from controls was the National Adult Reading Test Intelligence Quotient (NART IQ) index, showing that the groups did not differ in basic intelligence (Table 4 in their reference 2). So what is causing this variance in findings; why have some studies found cognitive deficits whereas others have not? This was the key issue I addressed in an earlier MDMA review paper 3. In the introduction I noted that: ‘Recreational Ecstasy/MDMA users can experience a range of neuropsychobiological problems. In particular, they have been found to display functional deficits in neurocognitive test performance, altered cognitive-emotional information processing, raised psychiatric symptom profiles, disordered sleep, sexual dysfunctions, altered EEG patterns, modified event-related potentials, reduced immuno-competence, increased oxidative stress, and other psychobiological changes (list of 79 refereed papers—see original article). However amongst this extensive body of empirical data, most studies have also found that some groups/types of Ecstasy user were not impaired, or displayed deficits on just a few measures. Hence this same literature provides extensive evidence for unimpaired neuropsychobiological functioning. The topic for this review is to examine some of the factors which may be contributing to this variance in findings’. My main conclusion was that four key factors were important: life-time ecstasy/MDMA dosage, intensity of MDMA usage per session, environmental costimulation and other psychoactive drugs 3. With reference to life-time dosage, when life-time MDMA usage was below 50 occasions, overall group performance was generally not significantly impaired, whereas above that level it was often significantly impaired (pp. 148–149). In this regard, the median usage for Halpern et al.'s overall group was 43.5 occasions/life-time. With reference to the intensity of MDMA usage, multiple use or ‘bingeing’ tends to be more damaging, than lighter intermittent use 4, 5. This factor is difficult to gauge in Halpern's participants, because ecstasy usage rates per session were not presented. However, their volunteers seem to be at the careful end of the drug-usage spectrum. Their self-reported attendance at raves had a median of 98 occasions, so given a life-time usage of 43.5 occasions, for the majority of raves visits they were not on ecstasy. On these drug-free visits, they would not have experienced the 800% cortisol increase which occurs with dance-clubbers on MDMA, as cortisol levels remain unchanged when they go dance-clubbing off MDMA 6. Turning to polydrug aspects, the volunteers in Halpern et al. 1 reported a median life-time ‘alcohol intoxication’ of 10 occasions/life-time (intoxication being defined as four alcoholic drinks within 4 hours). Their life-time use of cannabis was also comparatively slight (median 10 ‘intoxications’ per life-time), and tobacco usage was minimal (cigarettes/day: median = 0; interquartile range = 0–0.3). Hence, the participants in Halpern et al. 1 seem to be relatively health-conscious, with relatively careful patterns of psychoactive drug usage. However, despite their light drug usage, the ecstasy users in Halpern et al. 1 still displayed significant neurocognitive deficits. Their Table 2 listed the following tasks with significant impairments, relative to controls: Wechsler Memory Scale spatial span forwards (P < 0.04), Wechsler Adult Intelligence Scale digit-substitution substitution (P < 0.02), Wechsler Adult Intelligence Scale vocabulary score (P < 0.01), Wechsler Adult Intelligence Scale digits backwards (P < 0.05) and grooved pegboard non-dominant hand (P < 0.02). These findings agree with many previous reports of impaired cognitive performance in drug-free recreational ecstasy/MDMA users 7-18. Hence, I would disagree with Halpern et al. 1 in their suggestion that: ‘More probably, such differences report chance associations—a phenomenon to be fully expected, given that we performed multiple comparisons without formal statistical correction’. The Halpern battery contained several tasks which were unimpaired, although some of these were simple measures which are not typically affected by MDMA (e.g. trail-making A, their reference 13). The absence of deficits in tasks such trail-making B and California Word Learning was, however, more surprising, as these types of frontal executive tasks and verbal memory tasks are often impaired 13-20. Halpern et al. 1 divided their sample into two subgroups, with moderate users defined as fewer than 50 life-time occasions, and heavy users defined as those with 50+ occasions. Against expectations, these two subgroups did not generally differ, and in some measures the moderate users were more impaired. Hence, they failed to replicate their earlier study 21, where only heavy ecstasy users showed significant impairments. The authors did note, however, that their heavier-user subgroup did not contain many heavy users—as only six of the 22 members of the heavy subgroup had taken MDMA on 150+ occasions. The life-time ecstasy usage rates for the two subgroups were also not presented, making their subgroup characteristics difficult to compare with other studies. Given a median usage for the overall sample of 43.5 occasions, the usage for their ‘moderate’ users would have been comparatively low. On the Revised Strategy Applications Test, Halpern et al. 1 reported a significant dose-related impairment, which was interpreted as indicating: ‘Poorer strategic self-regulation and hence perhaps greater reflection impulsivity (i.e. insufficient information gathering before launching into the task)’. This finding was very similar to that originally reported by Morgan 22, using the Matching Familiar Figures test. The ecstasy users were more rapid in their initial response, but made more errors than both non-user controls and polydrug user controls, with Morgan noting that this indicated greater behavioural impulsivity in ecstasy users. The reduction in cognitive control agrees with many other findings of significant deficits in executive processing, frontal planning, social intelligence, prospective (future planned) memory, problem solving and other aspects of higher cognition 7, 13, 15, 16, 19, 20. One novel and intriguing finding was on the grooved pegboard test. With the dominant hand, performance was unimpaired, confirming that the two subgroups were similar in basic psychomotor intelligence 1; yet with the non-dominant hand, ecstasy users were significantly slower than controls (P = 0.02). Furthermore, this deficit was dose-related, with heavy users being relatively more impaired (P = 0.003 versus controls). Halpern et al. 1 suggested that ‘the more robust difference on the grooved pegboard with the non-dominant hand in heavy users (Table 3) was due probably to chance’. However, I believe it may reflect a far more interesting and meaningful deficit. As noted earlier, the types of neurocognitive problem associated with MDMA often involve higher integrative skills. Simple basic cognitive skills are generally unimpaired, whereas tasks involving higher cognitive control are often impaired 3, 7, 15, 19, 20. With the dominant hand, the pegboard test requires simple over-learned psychomotor abilities; but when using the non-dominant hand, new unpractised skills come into play, and here higher cognitive control may become more important. Further ecstasy/MDMA studies with this intriguing measure would certainly seem warranted. Turning to the question of serotonergic neurotoxicity, Halpern et al. 1 suggested that that their relatively ‘modest’ performance deficits may have been be due to other confounds, and that ‘our findings indicate that the neurotoxicity of ecstasy use remains incompletely resolved’[note: median last ecstasy usage was 121 days, hence their findings are pertinent for the question of enduring toxicity]. There are, however, many neuroimaging studies which have found significant serotonergic deficits. In a review of this neuroimaging literature, Cowan 23 concluded that the most robust finding was a reduction in serotonin transporter (SERT) density. That review included several large studies, including those by McCann's group in the United States, Reneman's group in the Netherlands, Buchert's group in Germany and others. In a recent Canadian study, Kish et al. 13 has again confirmed extensive serotonergic neurotoxicity. In a comparison of 49 abstinent ecstasy users with 50 non-user controls, SERT binding was reduced significantly in every region of the cerebral cortex (reductions ranging from −19% to −46%) and hippocampus (−21%). These SERT reductions were associated statistically with cumulative life-time MDMA usage and maximum single-occasion use. These serotonergic deficits also remained after controlling for a wide range of potential confounds, including other psychoactive drug use. They also correlated significantly with various aspects of cognitive performance. This agrees with McCann et al. 10, who had earlier reported significant correlations between reduced SERT binding and neurocognitive deficits. In a functional magnetic resonance imaging (fMRI) study of adolescent ecstasy users, Jacobsen et al. 24 reported abnormal function of the left hippocampus during performance of a high-load working memory task. In an event-related potential study, Burgess et al. 25 showed that ecstasy users had a significantly reduced late-positive response in the left parietal cortex during performance of a word recognition task. These are just a selection of the empirical reports showing modified neural activity and/or neurocognitive changes. In conclusion, Halpern et al. 1 argued that the cognitive deficits they observed were relatively modest, and this supported the notion that MDMA was not really neurotoxic. I would like offer a completely different interpretation, and argue that their modest cognitive deficits are entirely congruent with current understandings about MDMA. In the bio-energetic stress model 3, 8, MDMA is seen as most damaging when taken intensively and cumulatively, and least damaging when taken intermittently and with minimal co stressors. The participants in Halpern's study seem to have been relatively careful in their usage of MDMA, with life-time rates which were not high, consumption patterns which were occasional rather than intensive, and with very limited use of other drugs. Yet even under these neuroprotective circumstances, Halpern and colleagues have shown that that MDMA is cognitively damaging. Far from refuting MDMA neurotoxicity, Halpern et al. 1 have confirmed its potential for causing neurobiological damage, even when taken carefully.",
+      "openalex_id": "W1520578825",
+      "openalex_type": "letter",
+      "referenced_works_count": 25,
+      "categories": [
+        "replication",
+        "dissent"
+      ],
+      "source_api": "openalex",
+      "search_angles": [
+        "replication"
+      ],
+      "record_id": "cr_b1e3fa6a1641660dbc2694d1"
+    },
+    {
       "title": "Visual Memory in Unilateral Spatial Neglect: Immediate Recall versus Delayed Recognition",
       "authors": [
         "E. Moreh",
@@ -4685,29 +4837,6 @@
         "replication"
       ],
       "record_id": "cr_213264da0d600505d80d2b03"
-    },
-    {
-      "title": "RESIDUAL NEUROCOGNITIVE FEATURES OF ECSTASY USE: A RE‐INTERPRETATION OF HALPERN ET AL. (2011) CONSISTENT WITH SEROTONERGIC NEUROTOXICITY",
-      "authors": [
-        "Andrew C. Parrott"
-      ],
-      "year": 2011,
-      "venue": "Addiction",
-      "doi": "10.1111/j.1360-0443.2011.03437.x",
-      "citations": 14,
-      "abstract": "Halpern et al. 1 presented some interesting findings from a study of abstinent ecstasy users in Salt Lake City, USA. Their ecstasy group reported comparatively slight use of all psychoactive drugs, both legal and illicit, and were therefore different from the typical user who often takes a range of other drugs. Their control group comprised similar-aged occasional rave attendees, who had never taken ecstasy/3,4-methylenedioxymethamphetamine (MDMA) but had some slight use of other drugs. Halpern et al. 1 reported that ‘we failed to demonstrate marked residual cognitive effects in ecstasy users’, and in their Discussion they suggested that their findings ‘might instead reflect correctly that illicit ecstasy use, by itself, does not generally produce lasting residual neurotoxicity’. I would like to present a rather different interpretation of their findings, as I believe that their data are consistent with current knowledge about the adverse cognitive effects of MDMA and its neurotoxic properties. First, it should be noted that a number of previous studies have also found comparatively slight neurocognitive changes. In a comprehensive meta-analysis of the ecstasy and cognition literature, Rogers et al. 2 noted marked variation across studies. One of the tasks used by Halpern et al. 1 was digit span, and in the meta-analysis by Rogers et al. 2 their Figure 16 revealed a mixture of non-significant and significant changes, although the pooled data showed a significant overall impairment for ecstasy users compared to polydrug controls (P = 0.017). This same pattern emerged with many of the other cognitive tasks. For instance, with the composite index for verbal memory immediate recall (Fig. 21), several studies showed similar group means, others showed moderate significant impairments, while some showed more pronounced deficits. The pooled findings from the 27 published studies again showed a significant overall impairment, in comparison with polydrug control (P < 0.001). Rogers et al. 2 conducted a meta-analysis on seven dependent variables, and six of these showed significant deficits for ecstasy-exposed individuals: Rey Auditory Verbal Learning Test (RAVLT) immediate word recall, RAVLT delayed word recall, Rivermead Behavioural Memory Test (RBMT) immediate prose recall, RBMT delayed prose recall, digit span forwards and digit span backwards. The only measure where ecstasy users did not differ from controls was the National Adult Reading Test Intelligence Quotient (NART IQ) index, showing that the groups did not differ in basic intelligence (Table 4 in their reference 2). So what is causing this variance in findings; why have some studies found cognitive deficits whereas others have not? This was the key issue I addressed in an earlier MDMA review paper 3. In the introduction I noted that: ‘Recreational Ecstasy/MDMA users can experience a range of neuropsychobiological problems. In particular, they have been found to display functional deficits in neurocognitive test performance, altered cognitive-emotional information processing, raised psychiatric symptom profiles, disordered sleep, sexual dysfunctions, altered EEG patterns, modified event-related potentials, reduced immuno-competence, increased oxidative stress, and other psychobiological changes (list of 79 refereed papers—see original article). However amongst this extensive body of empirical data, most studies have also found that some groups/types of Ecstasy user were not impaired, or displayed deficits on just a few measures. Hence this same literature provides extensive evidence for unimpaired neuropsychobiological functioning. The topic for this review is to examine some of the factors which may be contributing to this variance in findings’. My main conclusion was that four key factors were important: life-time ecstasy/MDMA dosage, intensity of MDMA usage per session, environmental costimulation and other psychoactive drugs 3. With reference to life-time dosage, when life-time MDMA usage was below 50 occasions, overall group performance was generally not significantly impaired, whereas above that level it was often significantly impaired (pp. 148–149). In this regard, the median usage for Halpern et al.'s overall group was 43.5 occasions/life-time. With reference to the intensity of MDMA usage, multiple use or ‘bingeing’ tends to be more damaging, than lighter intermittent use 4, 5. This factor is difficult to gauge in Halpern's participants, because ecstasy usage rates per session were not presented. However, their volunteers seem to be at the careful end of the drug-usage spectrum. Their self-reported attendance at raves had a median of 98 occasions, so given a life-time usage of 43.5 occasions, for the majority of raves visits they were not on ecstasy. On these drug-free visits, they would not have experienced the 800% cortisol increase which occurs with dance-clubbers on MDMA, as cortisol levels remain unchanged when they go dance-clubbing off MDMA 6. Turning to polydrug aspects, the volunteers in Halpern et al. 1 reported a median life-time ‘alcohol intoxication’ of 10 occasions/life-time (intoxication being defined as four alcoholic drinks within 4 hours). Their life-time use of cannabis was also comparatively slight (median 10 ‘intoxications’ per life-time), and tobacco usage was minimal (cigarettes/day: median = 0; interquartile range = 0–0.3). Hence, the participants in Halpern et al. 1 seem to be relatively health-conscious, with relatively careful patterns of psychoactive drug usage. However, despite their light drug usage, the ecstasy users in Halpern et al. 1 still displayed significant neurocognitive deficits. Their Table 2 listed the following tasks with significant impairments, relative to controls: Wechsler Memory Scale spatial span forwards (P < 0.04), Wechsler Adult Intelligence Scale digit-substitution substitution (P < 0.02), Wechsler Adult Intelligence Scale vocabulary score (P < 0.01), Wechsler Adult Intelligence Scale digits backwards (P < 0.05) and grooved pegboard non-dominant hand (P < 0.02). These findings agree with many previous reports of impaired cognitive performance in drug-free recreational ecstasy/MDMA users 7-18. Hence, I would disagree with Halpern et al. 1 in their suggestion that: ‘More probably, such differences report chance associations—a phenomenon to be fully expected, given that we performed multiple comparisons without formal statistical correction’. The Halpern battery contained several tasks which were unimpaired, although some of these were simple measures which are not typically affected by MDMA (e.g. trail-making A, their reference 13). The absence of deficits in tasks such trail-making B and California Word Learning was, however, more surprising, as these types of frontal executive tasks and verbal memory tasks are often impaired 13-20. Halpern et al. 1 divided their sample into two subgroups, with moderate users defined as fewer than 50 life-time occasions, and heavy users defined as those with 50+ occasions. Against expectations, these two subgroups did not generally differ, and in some measures the moderate users were more impaired. Hence, they failed to replicate their earlier study 21, where only heavy ecstasy users showed significant impairments. The authors did note, however, that their heavier-user subgroup did not contain many heavy users—as only six of the 22 members of the heavy subgroup had taken MDMA on 150+ occasions. The life-time ecstasy usage rates for the two subgroups were also not presented, making their subgroup characteristics difficult to compare with other studies. Given a median usage for the overall sample of 43.5 occasions, the usage for their ‘moderate’ users would have been comparatively low. On the Revised Strategy Applications Test, Halpern et al. 1 reported a significant dose-related impairment, which was interpreted as indicating: ‘Poorer strategic self-regulation and hence perhaps greater reflection impulsivity (i.e. insufficient information gathering before launching into the task)’. This finding was very similar to that originally reported by Morgan 22, using the Matching Familiar Figures test. The ecstasy users were more rapid in their initial response, but made more errors than both non-user controls and polydrug user controls, with Morgan noting that this indicated greater behavioural impulsivity in ecstasy users. The reduction in cognitive control agrees with many other findings of significant deficits in executive processing, frontal planning, social intelligence, prospective (future planned) memory, problem solving and other aspects of higher cognition 7, 13, 15, 16, 19, 20. One novel and intriguing finding was on the grooved pegboard test. With the dominant hand, performance was unimpaired, confirming that the two subgroups were similar in basic psychomotor intelligence 1; yet with the non-dominant hand, ecstasy users were significantly slower than controls (P = 0.02). Furthermore, this deficit was dose-related, with heavy users being relatively more impaired (P = 0.003 versus controls). Halpern et al. 1 suggested that ‘the more robust difference on the grooved pegboard with the non-dominant hand in heavy users (Table 3) was due probably to chance’. However, I believe it may reflect a far more interesting and meaningful deficit. As noted earlier, the types of neurocognitive problem associated with MDMA often involve higher integrative skills. Simple basic cognitive skills are generally unimpaired, whereas tasks involving higher cognitive control are often impaired 3, 7, 15, 19, 20. With the dominant hand, the pegboard test requires simple over-learned psychomotor abilities; but when using the non-dominant hand, new unpractised skills come into play, and here higher cognitive control may become more important. Further ecstasy/MDMA studies with this intriguing measure would certainly seem warranted. Turning to the question of serotonergic neurotoxicity, Halpern et al. 1 suggested that that their relatively ‘modest’ performance deficits may have been be due to other confounds, and that ‘our findings indicate that the neurotoxicity of ecstasy use remains incompletely resolved’[note: median last ecstasy usage was 121 days, hence their findings are pertinent for the question of enduring toxicity]. There are, however, many neuroimaging studies which have found significant serotonergic deficits. In a review of this neuroimaging literature, Cowan 23 concluded that the most robust finding was a reduction in serotonin transporter (SERT) density. That review included several large studies, including those by McCann's group in the United States, Reneman's group in the Netherlands, Buchert's group in Germany and others. In a recent Canadian study, Kish et al. 13 has again confirmed extensive serotonergic neurotoxicity. In a comparison of 49 abstinent ecstasy users with 50 non-user controls, SERT binding was reduced significantly in every region of the cerebral cortex (reductions ranging from −19% to −46%) and hippocampus (−21%). These SERT reductions were associated statistically with cumulative life-time MDMA usage and maximum single-occasion use. These serotonergic deficits also remained after controlling for a wide range of potential confounds, including other psychoactive drug use. They also correlated significantly with various aspects of cognitive performance. This agrees with McCann et al. 10, who had earlier reported significant correlations between reduced SERT binding and neurocognitive deficits. In a functional magnetic resonance imaging (fMRI) study of adolescent ecstasy users, Jacobsen et al. 24 reported abnormal function of the left hippocampus during performance of a high-load working memory task. In an event-related potential study, Burgess et al. 25 showed that ecstasy users had a significantly reduced late-positive response in the left parietal cortex during performance of a word recognition task. These are just a selection of the empirical reports showing modified neural activity and/or neurocognitive changes. In conclusion, Halpern et al. 1 argued that the cognitive deficits they observed were relatively modest, and this supported the notion that MDMA was not really neurotoxic. I would like offer a completely different interpretation, and argue that their modest cognitive deficits are entirely congruent with current understandings about MDMA. In the bio-energetic stress model 3, 8, MDMA is seen as most damaging when taken intensively and cumulatively, and least damaging when taken intermittently and with minimal co stressors. The participants in Halpern's study seem to have been relatively careful in their usage of MDMA, with life-time rates which were not high, consumption patterns which were occasional rather than intensive, and with very limited use of other drugs. Yet even under these neuroprotective circumstances, Halpern and colleagues have shown that that MDMA is cognitively damaging. Far from refuting MDMA neurotoxicity, Halpern et al. 1 have confirmed its potential for causing neurobiological damage, even when taken carefully.",
-      "openalex_id": "W1520578825",
-      "openalex_type": "letter",
-      "referenced_works_count": 25,
-      "categories": [
-        "replication",
-        "dissent"
-      ],
-      "source_api": "openalex",
-      "search_angles": [
-        "replication"
-      ],
-      "record_id": "cr_b1e3fa6a1641660dbc2694d1"
     },
     {
       "title": "Facial Recall: Feature–Conjunction Effects in Source Retrieval Versus Item Recognition",
@@ -4773,6 +4902,36 @@
         "application"
       ],
       "record_id": "cr_c02a83938020f70397574084"
+    },
+    {
+      "title": "The effect of negative valence on false memory formation in the Deese–Roediger–McDermott paradigm: A preregistered meta-analysis and preregistered replication.",
+      "authors": [
+        "Sera Wiechert",
+        "Dora Proost",
+        "Emmelie Simoens",
+        "Gershon Ben‐Shakhar",
+        "Yoni Pertzov",
+        "Bruno Verschuère"
+      ],
+      "year": 2024,
+      "venue": "Journal of Experimental Psychology: General",
+      "doi": "10.1037/xge0001527",
+      "citations": 12,
+      "abstract": "Participants in the Deese-Roediger-McDermott (DRM) paradigm learn lists of words (e.g., bed, tired) associated with a nonpresented lure (i.e., sleep). In subsequent memory tests, individuals tend to report the nonlearned lures, that is, exhibiting false memories. Priorly, the DRM task has been criticized for not capturing the aversive nature of (clinically and forensically relevant) real-life memories. To obtain a robust estimate of the influence of negative versus neutral word lists on the DRM effect, we conducted both a preregistered meta-analysis (krecall = 49, nrecall = 2,209, krecognition = 75, nrecognition = 3,008, kresponsebias = 31, nresponsebias = 1,128) and replication (nfinal = 278) predicting increased false memories for negative valence in recall and recognition. For recall, we found significant frequentist evidence in the meta-analysis for a reversed valence effect (d = -0.18, i.e., reduced false memories for negative content vs. neutral), whereas the replication displayed null results (d = 0.03). For recognition, both the meta-analysis (d = 0.23) and replication (d = 0.35) showed that negative valence (vs. neutral) increased false memories. However, this effect may be confounded by shifts in response tendencies as controlling for response bias nullified the valence effect in our meta-analysis (dmeta = 0.05), and we found evidence for differential response bias in our replication (dreplica = 0.39). Hence, the effect of valence on false memory reports in the DRM may not represent a systematic difference in emotional information but instead depend on how memory is tested, and be partly attributable to differential response tendencies. (PsycInfo Database Record (c) 2024 APA, all rights reserved).",
+      "openalex_id": "W4389452565",
+      "openalex_type": "review",
+      "referenced_works_count": 168,
+      "categories": [
+        "meta-analysis",
+        "replication",
+        "dissent",
+        "recent"
+      ],
+      "source_api": "openalex",
+      "search_angles": [
+        "replication"
+      ],
+      "record_id": "cr_27a06c331680aa092c63007b"
     },
     {
       "title": "A Comparative Analysis of Psychometric Properties of Memory Tasks and Their Relationships with Higher-Order Thinking Skills: Recognition Versus Recall",
@@ -4979,36 +5138,6 @@
         "replication"
       ],
       "record_id": "cr_99fb75f8a1dd3384bf95e19e"
-    },
-    {
-      "title": "The effect of negative valence on false memory formation in the Deese–Roediger–McDermott paradigm: A preregistered meta-analysis and preregistered replication.",
-      "authors": [
-        "Sera Wiechert",
-        "Dora Proost",
-        "Emmelie Simoens",
-        "Gershon Ben‐Shakhar",
-        "Yoni Pertzov",
-        "Bruno Verschuère"
-      ],
-      "year": 2024,
-      "venue": "Journal of Experimental Psychology General",
-      "doi": "10.1037/xge0001527",
-      "citations": 10,
-      "abstract": "Participants in the Deese-Roediger-McDermott (DRM) paradigm learn lists of words (e.g., bed, tired) associated with a nonpresented lure (i.e., sleep). In subsequent memory tests, individuals tend to report the nonlearned lures, that is, exhibiting false memories. Priorly, the DRM task has been criticized for not capturing the aversive nature of (clinically and forensically relevant) real-life memories. To obtain a robust estimate of the influence of negative versus neutral word lists on the DRM effect, we conducted both a preregistered meta-analysis (krecall = 49, nrecall = 2,209, krecognition = 75, nrecognition = 3,008, kresponsebias = 31, nresponsebias = 1,128) and replication (nfinal = 278) predicting increased false memories for negative valence in recall and recognition. For recall, we found significant frequentist evidence in the meta-analysis for a reversed valence effect (d = -0.18, i.e., reduced false memories for negative content vs. neutral), whereas the replication displayed null results (d = 0.03). For recognition, both the meta-analysis (d = 0.23) and replication (d = 0.35) showed that negative valence (vs. neutral) increased false memories. However, this effect may be confounded by shifts in response tendencies as controlling for response bias nullified the valence effect in our meta-analysis (dmeta = 0.05), and we found evidence for differential response bias in our replication (dreplica = 0.39). Hence, the effect of valence on false memory reports in the DRM may not represent a systematic difference in emotional information but instead depend on how memory is tested, and be partly attributable to differential response tendencies. (PsycInfo Database Record (c) 2024 APA, all rights reserved).",
-      "openalex_id": "W4389452565",
-      "openalex_type": "review",
-      "referenced_works_count": 168,
-      "categories": [
-        "meta-analysis",
-        "replication",
-        "dissent",
-        "recent"
-      ],
-      "source_api": "openalex",
-      "search_angles": [
-        "replication"
-      ],
-      "record_id": "cr_27a06c331680aa092c63007b"
     },
     {
       "title": "Commentary on: Recollection reduces unitised familiarity effect",
@@ -6016,6 +6145,32 @@
       "record_id": "cr_6f03db4726cfd8da64584bc9"
     },
     {
+      "title": "Recollective and non-recollective processes in working memory retrieval",
+      "authors": [
+        "Fiona Laura Rosselet-Jordan",
+        "Marlène Abadie",
+        "Stéphanie Mariz Elsig",
+        "Pierre Barrouillet",
+        "Valérie Camos"
+      ],
+      "year": 2024,
+      "venue": "Cognition",
+      "doi": "10.1016/j.cognition.2024.105978",
+      "citations": 3,
+      "abstract": "The aim of this study was to investigate the nature of the processes involved in working memory (WM) retrieval by distinguishing between recollective (direct access) and non-recollective (reconstruction) recall. To this end, the trichotomous theory of recall (Brainerd et al., 2009) was applied to young adults' recall performance in a complex span task in which word lists were presented in three successive study-test trials. In three experiments, factors known to affect WM performance were manipulated, such as the cognitive load (CL) of the concurrent task and the involvement of long-term memory (LTM) knowledge through the associative relatedness of the memory items and the temporally spaced presentation of memory lists. The application of the trichotomous theory of recall proved effective and established that both recollective and non-recollective processes support WM recall, though recollective processes are predominant. The detrimental effect of increased CL on recall performance appeared to result from a reduction in direct access, while leaving reconstruction unaffected. Two manipulations aimed at increasing the involvement of LTM in recall had different effects on retrieval processes. Associative relatedness favored direct access, while spaced presentation reduced it. The implications of these findings for our understanding of the relationships between LTM and WM and for WM theories are discussed.",
+      "openalex_id": "W4403461489",
+      "openalex_type": "article",
+      "referenced_works_count": 113,
+      "categories": [
+        "recent"
+      ],
+      "source_api": "snowball",
+      "snowball_from": [
+        "W2058249424"
+      ],
+      "record_id": "cr_c0dfc15eb83c3fe33637492d"
+    },
+    {
       "title": "The Costs and Benefits of Testing and Guessing on Recognition Memory",
       "authors": [
         "Markus Huff",
@@ -6036,6 +6191,36 @@
         "recent"
       ],
       "record_id": "cr_000db69949fa8b95f51de0bb"
+    },
+    {
+      "title": "The Effects Of Cbt-i On Cognitive Functioning In Individuals With Insomnia And Mild Cognitive Impairment",
+      "authors": [
+        "Andrea N. Goldstein‐Piekarski",
+        "Kathleen O’Hora",
+        "A Buchanan",
+        "C Lee",
+        "Beatriz Hernandez",
+        "Jamie Marc Zeitzer",
+        "Leah Friedman",
+        "Clete A. Kushida",
+        "Jerome Albert Yesavage"
+      ],
+      "year": 2018,
+      "venue": "SLEEP",
+      "doi": "10.1093/sleep/zsy061.405",
+      "citations": 3,
+      "abstract": "Insomnia and Mild Cognitive Impairment (MCI) are prevalent and often comorbid disorders in older adult populations. Insufficient sleep may exacerbate impaired cognitive functioning, potentially representing a causal factor and treatment target for MCI in some individuals. Supporting this, a recent study demonstrated that Cognitive Behavioral Therapy for Insomnia (CBT-I) not only improves sleep, but also cognitive functioning in older individuals in residential settings with comorbid insomnia and MCI. We sought to extend these findings utilizing an ongoing study of the behavioral and cognitive components of CBT-I in a sample of community-living older adults. Fifty-seven independent-living, older adults (mean age=68.2, 33% male) with insomnia received either the behavioral, cognitive, or both components of CBT-I treatment. All participants were grouped as a single treatment group for this analysis. Participants completed the Montreal Cognitive Assessment (MoCA) at baseline. In addition, the Insomnia Severity Index, D-KEF Color-Word Interference Test (inhibition and task-switching), and Repeatable Battery for Assessment of Neuropsychological Status (RBANS; verbal memory recall and recognition) were administered at baseline and six months after treatment. MoCA scores indicated 16 participants with MCI (MoCA < 26) and 41 non-MCI participants. Two-way repeated measures ANOVAs with one within (time: pre- versus post-treatment) and one between (MCI status: MCI versus non-MCI) subjects factors revealed significant main effects of time in reducing insomnia severity (p<0.0001) as well as improving inhibition (p=0.004) and verbal memory (p=0.007) performance (recall) in both MCI and non-MCI individuals. There were no significant time x MCI status interaction effects for these measures (p’s>0.05). No interaction, nor main effects of time were found for measures of task-switching nor verbal memory recognition (p’s>0.05). These findings replicate and extend work demonstrating that non-pharmacological insomnia treatments can improve insomnia symptoms and may improve cognitive abilities in individuals with and without MCI. They also add additional support to the hypothesis that sleep is an intervention target for improving cognitive abilities in those with insomnia. NIMH 1R01MH101468-01 and the MIRECC at the VA Palo Alto Health Care System.",
+      "openalex_id": "W2800003381",
+      "openalex_type": "conference-abstract",
+      "referenced_works_count": 0,
+      "categories": [
+        "replication"
+      ],
+      "source_api": "openalex",
+      "search_angles": [
+        "replication"
+      ],
+      "record_id": "cr_098091ff499a5e7eba93c9aa"
     },
     {
       "title": "The self and friend reference effects in episodic memory are maintained in older adults",
@@ -6081,6 +6266,32 @@
         "application"
       ],
       "record_id": "cr_d3039be41af09be99b7a264d"
+    },
+    {
+      "title": "Understanding the origin of omitted moments in memories of real-world events",
+      "authors": [
+        "Bastien Durocher",
+        "Nathan Leroy",
+        "William Warnier",
+        "Arnaud D’Argembeau"
+      ],
+      "year": 2025,
+      "venue": "Memory & Cognition",
+      "doi": "10.3758/s13421-025-01827-5",
+      "citations": 3,
+      "abstract": "When recalling real-world events, people typically remember a sequence of key moments rather than a continuous stream, often omitting portions of their previous experience. It remains unclear whether such omissions reflect gaps in memory encoding or whether the corresponding moments are available in memory but not accessed during retrieval. To investigate this, the present study assessed recognition memory for recalled versus omitted segments. Participants walked around their university campus while wearing eye-tracking glasses that recorded their experience. Twenty-four hours later, they freely recalled the events and completed a recognition task, discriminating between 5-s video clips from their own walk and those from other participants. Recognition accuracy was lower for unrecalled than for recalled moments, but nevertheless above chance. A second experiment replicated these results and tested whether overlaying participants’ original eye movements on the clips during recognition would enhance performance—it did not. These results suggest that omissions in the recall of events result from both encoding and retrieval processes: while some moments may not be stored, others are available but not accessed during recall. We discuss how the dynamics of event perception and memory reconstruction contribute to the selective recall of real-world experiences.",
+      "openalex_id": "W4417131342",
+      "openalex_type": "article",
+      "referenced_works_count": 57,
+      "categories": [
+        "replication",
+        "recent"
+      ],
+      "source_api": "openalex",
+      "search_angles": [
+        "replication"
+      ],
+      "record_id": "cr_870644109473a8a797a83444"
     },
     {
       "title": "\"Reading\" a visual scene: The effect of spatially grounded expectations on memory.",
@@ -6453,32 +6664,6 @@
       "record_id": "cr_3af16446438e534897e6400f"
     },
     {
-      "title": "Recollective and non-recollective processes in working memory retrieval",
-      "authors": [
-        "Fiona Laura Rosselet-Jordan",
-        "Marlène Abadie",
-        "Stéphanie Mariz Elsig",
-        "Pierre Barrouillet",
-        "Valérie Camos"
-      ],
-      "year": 2024,
-      "venue": "Cognition",
-      "doi": "10.1016/j.cognition.2024.105978",
-      "citations": 2,
-      "abstract": "The aim of this study was to investigate the nature of the processes involved in working memory (WM) retrieval by distinguishing between recollective (direct access) and non-recollective (reconstruction) recall. To this end, the trichotomous theory of recall (Brainerd et al., 2009) was applied to young adults' recall performance in a complex span task in which word lists were presented in three successive study-test trials. In three experiments, factors known to affect WM performance were manipulated, such as the cognitive load (CL) of the concurrent task and the involvement of long-term memory (LTM) knowledge through the associative relatedness of the memory items and the temporally spaced presentation of memory lists. The application of the trichotomous theory of recall proved effective and established that both recollective and non-recollective processes support WM recall, though recollective processes are predominant. The detrimental effect of increased CL on recall performance appeared to result from a reduction in direct access, while leaving reconstruction unaffected. Two manipulations aimed at increasing the involvement of LTM in recall had different effects on retrieval processes. Associative relatedness favored direct access, while spaced presentation reduced it. The implications of these findings for our understanding of the relationships between LTM and WM and for WM theories are discussed.",
-      "openalex_id": "W4403461489",
-      "openalex_type": "article",
-      "referenced_works_count": 120,
-      "categories": [
-        "recent"
-      ],
-      "source_api": "snowball",
-      "snowball_from": [
-        "W2058249424"
-      ],
-      "record_id": "cr_c0dfc15eb83c3fe33637492d"
-    },
-    {
       "title": "Research on AI Agent-Driven Enterprise Multi-Scenario Integrated System",
       "authors": [
         "Li-Feng Tang",
@@ -6614,32 +6799,6 @@
         "replication"
       ],
       "record_id": "cr_be8d056fde394b0fc2328328"
-    },
-    {
-      "title": "Understanding the origin of omitted moments in memories of real-world events",
-      "authors": [
-        "Bastien Durocher",
-        "Nathan Leroy",
-        "William Warnier",
-        "Arnaud D’Argembeau"
-      ],
-      "year": 2025,
-      "venue": "PsyArXiv (OSF Preprints)",
-      "doi": "10.31234/osf.io/gs7cj_v3",
-      "citations": 2,
-      "abstract": "When recalling real-world events, people typically remember a sequence of key moments rather than a continuous stream, often omitting portions of their previous experience. It remains unclear whether such omissions reflect gaps in memory encoding or whether the corresponding moments are available in memory but not accessed during retrieval. To investigate this, the present study assessed recognition memory for recalled versus omitted segments. Participants walked around their university campus while wearing eye-tracking glasses that recorded their experience. Twenty-four hours later, they freely recalled the events and completed a recognition task, discriminating between 5-s video clips from their own walk and those from other participants. Recognition accuracy was lower for unrecalled than for recalled moments, but nevertheless above chance. A second experiment replicated these results and tested whether overlaying participants’ original eye movements on the clips during recognition would enhance performance—it did not. These results suggest that omissions in the recall of events result from both encoding and retrieval processes: while some moments may not be stored, others are available but not accessed during recall. We discuss how the dynamics of event perception and memory reconstruction contribute to the selective recall of real-world experiences.",
-      "openalex_id": "W4410332671",
-      "openalex_type": "preprint",
-      "referenced_works_count": 44,
-      "categories": [
-        "replication",
-        "recent"
-      ],
-      "source_api": "openalex",
-      "search_angles": [
-        "replication"
-      ],
-      "record_id": "cr_d93e4a9d53e2573c152e9b29"
     },
     {
       "title": "Whether Learning Trials Moderate the Retrieval Practice Effect over a Long Retention Interval: Evidence from Old/New Recognition",
@@ -7186,6 +7345,29 @@
         "recent"
       ],
       "record_id": "cr_9bb1826d042ec40c14d34240"
+    },
+    {
+      "title": "Planning and the survival processing effect: An examination of the proximate mechanisms",
+      "authors": [
+        "Leisha A. Colyn"
+      ],
+      "year": 2014,
+      "venue": "OhioLink ETD Center (Ohio Library and Information Network)",
+      "doi": null,
+      "citations": 1,
+      "abstract": "In two experiments on incidental learning in memory, survival processing of highly related information (i.e., DRM lists) was compared to two contextually rich encoding scenarios that were equated on several important characteristics and to a pleasantness processing task. Free recall and recognition memory were measured. Results from Experiment 1 indicated that the survival processing effect on true recall existed but was driven by congruity effects. However, a planning effect on false recall existed. That is, the three planning processing tasks produced greater false recall than the pleasantness processing task. The recall results of experiment 2 failed to replicate the recall results from Experiment 1. Regarding the recognition tasks, no survival processing effect in hit rate existed independent of congruity effect, but Experiment 2 demonstrated that hit rate was also affected by the relatedness of the information in the recognition environment. Experiment 2 replicated the planning effect on false alarm rate above the effect of congruity effect that was demonstrated in Experiment 1. The survival processing task did not produce a greater false alarm rate than other processing tasks in Experiment , but did in Experiment 2. Experiment 2 also demonstrated that false alarm rate was affected by the relatedness of the information in the recognition environment.A small survival processing effect on proportion of recognition items correctly categorized was found in Experiment 1, but failed to replicate in Experiment 2. Experiment 2 replicated the finding that when controlling for congruity effects, participants in all groups found it similarly difficult to discriminate between target and lure words on the recognition task. Further, Experiment 2 demonstrated that all groups found it more difficult to discriminate when lures were highly related versus moderately and unrelated. This was qualified by the congruity effect, as well. Both experiments demonstrated that all processing tasks produced similar criterion values. However, Experiment 2 demonstrated that participants in all groups used a more liberal criterion when information in the recognition environment was highly related to the target information than when information in the recognition environment was moderately-related or unrelated. Notably, the measures of the decision characteristics in recognition memory did not indicate any differences between encoding processing tasks.",
+      "openalex_id": "W1804405026",
+      "openalex_type": "dissertation",
+      "referenced_works_count": 83,
+      "categories": [
+        "replication",
+        "dissent"
+      ],
+      "source_api": "openalex",
+      "search_angles": [
+        "replication"
+      ],
+      "record_id": "cr_db6edda949c148f85f49aa02"
     },
     {
       "title": "Real-world objects are recalled better than photographs of objects",
@@ -8344,7 +8526,8 @@
       ],
       "source_api": "openalex",
       "search_angles": [
-        "canon"
+        "canon",
+        "recent"
       ],
       "record_id": "cr_4778cd5e29c00a7cd3d623ea"
     },
@@ -8517,7 +8700,8 @@
       ],
       "source_api": "openalex",
       "search_angles": [
-        "canon"
+        "canon",
+        "recent"
       ],
       "record_id": "cr_19251b2ef440a772321022bc"
     },
@@ -8948,7 +9132,8 @@
       "categories": [],
       "source_api": "semantic-scholar",
       "search_angles": [
-        "recent"
+        "recent",
+        "critique"
       ],
       "record_id": "cr_8880bbd068cc2336d93d388a"
     },
@@ -9566,7 +9751,8 @@
       ],
       "source_api": "openalex",
       "search_angles": [
-        "canon"
+        "canon",
+        "recent"
       ],
       "record_id": "cr_d5e0c06985a9bd2b5abcbfa9"
     },
@@ -9796,7 +9982,9 @@
       ],
       "source_api": "openalex",
       "search_angles": [
-        "canon"
+        "canon",
+        "recent",
+        "replication"
       ],
       "record_id": "cr_5c76ab56d41c7d88330b914a"
     },
