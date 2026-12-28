@@ -6,27 +6,48 @@
   ],
   "connector_version": "3.0.0",
   "last_run": {
-    "timestamp": "2026-12-22T00:10:48.495Z",
+    "timestamp": "2026-12-28T05:14:19.321Z",
     "status": "success",
     "params": {
       "mechanism": "RR-25",
       "terms": ""
     },
-    "records_fetched": 392,
+    "records_fetched": 395,
     "files_written": 1,
-    "duration_s": 47.43,
+    "duration_s": 48.34,
     "warnings": {
       "low_novelty": true
     },
     "cost": {
-      "api_calls": 48,
-      "duration_s": 47.43,
+      "api_calls": 49,
+      "duration_s": 48.34,
       "tokens_in": null,
       "tokens_out": null,
       "estimated_usd": 0
     }
   },
   "run_history": [
+    {
+      "timestamp": "2026-12-28T05:14:19.321Z",
+      "status": "success",
+      "params": {
+        "mechanism": "RR-25",
+        "terms": ""
+      },
+      "records_fetched": 395,
+      "files_written": 1,
+      "duration_s": 48.34,
+      "warnings": {
+        "low_novelty": true
+      },
+      "cost": {
+        "api_calls": 49,
+        "duration_s": 48.34,
+        "tokens_in": null,
+        "tokens_out": null,
+        "estimated_usd": 0
+      }
+    },
     {
       "timestamp": "2026-12-22T00:10:48.495Z",
       "status": "success",
@@ -427,27 +448,6 @@
         "tokens_out": null,
         "estimated_usd": 0
       }
-    },
-    {
-      "timestamp": "2026-12-21T23:23:23.381Z",
-      "status": "success",
-      "params": {
-        "mechanism": "RR-25",
-        "terms": ""
-      },
-      "records_fetched": 392,
-      "files_written": 1,
-      "duration_s": 47.5,
-      "warnings": {
-        "low_novelty": true
-      },
-      "cost": {
-        "api_calls": 48,
-        "duration_s": 47.5,
-        "tokens_in": null,
-        "tokens_out": null,
-        "estimated_usd": 0
-      }
     }
   ],
   "data_files": [
@@ -717,14 +717,14 @@
     },
     {
       "path": "RR-25.json",
-      "records": 392,
-      "bytes": 1856347,
+      "records": 395,
+      "bytes": 1864054,
       "categories": {
         "foundational": 13,
         "meta-analysis": 14,
         "replication": 66,
-        "dissent": 88,
-        "recent": 173
+        "dissent": 89,
+        "recent": 174
       }
     },
     {

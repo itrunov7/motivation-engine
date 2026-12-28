@@ -1,6 +1,6 @@
 {
   "mechanism_id": "RR-25",
-  "fetched_at": "2026-12-22T00:11:35.893Z",
+  "fetched_at": "2026-12-28T05:15:07.643Z",
   "terms_source": "record",
   "terms": [
     "recognition versus recall memory",
@@ -20,10 +20,10 @@
       "requested": 25,
       "returned": 25,
       "unique_returned": 25,
-      "records_added": 0,
-      "novelty_rate": 0,
+      "records_added": 2,
+      "novelty_rate": 0.08,
       "rolling_novelty_rate": null,
-      "upstream_total_results": 624
+      "upstream_total_results": 574
     },
     {
       "query_id": "search:recency:openalex:canon:p1:recognition versus recall memory",
@@ -35,10 +35,10 @@
       "requested": 25,
       "returned": 25,
       "unique_returned": 25,
-      "records_added": 0,
-      "novelty_rate": 0,
+      "records_added": 1,
+      "novelty_rate": 0.04,
       "rolling_novelty_rate": null,
-      "upstream_total_results": 624
+      "upstream_total_results": 574
     },
     {
       "query_id": "search:citation:openalex:canon:p1:recognition versus recall memory",
@@ -53,7 +53,7 @@
       "records_added": 0,
       "novelty_rate": 0,
       "rolling_novelty_rate": null,
-      "upstream_total_results": 624
+      "upstream_total_results": 574
     },
     {
       "query_id": "graph:backward-reference:W2162062761",
@@ -157,7 +157,7 @@
       "unique_returned": 0,
       "records_added": 0,
       "novelty_rate": 0,
-      "rolling_novelty_rate": 0,
+      "rolling_novelty_rate": 0.012,
       "upstream_total_results": null
     },
     {
@@ -172,7 +172,7 @@
       "unique_returned": 0,
       "records_added": 0,
       "novelty_rate": 0,
-      "rolling_novelty_rate": 0,
+      "rolling_novelty_rate": 0.004,
       "upstream_total_results": null
     },
     {
@@ -296,10 +296,40 @@
       "upstream_total_results": null
     },
     {
-      "query_id": "graph:backward-reference:W2178637311",
+      "query_id": "graph:backward-reference:W2028280316",
       "api": "openalex",
       "angle": "canon",
-      "term": "PRESERVED RECALL VERSUS IMPAIRED RECOGNITION: A CASE STUDY",
+      "term": "Recall and recognition of brand names: A comparison of word and nonword name types",
+      "bucket": "citation",
+      "kind": "backward-reference",
+      "requested": 25,
+      "returned": 1,
+      "unique_returned": 1,
+      "records_added": 0,
+      "novelty_rate": 0,
+      "rolling_novelty_rate": 0,
+      "upstream_total_results": null
+    },
+    {
+      "query_id": "graph:forward-citation:W2028280316",
+      "api": "openalex",
+      "angle": "canon",
+      "term": "Recall and recognition of brand names: A comparison of word and nonword name types",
+      "bucket": "recency",
+      "kind": "forward-citation",
+      "requested": 25,
+      "returned": 1,
+      "unique_returned": 1,
+      "records_added": 0,
+      "novelty_rate": 0,
+      "rolling_novelty_rate": 0,
+      "upstream_total_results": null
+    },
+    {
+      "query_id": "graph:backward-reference:W2100377190",
+      "api": "openalex",
+      "angle": "canon",
+      "term": "Modeling hippocampal and neocortical contributions to recognition memory: A complementary-learning-systems approach.",
       "bucket": "citation",
       "kind": "backward-reference",
       "requested": 25,
@@ -311,45 +341,15 @@
       "upstream_total_results": null
     },
     {
-      "query_id": "graph:forward-citation:W2178637311",
+      "query_id": "graph:forward-citation:W2100377190",
       "api": "openalex",
       "angle": "canon",
-      "term": "PRESERVED RECALL VERSUS IMPAIRED RECOGNITION: A CASE STUDY",
+      "term": "Modeling hippocampal and neocortical contributions to recognition memory: A complementary-learning-systems approach.",
       "bucket": "recency",
       "kind": "forward-citation",
       "requested": 25,
       "returned": 2,
       "unique_returned": 2,
-      "records_added": 0,
-      "novelty_rate": 0,
-      "rolling_novelty_rate": 0,
-      "upstream_total_results": null
-    },
-    {
-      "query_id": "graph:backward-reference:W4387440511",
-      "api": "openalex",
-      "angle": "canon",
-      "term": "B - 75 Recall Versus Recognition? A Systematic Review and Meta-Analysis of Recall Versus Recognition Testing to Differentiate Diagnostic Groups",
-      "bucket": "citation",
-      "kind": "backward-reference",
-      "requested": 25,
-      "returned": 0,
-      "unique_returned": 0,
-      "records_added": 0,
-      "novelty_rate": 0,
-      "rolling_novelty_rate": 0,
-      "upstream_total_results": null
-    },
-    {
-      "query_id": "graph:forward-citation:W4387440511",
-      "api": "openalex",
-      "angle": "canon",
-      "term": "B - 75 Recall Versus Recognition? A Systematic Review and Meta-Analysis of Recall Versus Recognition Testing to Differentiate Diagnostic Groups",
-      "bucket": "recency",
-      "kind": "forward-citation",
-      "requested": 25,
-      "returned": 0,
-      "unique_returned": 0,
       "records_added": 0,
       "novelty_rate": 0,
       "rolling_novelty_rate": 0,
@@ -386,10 +386,10 @@
       "upstream_total_results": null
     },
     {
-      "query_id": "graph:backward-reference:W2103896122",
+      "query_id": "graph:backward-reference:W2015026115",
       "api": "openalex",
       "angle": "canon",
-      "term": "Involvement With the Media: Recall Versus Recognition of Election Information",
+      "term": "Mixed- versus strong right-handedness is associated with biases towards \"remember\" versus \"know\" judgements in recognition memory: Role of interhemispheric interaction",
       "bucket": "citation",
       "kind": "backward-reference",
       "requested": 25,
@@ -401,45 +401,45 @@
       "upstream_total_results": null
     },
     {
-      "query_id": "graph:forward-citation:W2103896122",
+      "query_id": "graph:forward-citation:W2015026115",
       "api": "openalex",
       "angle": "canon",
-      "term": "Involvement With the Media: Recall Versus Recognition of Election Information",
-      "bucket": "recency",
-      "kind": "forward-citation",
-      "requested": 25,
-      "returned": 0,
-      "unique_returned": 0,
-      "records_added": 0,
-      "novelty_rate": 0,
-      "rolling_novelty_rate": 0,
-      "upstream_total_results": null
-    },
-    {
-      "query_id": "graph:backward-reference:W2100377190",
-      "api": "openalex",
-      "angle": "canon",
-      "term": "Modeling hippocampal and neocortical contributions to recognition memory: A complementary-learning-systems approach.",
-      "bucket": "citation",
-      "kind": "backward-reference",
-      "requested": 25,
-      "returned": 0,
-      "unique_returned": 0,
-      "records_added": 0,
-      "novelty_rate": 0,
-      "rolling_novelty_rate": 0,
-      "upstream_total_results": null
-    },
-    {
-      "query_id": "graph:forward-citation:W2100377190",
-      "api": "openalex",
-      "angle": "canon",
-      "term": "Modeling hippocampal and neocortical contributions to recognition memory: A complementary-learning-systems approach.",
+      "term": "Mixed- versus strong right-handedness is associated with biases towards \"remember\" versus \"know\" judgements in recognition memory: Role of interhemispheric interaction",
       "bucket": "recency",
       "kind": "forward-citation",
       "requested": 25,
       "returned": 3,
       "unique_returned": 3,
+      "records_added": 0,
+      "novelty_rate": 0,
+      "rolling_novelty_rate": 0,
+      "upstream_total_results": null
+    },
+    {
+      "query_id": "graph:backward-reference:W4387440511",
+      "api": "openalex",
+      "angle": "canon",
+      "term": "B - 75 Recall Versus Recognition? A Systematic Review and Meta-Analysis of Recall Versus Recognition Testing to Differentiate Diagnostic Groups",
+      "bucket": "citation",
+      "kind": "backward-reference",
+      "requested": 25,
+      "returned": 0,
+      "unique_returned": 0,
+      "records_added": 0,
+      "novelty_rate": 0,
+      "rolling_novelty_rate": 0,
+      "upstream_total_results": null
+    },
+    {
+      "query_id": "graph:forward-citation:W4387440511",
+      "api": "openalex",
+      "angle": "canon",
+      "term": "B - 75 Recall Versus Recognition? A Systematic Review and Meta-Analysis of Recall Versus Recognition Testing to Differentiate Diagnostic Groups",
+      "bucket": "recency",
+      "kind": "forward-citation",
+      "requested": 25,
+      "returned": 0,
+      "unique_returned": 0,
       "records_added": 0,
       "novelty_rate": 0,
       "rolling_novelty_rate": 0,
@@ -468,7 +468,7 @@
         "title": "The effect of testing versus restudy on retention: A meta-analytic review of the testing effect.",
         "doi": "10.1037/a0037559",
         "openalex_id": "W2050255700",
-        "citations": 1376,
+        "citations": 1380,
         "references_total": 138,
         "references_resolved": 138,
         "references_in_corpus": 2,
@@ -491,8 +491,8 @@
     "foundational": 13,
     "meta-analysis": 14,
     "replication": 66,
-    "dissent": 88,
-    "recent": 173
+    "dissent": 89,
+    "recent": 174
   },
   "diversity_report": {
     "viewpoint_spread": [
@@ -500,7 +500,7 @@
         "angle": "canon",
         "queries": 3,
         "returned": 75,
-        "unique_records": 73
+        "unique_records": 71
       }
     ],
     "source_spread": [
@@ -508,24 +508,24 @@
         "api": "openalex",
         "queries": 3,
         "returned": 75,
-        "unique_records": 73
+        "unique_records": 71
       }
     ],
     "recent_records": 30,
-    "recency_rate": 0.411,
+    "recency_rate": 0.4225,
     "novelty": {
       "previous_corpus_records": 392,
-      "unique_records": 73,
-      "already_in_corpus": 73,
-      "new_records": 0,
-      "novelty_rate": 0,
+      "unique_records": 71,
+      "already_in_corpus": 68,
+      "new_records": 3,
+      "novelty_rate": 0.0423,
       "low_novelty": true,
       "known_share_threshold": 0.8
     }
   },
   "saturation_report": {
     "queries_issued": 30,
-    "records_added": 0,
+    "records_added": 3,
     "novelty_curve": [
       {
         "query_index": 1,
@@ -534,10 +534,10 @@
         "kind": "search",
         "returned": 25,
         "unique_returned": 25,
-        "records_added": 0,
-        "novelty_rate": 0,
+        "records_added": 2,
+        "novelty_rate": 0.08,
         "rolling_novelty_rate": null,
-        "cumulative_records": 392
+        "cumulative_records": 394
       },
       {
         "query_index": 2,
@@ -546,10 +546,10 @@
         "kind": "search",
         "returned": 25,
         "unique_returned": 25,
-        "records_added": 0,
-        "novelty_rate": 0,
+        "records_added": 1,
+        "novelty_rate": 0.04,
         "rolling_novelty_rate": null,
-        "cumulative_records": 392
+        "cumulative_records": 395
       },
       {
         "query_index": 3,
@@ -561,7 +561,7 @@
         "records_added": 0,
         "novelty_rate": 0,
         "rolling_novelty_rate": null,
-        "cumulative_records": 392
+        "cumulative_records": 395
       },
       {
         "query_index": 4,
@@ -573,7 +573,7 @@
         "records_added": 0,
         "novelty_rate": 0,
         "rolling_novelty_rate": null,
-        "cumulative_records": 392
+        "cumulative_records": 395
       },
       {
         "query_index": 5,
@@ -585,7 +585,7 @@
         "records_added": 0,
         "novelty_rate": 0,
         "rolling_novelty_rate": null,
-        "cumulative_records": 392
+        "cumulative_records": 395
       },
       {
         "query_index": 6,
@@ -597,7 +597,7 @@
         "records_added": 0,
         "novelty_rate": 0,
         "rolling_novelty_rate": null,
-        "cumulative_records": 392
+        "cumulative_records": 395
       },
       {
         "query_index": 7,
@@ -609,7 +609,7 @@
         "records_added": 0,
         "novelty_rate": 0,
         "rolling_novelty_rate": null,
-        "cumulative_records": 392
+        "cumulative_records": 395
       },
       {
         "query_index": 8,
@@ -621,7 +621,7 @@
         "records_added": 0,
         "novelty_rate": 0,
         "rolling_novelty_rate": null,
-        "cumulative_records": 392
+        "cumulative_records": 395
       },
       {
         "query_index": 9,
@@ -633,7 +633,7 @@
         "records_added": 0,
         "novelty_rate": 0,
         "rolling_novelty_rate": null,
-        "cumulative_records": 392
+        "cumulative_records": 395
       },
       {
         "query_index": 10,
@@ -644,8 +644,8 @@
         "unique_returned": 0,
         "records_added": 0,
         "novelty_rate": 0,
-        "rolling_novelty_rate": 0,
-        "cumulative_records": 392
+        "rolling_novelty_rate": 0.012,
+        "cumulative_records": 395
       },
       {
         "query_index": 11,
@@ -656,8 +656,8 @@
         "unique_returned": 0,
         "records_added": 0,
         "novelty_rate": 0,
-        "rolling_novelty_rate": 0,
-        "cumulative_records": 392
+        "rolling_novelty_rate": 0.004,
+        "cumulative_records": 395
       },
       {
         "query_index": 12,
@@ -669,7 +669,7 @@
         "records_added": 0,
         "novelty_rate": 0,
         "rolling_novelty_rate": 0,
-        "cumulative_records": 392
+        "cumulative_records": 395
       },
       {
         "query_index": 13,
@@ -681,7 +681,7 @@
         "records_added": 0,
         "novelty_rate": 0,
         "rolling_novelty_rate": 0,
-        "cumulative_records": 392
+        "cumulative_records": 395
       },
       {
         "query_index": 14,
@@ -693,7 +693,7 @@
         "records_added": 0,
         "novelty_rate": 0,
         "rolling_novelty_rate": 0,
-        "cumulative_records": 392
+        "cumulative_records": 395
       },
       {
         "query_index": 15,
@@ -705,7 +705,7 @@
         "records_added": 0,
         "novelty_rate": 0,
         "rolling_novelty_rate": 0,
-        "cumulative_records": 392
+        "cumulative_records": 395
       },
       {
         "query_index": 16,
@@ -717,7 +717,7 @@
         "records_added": 0,
         "novelty_rate": 0,
         "rolling_novelty_rate": 0,
-        "cumulative_records": 392
+        "cumulative_records": 395
       },
       {
         "query_index": 17,
@@ -729,7 +729,7 @@
         "records_added": 0,
         "novelty_rate": 0,
         "rolling_novelty_rate": 0,
-        "cumulative_records": 392
+        "cumulative_records": 395
       },
       {
         "query_index": 18,
@@ -741,7 +741,7 @@
         "records_added": 0,
         "novelty_rate": 0,
         "rolling_novelty_rate": 0,
-        "cumulative_records": 392
+        "cumulative_records": 395
       },
       {
         "query_index": 19,
@@ -753,11 +753,35 @@
         "records_added": 0,
         "novelty_rate": 0,
         "rolling_novelty_rate": 0,
-        "cumulative_records": 392
+        "cumulative_records": 395
       },
       {
         "query_index": 20,
-        "query_id": "graph:backward-reference:W2178637311",
+        "query_id": "graph:backward-reference:W2028280316",
+        "bucket": "citation",
+        "kind": "backward-reference",
+        "returned": 1,
+        "unique_returned": 1,
+        "records_added": 0,
+        "novelty_rate": 0,
+        "rolling_novelty_rate": 0,
+        "cumulative_records": 395
+      },
+      {
+        "query_index": 21,
+        "query_id": "graph:forward-citation:W2028280316",
+        "bucket": "recency",
+        "kind": "forward-citation",
+        "returned": 1,
+        "unique_returned": 1,
+        "records_added": 0,
+        "novelty_rate": 0,
+        "rolling_novelty_rate": 0,
+        "cumulative_records": 395
+      },
+      {
+        "query_index": 22,
+        "query_id": "graph:backward-reference:W2100377190",
         "bucket": "citation",
         "kind": "backward-reference",
         "returned": 0,
@@ -765,11 +789,11 @@
         "records_added": 0,
         "novelty_rate": 0,
         "rolling_novelty_rate": 0,
-        "cumulative_records": 392
+        "cumulative_records": 395
       },
       {
-        "query_index": 21,
-        "query_id": "graph:forward-citation:W2178637311",
+        "query_index": 23,
+        "query_id": "graph:forward-citation:W2100377190",
         "bucket": "recency",
         "kind": "forward-citation",
         "returned": 2,
@@ -777,31 +801,7 @@
         "records_added": 0,
         "novelty_rate": 0,
         "rolling_novelty_rate": 0,
-        "cumulative_records": 392
-      },
-      {
-        "query_index": 22,
-        "query_id": "graph:backward-reference:W4387440511",
-        "bucket": "citation",
-        "kind": "backward-reference",
-        "returned": 0,
-        "unique_returned": 0,
-        "records_added": 0,
-        "novelty_rate": 0,
-        "rolling_novelty_rate": 0,
-        "cumulative_records": 392
-      },
-      {
-        "query_index": 23,
-        "query_id": "graph:forward-citation:W4387440511",
-        "bucket": "recency",
-        "kind": "forward-citation",
-        "returned": 0,
-        "unique_returned": 0,
-        "records_added": 0,
-        "novelty_rate": 0,
-        "rolling_novelty_rate": 0,
-        "cumulative_records": 392
+        "cumulative_records": 395
       },
       {
         "query_index": 24,
@@ -813,7 +813,7 @@
         "records_added": 0,
         "novelty_rate": 0,
         "rolling_novelty_rate": 0,
-        "cumulative_records": 392
+        "cumulative_records": 395
       },
       {
         "query_index": 25,
@@ -825,11 +825,11 @@
         "records_added": 0,
         "novelty_rate": 0,
         "rolling_novelty_rate": 0,
-        "cumulative_records": 392
+        "cumulative_records": 395
       },
       {
         "query_index": 26,
-        "query_id": "graph:backward-reference:W2103896122",
+        "query_id": "graph:backward-reference:W2015026115",
         "bucket": "citation",
         "kind": "backward-reference",
         "returned": 0,
@@ -837,35 +837,11 @@
         "records_added": 0,
         "novelty_rate": 0,
         "rolling_novelty_rate": 0,
-        "cumulative_records": 392
+        "cumulative_records": 395
       },
       {
         "query_index": 27,
-        "query_id": "graph:forward-citation:W2103896122",
-        "bucket": "recency",
-        "kind": "forward-citation",
-        "returned": 0,
-        "unique_returned": 0,
-        "records_added": 0,
-        "novelty_rate": 0,
-        "rolling_novelty_rate": 0,
-        "cumulative_records": 392
-      },
-      {
-        "query_index": 28,
-        "query_id": "graph:backward-reference:W2100377190",
-        "bucket": "citation",
-        "kind": "backward-reference",
-        "returned": 0,
-        "unique_returned": 0,
-        "records_added": 0,
-        "novelty_rate": 0,
-        "rolling_novelty_rate": 0,
-        "cumulative_records": 392
-      },
-      {
-        "query_index": 29,
-        "query_id": "graph:forward-citation:W2100377190",
+        "query_id": "graph:forward-citation:W2015026115",
         "bucket": "recency",
         "kind": "forward-citation",
         "returned": 3,
@@ -873,7 +849,31 @@
         "records_added": 0,
         "novelty_rate": 0,
         "rolling_novelty_rate": 0,
-        "cumulative_records": 392
+        "cumulative_records": 395
+      },
+      {
+        "query_index": 28,
+        "query_id": "graph:backward-reference:W4387440511",
+        "bucket": "citation",
+        "kind": "backward-reference",
+        "returned": 0,
+        "unique_returned": 0,
+        "records_added": 0,
+        "novelty_rate": 0,
+        "rolling_novelty_rate": 0,
+        "cumulative_records": 395
+      },
+      {
+        "query_index": 29,
+        "query_id": "graph:forward-citation:W4387440511",
+        "bucket": "recency",
+        "kind": "forward-citation",
+        "returned": 0,
+        "unique_returned": 0,
+        "records_added": 0,
+        "novelty_rate": 0,
+        "rolling_novelty_rate": 0,
+        "cumulative_records": 395
       },
       {
         "query_index": 30,
@@ -885,7 +885,7 @@
         "records_added": 0,
         "novelty_rate": 0,
         "rolling_novelty_rate": 0,
-        "cumulative_records": 392
+        "cumulative_records": 395
       }
     ],
     "window_queries": 10,
@@ -896,17 +896,17 @@
       "recency": 1,
       "citation": 1
     },
-    "topical_candidates": 23,
+    "topical_candidates": 25,
     "topical_confirmed": 20,
-    "topical_rejected": 3,
-    "topical_confirmation_rate": 0.8696,
+    "topical_rejected": 5,
+    "topical_confirmation_rate": 0.8,
     "graph_anchors_expanded": 14,
     "field_union_estimate": {
-      "estimate": 624,
+      "estimate": 574,
       "method": "sample_overlap_adjusted_union",
       "measured_queries": 1,
       "total_search_queries": 3,
-      "summed_upstream_results": 624,
+      "summed_upstream_results": 574,
       "observed_sample_multiplicity": 1
     },
     "saturation_reached": true,
@@ -950,7 +950,7 @@
       "year": 2014,
       "venue": "Psychological Bulletin",
       "doi": "10.1037/a0037559",
-      "citations": 1376,
+      "citations": 1380,
       "abstract": "Engaging in a test over previously studied information can serve as a potent learning event, a phenomenon referred to as the testing effect. Despite a surge of research in the past decade, existing theories have not yet provided a cohesive account of testing phenomena. The present study uses meta-analysis to examine the effects of testing versus restudy on retention. Key results indicate support for the role of effortful processing as a contributor to the testing effect, with initial recall tests yielding larger testing benefits than recognition tests. Limited support was found for existing theoretical accounts attributing the testing effect to enhanced semantic elaboration, indicating that consideration of alternative mechanisms is warranted in explaining testing effects. Future theoretical accounts of the testing effect may benefit from consideration of episodic and contextually derived contributions to retention resulting from memory retrieval. Additionally, the bifurcation model of the testing effect is considered as a viable framework from which to characterize the patterns of results present across the literature.",
       "openalex_id": "W2050255700",
       "openalex_type": "article",
@@ -1202,7 +1202,7 @@
       "year": 2014,
       "venue": "Psychological Bulletin",
       "doi": "10.1037/a0033722",
-      "citations": 677,
+      "citations": 681,
       "abstract": "A number of autobiographical memory theories and clinical theories of posttraumatic stress disorder (PTSD) make claims that are different from standard views of memory and have been the subject of controversy. These claims include the existence of a long-term perceptual memory system supporting conscious experience separate to episodic memory; greater involvement of perceptual memory in the response to emotion-laden and personally meaningful events; increased perceptual memory intrusions accompanied by impaired episodic memory for the traumatic event among PTSD patients; and a lack of association, or inverse association, between indices of voluntary recall and involuntary images relating to the same traumatic materials. In this article I review current research on perceptual memory, which supports the presence of long-term representations that are selective or incomplete reflections of sensory input. The functional independence of perceptual and episodic memory is illustrated by research on verbal overshadowing but is most clearly exemplified by the strong evidence in favor of enhanced perceptual memory and impaired episodic memory in PTSD. Theoretical predictions concerning the relation between perceptual priming and the development of intrusive images, the effect of verbal versus visuospatial secondary tasks on intrusive trauma images, and the independence of voluntary and involuntary memory for the same materials have garnered widespread support. Reasons for the continuing controversy over traumatic memory are discussed, and some implications of the review for general theories of recall and recognition, clinical theories of PTSD, and \"special mechanism\" views of memory are set out.",
       "openalex_id": "W2100832063",
       "openalex_type": "article",
@@ -1283,7 +1283,7 @@
       "year": 1952,
       "venue": "Journal of Speech and Hearing Disorders",
       "doi": "10.1044/jshd.1703.321",
-      "citations": 528,
+      "citations": 529,
       "abstract": "No AccessJournal of Speech and Hearing DisordersArticle1 Sep 1952Development Of Materials For Speech Audiometry Ira J. Hirsh, Hallowell Davis, S. Richard Silverman, Elizabeth G. Reynolds, Elizabeth Eldert and Robert W. Benson Ira J. Hirsh Google Scholar , Hallowell Davis Google Scholar , S. Richard Silverman Google Scholar , Elizabeth G. Reynolds Google Scholar , Elizabeth Eldert Google Scholar and Robert W. Benson Google Scholar https://doi.org/10.1044/jshd.1703.321 SectionsAboutPDF ToolsAdd to favoritesDownload CitationTrack Citations ShareFacebookTwitterLinked In Additional Resources FiguresReferencesRelatedDetailsCited By Biomedical Signal Processing and Control71 (103204)1 Jan 2022Nonintrusive objective measurement of speech intelligibility: A review of methodologyYong Feng and Fei Chen Audiology and Neurotology27:3 (185-199)Speech-in-Noise Audiometry in Adults: A Review of the Available Tests for French SpeakersPierre Reynard, Josée Lagacé, Charles-Alexandre Joly, Léon Dodelé, Evelyne Veuillet and Hung Thai-Van ORL84:4 (302-308)Impact of Masks on Speech Recognition in Adult Patients with and without Hearing LossElizabeth Ritter, Craig Miller, Justin Morse, Princess Onuorah, Abdullah Zeaton, Adam Zanation, Charles S. Ebert, Brian D. Thorp, Brent Senior and Adam Kimple American Journal of Audiology31:3 (613-632)1 Sep 2022A Modified Pediatric Ranked Order Speech Perception Score to Assess Speech Recognition Development in Children With Cochlear ImplantsMeisam K. Arjmandi, Barbara S. Herrmann, Benjamin Caswell-Midwinter, Elizabeth M. Doney and Julie G. ArenbergAmerican Journal of Audiology31:3 (698-706)1 Sep 2022Cochlear Implants in Veterans: 10-Year Experience at a Single Referral CenterColleen A. O'Brien, Susan B. Waltzman, Joshua Chodosh and David R. Friedmann The Journal of the Acoustical Society of America152:3 (1404-1415)1 Sep 2022Evaluation of binomial distribution estimates of confidence intervals of speech-recognition test scoresRobert H. Margolis and Richard H. Wilson Otolaryngology–Head and Neck Surgery167:3 (469-471)1 Sep 2022Impact of Powered Air-Purifying Respirator Devices on Word Recognition in Health Care ProvidersEmily J. Moldoff, Miranda K. Eubank, Anne Y. Feng, C. Eduardo Corrales and Jennifer J. Shin Hearing Research (108332)1 Aug 2021Controlled (re)evaluation of the relationship between speech perception in noise and contralateral suppression of otoacoustic emissionsMohsin Ahmed Shaikh, Kylie Connell and Dong Zhang Otology & Neurotology42:10S (S33-S41)1 Dec 2021Bottom-Up Signal Quality Impacts the Role of Top-Down Cognitive-Linguistic Processing During Speech Recognition by Adults with Cochlear ImplantsAaron C. Moberly, Jessica H. Lewis, Kara J. Vasil, Christin Ray and Terrin N. Tamati Journal of the American Academy of Audiology32:07 (445-463)1 Jul 2021Waveform Amplitude and Temporal Symmetric/Asymmetric Characteristics of Phoneme and Syllable Segments in the W-1 Spondaic Words Recorded by Four SpeakersRichard H. Wilson and Nancy J. Scherer International Journal of Audiology60:6 (399-411)1 Jun 2021A review of Mandarin speech recognition test materials for use in SingaporeKimberly Wanxian Soh and Jenny Hooi Yin Loo Journal of the American Academy of Audiology32:09 (606-615)1 Oct 2021Automated Forced-Choice Tests of Speech RecognitionRobert H. Margolis, Richard H. Wilson, George L. Saly, Heather M. Gregoire and Brandon M. Madsen David Jackson Morris and Daan Velde (2021) Hearing Loss and Cochlear Implants The Handbook of Language and Speech Disorders10.1002/9781119606987.ch31 Mar 2021 Journal of Speech, Language, and Hearing Research63:1 (234-258)22 Jan 2020Parental Language Input to Children With Hearing Loss: Does It Matter in the End? Susan Nittrouer, Joanna H. Lowenstein and Joseph Antonelli Otology & Neurotology41:3 (e322-e329)1 Mar 2020Cognitive Functions in Adults Receiving Cochlear ImplantsKevin Y. Zhan, Jessica H. Lewis, Kara J. Vasil, Terrin N. Tamati, Michael S. Harris, David B. Pisoni, William G. Kronenberger, Christin Ray and Aaron C. Moberly Trends in Hearing24 (233121652091476)1 Jan 2020Predicting Speech Perception in Older Listeners with Sensorineural Hearing Loss Using Automatic Speech RecognitionLionel Fontan, Tom Cretin-Maitenaz and Christian Füllgrabe The Journal of the Acoustical Society of America147:5 (EL396-EL402)1 May 2020The effect of simulated room acoustic parameters on the intelligibility and perceived reverberation of monosyllabic words and sentencesDaniel Fogerty, Ahmed Alghamdi and Wai-Yip Chan Ear & Hearing41:4 (825-837)1 Jul 202027 Sep 2019Modality Effects on Lexical Encoding and Memory Representations of Spoken WordsLynn M. Bielski, Lindsey Byom, Philip F. Seitz and Ken W. Grant Otology & Neurotology41:7 (895-900)1 Aug 2020Development of a 60/60 Guideline for Referring Adults for a Traditional Cochlear Implant Candidacy EvaluationTeresa A. Zwolan, Kara C. Schvartz-Leyzac and Terrence Pleasant Otology & Neurotology41:7 (e795-e803)1 Aug 2020Explaining Speech Recognition and Quality of Life Outcomes in Adult Cochlear Implant Users: Complementary Contributions of Demographic, Sensory, and Cognitive FactorsJeffrey A. Skidmore, Kara J. Vasil, Shuman He and Aaron C. Moberly Otology & Neurotology41:9 (e1111-e1117)1 Oct 2020Are There Real-world Benefits to Bimodal Listening? Sarah Nyirjesy, Cole Rodman, Terrin N. Tamati and Aaron C. Moberly Journal of the American Academy of Audiology31:06 (412-441)1 Jun 2020Effects of the Carrier Phrase on Word Recognition Performances by Younger and Older Listeners Using Two Stimulus ParadigmsRichard H. Wilson and Victoria A. Sanchez Gerontology66:1 (24-32)Test Administration Methods and Cognitive Test Scores in Older Adults with Hearing LossJing Shen, Melissa Sherman and Pamela E. Souza Attention, Perception, & Psychophysics81:2 (558-570)1 Feb 2019Are there sex effects for speech intelligibility in American English? Examining the influence of talker, listener, and methodologySarah E. Yoho, Stephanie A. Borrie, Tyson S. Barrett and Dane B. Whittaker Canadian Journal on Aging / La Revue canadienne du vieillissement38:02 (245-252)1 Jun 2019Considering Age-Related Hearing Loss in Neuropsychological Practice: Findings from a Feasibility StudyKate Dupuis, Iris Yusupov, Susan Vandermorris, Kelly L. Murphy, Dmytro Rewilak, Kathryn A. Stokes and Marilyn Reed American Journal of Audiology28:2 (376-383)10 Jun 2019The Viability of Media Interviews as Materials for Auditory TrainingElizabeth D. Casserly, Thea Krizmanich and Hunter DrewsJournal of Speech, Language, and Hearing Research61:4 (936-944)17 Apr 2018Clinical Strategies for Sampling Word Recognition PerformanceRobert S. Schlauch and Edward Carney Journal of the Association for Research in Otolaryngology19:4 (331-352)1 Aug 2018Supra-Threshold Hearing and Fluctuation Profiles: Implications for Sensorineural and Hidden Hearing LossLaurel H. Carney Otology & Neurotology39:3 (e195-e202)1 Mar 2018\"Product\" Versus \"Process\" Measures in Assessing Speech Recognition Outcomes in Adults With Cochlear ImplantsAaron C. Moberly, Irina Castellanos, Kara J. Vasil, Oliver F. Adunka and David B. Pisoni The Journal of the Acoustical Society of America143:3 (1417-1426)1 Mar 2018Speech-material and talker effects in speech band importanceSarah E. Yoho, Eric W. Healy, Carla L. Youngdahl, Tyson S. Barrett and Frédéric Apoux International Journal of Audiology57:11 (838-850)2 Nov 2018Construction and evaluation of the Mandarin Chinese matrix (CMNmatrix) sentence test for the assessment of speech recognition in noiseHongmei Hu, Xin Xi, Lena L. N. Wong, Sabine Hochmuth, Anna Warzybok and Birger Kollmeier Ear and Hearing39:4 (720-745)Verbal Learning and Memory After Cochlear Implantation in Postlingually Deaf AdultsDavid B. Pisoni, Arthur Broadstock, Taylor Wucinich, Natalie Safdar, Kelly Miller, Luis R. Hernandez, Kara Vasil, Lauren Boyce, Alexandra Davies, Michael S. Harris, Irina Castellanos, Huiping Xu, William G. Kronenberger and Aaron C. Moberly Trends in Hearing22 (233121651876177)1 Jan 2018An Analysis of Individual Differences in Recognizing Monosyllabic Words Under the Speech Intelligibility Index FrameworkYi Shen and Allison B. Kern Otology & Neurotology39:8 (970-978)1 Sep 2018Human Otopathologic Findings in Cases of Folded Cochlear Implant ElectrodesDanielle R. Trakimas, Elliott D. Kozin, Iman Ghanad, Joseph B. Nadol and Aaron K. Remenschneider International Journal of Audiology57:8 (561-569)3 Aug 2018Modernising speech audiometry: using a smartphone application to test word recognitionMarianne van Zyl, De Wet Swanepoel and Hermanus C. Myburgh The Journal of the Acoustical Society of America144:3 (1392-1405)1 Sep 2018An ideal quantized mask to increase intelligibility and quality of speech in noiseEric W. Healy and Jordan L. Vasko The Laryngoscope128:4 (959-966)1 Apr 2018Relating quality of life to outcomes and predictors in adult cochlear implant users: Are we measuring the right things? Aaron C. Moberly, Michael S. Harris, Lauren Boyce, Kara Vasil, Taylor Wucinich, David B. Pisoni, Jodi Baxter, Christin Ray and Valeriy Shafiro The Laryngoscope1281 Nov 2018How does aging affect recognition of spectrally degraded speech? Aaron C. Moberly, Kara J. Vasil, Taylor L. Wucinich, Natalie Safdar, Lauren Boyce, Christina Roup, Rachael Frush Holt, Oliver F. Adunka, Irina Castellanos, Valeriy Shafiro, Derek M. Houston and David B. Pisoni IEEE/ACM Transactions on Audio, Speech, and Language Processing26:10 (1925-1939)Nonintrusive Speech Intelligibility Prediction Using Convolutional Neural NetworksAsger Heidemann Andersen, Jan Mark de Haan, Zheng-Hua Tan and Jesper Jensen Journal of Speech, Language, and Hearing Research60:6 (1674-1680)10 Jun 2017Sensitivity of the Speech Intelligibility Index to the Assumed Dynamic RangeIn-Ki Jin, James M. Kates and Kathryn H. ArehartJournal of Speech, Language, and Hearing Research60:1 (136-143)1 Jan 2017Pure-Tone–Spondee Threshold Relationships in Functional Hearing Loss: A Test of Loudness ContributionRobert S. Schlauch, Heekyung J. Han, Tzu-Ling J. Yu and Edward CarneyJournal of Speech, Language, and Hearing Research60:1 (159-171)1 Jan 2017Auditory Training With Multiple Talkers and Passage-Based Semantic CohesionElizabeth D. Casserly and Erin C. BarneyAmerican Journal of Audiology26:2 (143-154)13 Jun 2017Child–Adult Differences in Using Dual-Task Paradigms to Measure Listening EffortErin M. Picou, Lauren M. Charles and Todd A. Ricketts Hearing, Balance and Communication15:1 (38-47)2 Jan 2017Low frequency bi-syllabic wordlists in a South-Indian language, Kannada: development, standardization and validationAnimesh Barman, Vijaya Kumar Narne, Prashanth Prabhu, Niraj Kumar Singh and Spoorthi Thammaiah Laryngoscope Investigative Otolaryngology2:5 (262-268)1 Oct 2017Third-generation bisphosphonates for cochlear otosclerosis stabilizes sensorineural hearing loss in long-term follow-upTaha A. Jan, Aaron K. Remenschneider, Christopher Halpin, Margaret Seton, Michael J. McKenna and Alicia M. Quesnel International Journal of Audiology56:6 (424-430)3 Jun 2017The development of the University of Jordan word recognition testSoha N. Garadat, Khader J. Abdulbaqi and Maisa A. Haj-Tas International Journal of Audiology56:8 (525-537)3 Aug 2017Psychometrically equivalent bisyllabic words for speech recognition threshold testing in VietnameseRichard W. Harris, David L. McPherson, Claire M. Hanson and Dennis L. Eggett Ear and Hearing38:5 (568-576)Listening Effort Through Depth of Processing in School-Age ChildrenBenson Cheng-Lin Hsu, Filiep Vanpoucke and Astrid van Wieringen Trends in Hearing21 (233121651770959)1 Dec 2017Word Recognition and Learning: Effects of Hearing Loss and Amplification FeatureAndrea L. Pittman, Elizabeth C. Stewart, Amanda P. Willman and Ian S. Odgear Otology & Neurotology38:9 (e308-e314)1 Oct 2017The Relationship Between Environmental Sound Awareness and Speech Recognition Skills in Experienced Cochlear Implant UsersMichael S. Harris, Lauren Boyce, David B. Pisoni, Valeriy Shafiro and Aaron C. Moberly American Journal of Audiology26:1 (53-79)1 Mar 2017The Effects of Service-Delivery Model and Purchase Price on Hearing-Aid Outcomes in Older Adults: A Randomized Double-Blind Placebo-Controlled Clinical TrialLarry E. Humes, Sara E. Rogers, Tera M. Quigley, Anna K. Main, Dana L. Kinney and Christine Herring Hearing Research351 (68-79)1 Aug 2017Impact of stimulus-related factors and hearing impairment on listening effort as indicated by pupil dilationBarbara Ohlenforst, Adriana A. Zekveld, Thomas Lunner, Dorothea Wendt, Graham Naylor, Yang Wang, Niek J. Versfeld and Sophia E. Kramer American Journal of Audiology25:2 (85-99)1 Jun 2016Trials of a Contralateral Hearing Aid After Long-Term Unilateral Cochlear Implant Use in Early-Onset DeafnessLinda Gottermeier, Carol De Filippo and Catherine Clark European Annals of Otorhinolaryngology, Head and Neck Diseases133:2 (101-106)1 Apr 2016Validation of the French-language version of the OTOSPEECH automated scoring software package for speech audiometryF. Venail, E. Legris, B. Vaerenberg, J.-L. Puel, P.J. Govaerts and J.C. Ceccato The Laryngoscope126:3 (699-706)1 Mar 2016Does quality of life depend on speech recognition performance for adult cochlear implant users? Natalie R. Capretta and Aaron C. Moberly Otology & Neurotology37:5 (574-579)1 Jun 2016Health-related Quality of Life of Individuals With Neurofibromatosis Type 2Vanessa L. Merker, Amanda L. Bergner, Ana-Maria Vranceanu, Alona Muzikansky, William Slattery and Scott R. Plotkin Wai-Kim Leung, Jia Jia, Yuhao Wu, Jiayu Long and Lianhong Cai (2016) THear: Development of a mobile multimodal audiometry application on a cross-platform framework 2016 10th International Symposium on Chinese Spoken Language Processing (ISCSLP)10.1109/ISCSLP.2016.7918397978-1-5090-4294-4 Annales françaises d'Oto-rhino-laryngologie et de Pathologie Cervico-faciale133:2 (91-97)1 Apr 2016Notation automatisée des réponses en audiométrie vocale : validation en langue française du logiciel OTOSPEECHF. Venail, E. Legris, B. Vaerenberg, J.-L. Puel, P.J. Govaerts and J.-C. Ceccato Laryngoscope Investigative Otolaryngology1:3 (42-48)1 Jun 2016Postoperative Rehabilitation Strategies Used by Adults With Cochlear Implants: A Pilot StudyMichael S. Harris, Natalie R. Capretta, Shirley C. Henning, Laura Feeney, Mark A. Pitt and Aaron C. Moberly Ear and Hearing37:6 (e360-e376)Development of the Word Auditory Recognition and Recall MeasureSherri L. Smith, M. Kathleen Pichora-Fuller and Genevieve Alexander Ear and Hearing37:1 (14-26)Word Recognition Variability With Cochlear ImplantsAaron C. Moberly, Joanna H. Lowenstein and Susan Nittrouer Experimental Aging Research42:1 (14-30)1 Jan 2016Effects of Vocal Emotion on Memory in Younger and Older AdultsM. Kathleen Pichora-Fuller, Kate Dupuis and Sherri L. Smith Otology & Neurotology37:5 (470-477)1 Jun 2016Word Recognition Variability With Cochlear ImplantsAaron C. Moberly, Joanna H. Lowenstein and Susan Nittrouer The Journal of the Acoustical Society of America140:3 (2019-2026)1 Sep 2016Speech recognition for multiple bands: Implications for the Speech Intelligibility IndexLarry E. Humes and Gary R. Kidd Journal of Audiology and Otology20:2 (80-84)20 Sep 2016The Band-Importance Function for the Korean Standard Sentence Lists for AdultsIn-Ki Jin, Junghak Lee, Kyoungwon Lee, Jinsook Kim, Dongwook Kim, Junil Sohn and Kyung-Ju Lee World Journal of Head and Neck Sep in word recognition for sensorineural hearing A. Jan, Elliott D. Kozin, K. and David H. American Journal of Mar of Rehabilitation for Adults With Hearing and and J. of Speech, Language, and Hearing Apr Are The for the of Strategies in Children With Hearing H. Lowenstein and Susan of Speech, Language, and Hearing Jun of to a by Children With and Hearing Nittrouer and Joanna H. Lowenstein International Journal of Aug audiometry in words in noise and Jan speech audiometry test with the and E. A. F. L. E. and International Journal of Jul The speech recognition Joseph H. M. and A. International Journal of Pediatric Dec and effects on word recognition in noise in Xin and International Journal of Oct for scoring words test and Benjamin Journal of Speech, Language, and Hearing Jun Learning Using a D. Casserly and David B. of Speech, Language, and Hearing Apr of of Word Recognition S. Schlauch, Elizabeth S. and Journal of Dec of on of Clinical J. Han, Robert S. Schlauch and Journal of Jun Speech Recognition Threshold in Children with Hearing Julie M. and Journal of Sep Audiometry and in Clinical Journal of Nov of in J. E. William S. A. and Dana Journal of Nov of with cochlear and Nittrouer, Amanda Aaron C. Moberly and Joanna H. Lowenstein Otology & Jan of and Hearing in Neurofibromatosis Type R. L. Merker, Alona Muzikansky, G. and William Slattery Otology & Sep Measures Cochlear Implant Elizabeth S. R. Nancy E. Edward M. and Journal of Speech, Language, and Hearing Feb Phoneme and Word Recognition and the of Lexical in Word Robert E. and A. The Journal of the Acoustical Society of Jan for and words W. Healy, Sarah E. and Frédéric Apoux Journal of the Association for Research in Jun from the Auditory in a Cochlear Implant Christine P. F. Richard A. J. J. and A. Ear and for Children and J. and American Journal of Jun Ear Findings A. Harris, A. and Sarah L. of Speech, Language, and Hearing Dec Effects of Semantic and the Type and of on Lexical by Younger and Older and M. Kathleen on Rehabilitation and Dec of Auditory Training on Speech Perception of Adults With Hearing Valeriy Shafiro and International Journal of May of a of Mandarin in with Xi, Fei Yang Chen and Journal of Speech, Language and Mar Characteristics of Syllable Otology & Dec After Cochlear Implantation and Otology & Aug for in Neurofibromatosis Type R. L. Merker, Halpin, Michael J. J. and G. Journal of Speech, Language, and Hearing Jun Functions for of a Speech Recognition Using and A. and Jessica in and Oct of to of Adults on Hearing Aid and A. J. and David J. Annals of & Apr a Speech Audiometry Test with and and International Journal of Mar development of equivalent speech audiometry L. Richard W. Harris, W. and Lena International Journal of Feb of word in word and International Journal of Oct of word and S. Sep of a Mandarin test with Xin Xi, Jun and Yang International Journal of Sep does influence intelligibility in a sentence intelligibility Thomas and Birger Kollmeier American Journal of Dec of on Speech Intelligibility and of Hearing Aid J. Erin A. and K. of Speech, Language, and Hearing Oct and Listening Individual M. Picou, Todd A. Ricketts and Benjamin W. Y. The Hearing Apr the of and Otology & Sep for in Neurofibromatosis R. Halpin, Michael J. S. and G. Ear and Dec of the Syllable and R. and A. Audiology Head and Neck Journal of Jun of a of of Chen Xin and Journal of May for for R. Halpin, William H. D. Susan M. S. J. Harris, A. Michael J. McKenna and G. International Journal of Jan recognition of words in Ear and Feb of a Mandarin Recognition and Journal of Jul in Patients with Neurofibromatosis Type R. G. Halpin, P. A. K. and The Journal of the Acoustical Society of the of and in the intelligibility of C. and D. International Journal of Jan by and in and Brent and S. The Journal of the Acoustical Society of Jan in speech recognition in R. Lee, J. B. R. and H. International Journal of Jan in speech to in A of with and A. International Journal of Pediatric Jul development of Lexical Iris Sarah Hung and Michael Journal of Speech, Language, and Hearing Apr for Younger and Older Adults With R. B. and R. International Journal of Jan equivalent speech audiometry materials by and W. Harris, L. Melissa G. David L. McPherson, George A. and Dennis L. Eggett The Journal of the Acoustical Society of Oct of to sentence intelligibility for and and Lee International Journal of Jan of speech threshold materials for of L. Richard W. and B. Journal of Speech, Language, and Hearing Aug of the and Materials on Listeners With Hearing and Listeners With Hearing H. Wilson, A. and Sherri L. Smith Jul of and reverberation on speech perception by with L. J. M. M. and B. Ear and Apr Test Speech Intelligibility in D. and Ear and Jun of the Hearing In Test L. N. and D. Jan and in M. H. M. and S. M. International Journal of Jan equivalent words for speech threshold testing in L. Richard W. Harris, Dennis L. Eggett and International Journal of Jan of the in noise for adult Canadian D. and Christian and and Oct for the of word in Mandarin speech Y. K. and S. Ear and Apr Test and Relationship to H. Anna and A. Speech Perception Sep",
       "openalex_id": "W1989314007",
       "openalex_type": "article",
@@ -1445,7 +1445,7 @@
       "year": 2011,
       "venue": "Cognitive Science",
       "doi": "10.1111/j.1551-6709.2011.01214.x",
-      "citations": 374,
+      "citations": 375,
       "abstract": "This paper reviews the fate of the central ideas behind the complementary learning systems (CLS) framework as originally articulated in McClelland, McNaughton, and O'Reilly (1995). This framework explains why the brain requires two differentially specialized learning and memory systems, and it nicely specifies their central properties (i.e., the hippocampus as a sparse, pattern-separated system for rapidly learning episodic memories, and the neocortex as a distributed, overlapping system for gradually integrating across episodes to extract latent semantic structure). We review the application of the CLS framework to a range of important topics, including the following: the basic neural processes of hippocampal memory encoding and recall, conjunctive encoding, human recognition memory, consolidation of initial hippocampal learning in cortex, dynamic modulation of encoding versus recall, and the synergistic interactions between hippocampus and neocortex. Overall, the CLS framework remains a vital theoretical force in the field, with the empirical data over the past 15 years generally confirming its key principles.",
       "openalex_id": "W2159345153",
       "openalex_type": "review",
@@ -1471,7 +1471,7 @@
       "year": 1994,
       "venue": "Journal of Clinical and Experimental Neuropsychology",
       "doi": "10.1080/01688639408402629",
-      "citations": 365,
+      "citations": 366,
       "abstract": "The present study was designed to examine whether verbal memory impairment in multiple sclerosis (MS) is attributable to impaired information acquisition or compromised retrieval. Twenty-three MS and 23 control subjects were administered a 10-item verbal list-learning task. Subjects were trained to a specific criterion on the verbal test in order to assure equal information acquisition. Following a 30-min delay, retrieval and recognition performance was evaluated. MS subjects required significantly more trials to reach criterion on the task relative to controls, but the groups did not differ on tests of recall and recognition. Performance was correlated with rate of information processing speed. These results suggest that verbal memory impairment among MS subjects is a consequence of inadequate initial learning and not a function of impaired retrieval.",
       "openalex_id": "W2047226578",
       "openalex_type": "article",
@@ -1495,7 +1495,7 @@
       "year": 2001,
       "venue": "Communication Research",
       "doi": "10.1177/009365001028001002",
-      "citations": 344,
+      "citations": 346,
       "abstract": "User control theory predicts that providing freedom in learning increases learning compared to traditional instruction, implying that the Web is more effective for learning than print. Theorists have also argued that navigation through Web sites mimics the associative nature of human memory and information processing—structural isomorphism—suggesting Web superiority. However, studies indicate that hypermedia increases cognitive load and produces disorientation, implying that hypermedia increases cognitive load and produces disorientation, implying that the Web would be less effective for learning than would print. An experiment comparing learning in print versus several Web site designs demonstrated that learning from print as measured by recognition is better than learning from linear and nonlinear Web designs but no different from a design including advisement. No significant differences across media conditions were found using cued recall as the measure of learning. Additional findings suggest that cognitive load inhibits learning, whereas Web expertise facilitates it. Curiously, a learning motivation tended to reduce learning.",
       "openalex_id": "W2114174143",
       "openalex_type": "article",
@@ -1679,7 +1679,7 @@
       "year": 1998,
       "venue": "Psychopharmacology",
       "doi": "10.1007/s002130050675",
-      "citations": 275,
+      "citations": 276,
       "abstract": null,
       "openalex_id": "W2002637112",
       "openalex_type": "article",
@@ -1880,7 +1880,7 @@
     {
       "title": "Sub-chronic impact of cannabinoids in street cannabis on cognition, psychotic-like symptoms and psychological well-being",
       "authors": [
-        "Celia J. A. Morgan",
+        "Catharine Morgan",
         "Chelsea Gardener",
         "Gráinne Schäfer",
         "S. Swan",
@@ -1897,7 +1897,7 @@
       "year": 2011,
       "venue": "Psychological Medicine",
       "doi": "10.1017/s0033291711001322",
-      "citations": 222,
+      "citations": 223,
       "abstract": "BACKGROUND: Cannabis varies considerably in levels of its two major constituent cannabinoids - (delta-9-tetrahydrocannabinol (THC) and cannabidiol (CBD). Recently, we found evidence that those who smoked cannabis containing detectable levels of CBD had fewer psychotic-like symptoms than those whose cannabis had no CBD. The present study aimed, first, to replicate those findings and, second, to determine whether protective effects of CBD may extend to other harms of cannabis, such as memory impairment and reduced psychological well-being. METHOD: A total of 120 current cannabis smokers, 66 daily users and 54 recreational users were classified into groups according to whether analysis of their hair revealed the presence or absence of CBD and high versus low levels of THC. All were assessed on measures of psychosis-like symptoms, memory (prose recall; source memory) and depression/anxiety. RESULTS: Lower psychosis-like symptoms were found in those whose hair had CBD compared with those without. However, this was seen only in recreational users, who had higher levels of THC in their hair. Higher THC levels in hair were associated with increased depression and anxiety. Prose recall and source memory were poorer in daily users with high THC levels in hair while recognition memory was better in individuals with CBD present in hair. CONCLUSIONS: CBD attenuates the psychotic-like effects of cannabis over time in recreational users. Higher THC negatively impacts on memory and psychological well-being. These findings raise concerns for the harms stemming from use of varieties such as 'skunk' (sensimillia), which lack any CBD but currently dominate the supply of cannabis in many countries.",
       "openalex_id": "W2108405197",
       "openalex_type": "article",
@@ -1946,7 +1946,7 @@
       "year": 2019,
       "venue": "Frontiers in Psychology",
       "doi": "10.3389/fpsyg.2019.02509",
-      "citations": 208,
+      "citations": 210,
       "abstract": "Episodic memory is essential to effectively perform a number of daily activities, as it enables individuals to consciously recall experiences within their spatial and temporal environments. Virtual Reality (VR) serves as an efficacious instrument to assess cognitive functions like attention and memory. Previous studies have adopted computer-simulated VR to assess memory, which realized greater benefits compared to traditional procedures (paper and pencil). One of the most recent trends of immersive VR experiences is the 360° technology. In order to evaluate its capabilities, this study aims to compare memory performance through two tasks: immersive task and non-immersive task. These tasks differ based on the participant's view of the 360° picture: (1) head-mounted display (HMD) for immersive task and (2) tablet for non-immersive task. This study seeks to compare how memory is facilitated in both the 360° immersive picture as well as the non-immersive 360° picture. A repeated measure design was carried out in a sample of 42 participants, randomized into two groups of 21. Group 1 first observed Picture A (immersive) followed by Picture B (non-immersive) while Group 2 began with Picture B and then looked at Picture A. Each 360° picture contains specific items with some items appearing in both. Memory evaluation is assessed immediately after the exposure (recall task), then again after a 10-min delay (recognition task). Results reveal that Group 1, which began with the immersive task, demonstrated stronger memory performance in the long term as compared to Group 2, which began with the non-immersive task. Preliminary data ultimately supports the efficacy of the 360° technology in evaluating cognitive function.",
       "openalex_id": "W2983912827",
       "openalex_type": "article",
@@ -1989,13 +1989,13 @@
       "authors": [
         "Anne Mangen",
         "L.G. Anda",
-        "G.H. Oxborough",
+        "Gunn Helen Ofstad",
         "Kolbjørn Brønnick"
       ],
       "year": 2015,
       "venue": "Journal of Writing Research",
       "doi": "10.17239/jowr-2015.07.02.1",
-      "citations": 201,
+      "citations": 202,
       "abstract": "The objective of this study was to explore effects of writing modality on word recall and recognition. The following three writing modalities were used: handwriting with pen on paper; typewriting on a conventional laptop keyboard; and typewriting on an iPad touch keyboard. Thirty-six females aged 19-54 years participated in a fully counterbalanced within-subjects experimental design. Using a wordlist paradigm, participants were instructed to write down words (one list per writing modality) read out loud to them, in the three writing modalities. Memory for words written using handwriting, a conventional keyboard and a virtual iPad keyboard was assessed using oral free recall and recognition. The data was analyzed using non-parametric statistics. Results show that there was an omnibus effect of writing modality and follow-up analyses showed that, for the free recall measure, participants had significantly better free recall of words written in the handwriting condition, compared to both keyboard writing conditions. There was no effect of writing modality in the recognition condition. This indicates that, with respect to aspects of word recall, there may be certain cognitive benefits to handwriting which may not be fully retained in keyboard writing. Cognitive and educational implications of this finding are discussed.",
       "openalex_id": "W4212765464",
       "openalex_type": "article",
@@ -2031,6 +2031,28 @@
       "record_id": "cr_aeeee836ce0e1dfd33ad2efb"
     },
     {
+      "title": "Some surprising findings on the involvement of the parietal lobe in human memory",
+      "authors": [
+        "Ingrid R. Olson",
+        "Marian E. Berryhill"
+      ],
+      "year": 2008,
+      "venue": "Neurobiology of Learning and Memory",
+      "doi": "10.1016/j.nlm.2008.09.006",
+      "citations": 196,
+      "abstract": null,
+      "openalex_id": "W2096635407",
+      "openalex_type": "article",
+      "referenced_works_count": 133,
+      "categories": [],
+      "source_api": "openalex",
+      "search_angles": [
+        "canon",
+        "recent"
+      ],
+      "record_id": "cr_369b7fc31be981f649906a59"
+    },
+    {
       "title": "PRESERVED RECALL VERSUS IMPAIRED RECOGNITION: A CASE STUDY",
       "authors": [
         "J. Derouesné",
@@ -2051,28 +2073,6 @@
         "canon"
       ],
       "record_id": "cr_0c944c2ccfa7bfc899fe356c"
-    },
-    {
-      "title": "Some surprising findings on the involvement of the parietal lobe in human memory",
-      "authors": [
-        "Ingrid R. Olson",
-        "Marian E. Berryhill"
-      ],
-      "year": 2008,
-      "venue": "Neurobiology of Learning and Memory",
-      "doi": "10.1016/j.nlm.2008.09.006",
-      "citations": 194,
-      "abstract": null,
-      "openalex_id": "W2096635407",
-      "openalex_type": "article",
-      "referenced_works_count": 142,
-      "categories": [],
-      "source_api": "openalex",
-      "search_angles": [
-        "canon",
-        "recent"
-      ],
-      "record_id": "cr_369b7fc31be981f649906a59"
     },
     {
       "title": "Recognition versus Recall as Measures of Television Commercial Forgetting",
@@ -2097,6 +2097,27 @@
       "record_id": "cr_4fa9ccf177eb1d350a358f81"
     },
     {
+      "title": "BRIEF REPORT Bilinguals' recall and recognition of emotion words",
+      "authors": [
+        "Ayşe Ayçiçeği",
+        "Catherine L. Harris"
+      ],
+      "year": 2004,
+      "venue": "Cognition & Emotion",
+      "doi": "10.1080/02699930341000301",
+      "citations": 189,
+      "abstract": "Recall of emotion words is superior to neutral words. Prior work reported in this journal (Anooshian & Hertel, 1994) found that this effect was absent in a second language. Words in a second language may thus lack the emotional associations of words acquired in childhood. To determine whether memory probes may be generally useful for assessing emotionality effects in a first versus a second language, Anooshian and Hertel's paradigm was extended in several ways. Recall was compared to recognition, and a variety of types of emotion words were studied, including taboo terms, and phrases likely to be learned in childhood (reprimands). Superior memory for emotion words was obtained in both the recall and recognition tasks, but this occurred in both the first and second language and indeed was stronger, for some stimuli, in the second language. This suggests that, even for bilingual speakers who acquire their second late (after age 12), words in the second language retain rich emotional associations.",
+      "openalex_id": "W1980554723",
+      "openalex_type": "article",
+      "referenced_works_count": 20,
+      "categories": [],
+      "source_api": "openalex",
+      "search_angles": [
+        "canon"
+      ],
+      "record_id": "cr_c0cd46f6869c13ca695290ba"
+    },
+    {
       "title": "Recognition versus Recall",
       "authors": [
         "Erik du Plessis"
@@ -2115,27 +2136,6 @@
         "canon"
       ],
       "record_id": "cr_fcb2852401880ca1219afbe6"
-    },
-    {
-      "title": "BRIEF REPORT Bilinguals' recall and recognition of emotion words",
-      "authors": [
-        "Ayşe Ayçiçeği",
-        "Catherine L. Harris"
-      ],
-      "year": 2004,
-      "venue": "Cognition & Emotion",
-      "doi": "10.1080/02699930341000301",
-      "citations": 187,
-      "abstract": "Recall of emotion words is superior to neutral words. Prior work reported in this journal (Anooshian & Hertel, 1994) found that this effect was absent in a second language. Words in a second language may thus lack the emotional associations of words acquired in childhood. To determine whether memory probes may be generally useful for assessing emotionality effects in a first versus a second language, Anooshian and Hertel's paradigm was extended in several ways. Recall was compared to recognition, and a variety of types of emotion words were studied, including taboo terms, and phrases likely to be learned in childhood (reprimands). Superior memory for emotion words was obtained in both the recall and recognition tasks, but this occurred in both the first and second language and indeed was stronger, for some stimuli, in the second language. This suggests that, even for bilingual speakers who acquire their second late (after age 12), words in the second language retain rich emotional associations.",
-      "openalex_id": "W1980554723",
-      "openalex_type": "article",
-      "referenced_works_count": 20,
-      "categories": [],
-      "source_api": "openalex",
-      "search_angles": [
-        "canon"
-      ],
-      "record_id": "cr_c0cd46f6869c13ca695290ba"
     },
     {
       "title": "Effects of Emotion on Memory Specificity in Young and Older Adults",
@@ -2233,6 +2233,30 @@
       "record_id": "cr_431ded0d7144a2c4d8630420"
     },
     {
+      "title": "Evidence for impaired encoding and retrieval memory profiles in Parkinson disease.",
+      "authors": [
+        "Daniel A. Weintraub",
+        "Paul J. Moberg",
+        "William C Culbertson",
+        "John E. Duda",
+        "Matthew B. Stern"
+      ],
+      "year": 2004,
+      "venue": "PubMed",
+      "doi": null,
+      "citations": 163,
+      "abstract": "OBJECTIVE: The purpose of the study was to determine whether patients with Parkinson disease (PD) demonstrate different memory profiles. Specifically, we sought to ascertain whether the memory performance of PD patients can be categorized as fitting an unimpaired, an impaired retrieval, or an impaired encoding memory profile. BACKGROUND: Cognitive impairment in PD is usually described as subcortical-frontal in nature. However, neuropathophysiological changes consistent with diffuse cortical disease are also reported. Establishing memory subtypes in PD could potentially assist in reducing the observed heterogeneity of disease presentation, establishing prognosis, making clinical decisions, and defining endpoints in clinical trials. METHODS: : A sample of 63 PD patients was evaluated with the Hopkins Verbal Learning Test-Revised (HVLT-R). Cluster analysis was used to classify patients into three memory subgroups based on performance on free recall, intrusion errors, and recall enhancement with recognition. Subgroup comparisons were made for demographic and clinical characteristics. RESULTS: An \"unimpaired\" group (n = 30) demonstrated intact free recall and few intrusion errors. \"Impaired retrieval\" (n = 22) and \"impaired encoding\" (n = 11) subgroups with similar impairment on free recall were also identified, but the impaired retrieval group demonstrated greater memory improvement with recognition (P < 0.001) and had fewer intrusion errors (P < 0.001) than the impaired encoding group. CONCLUSIONS: A majority of PD patients demonstrate memory impairment, which can be categorized as either a primary retrieval or a primary encoding deficit. Further research is needed to confirm memory subtypes in PD and determine their diagnostic, prognostic, and therapeutic significance.",
+      "openalex_id": "W173154737",
+      "openalex_type": "article",
+      "referenced_works_count": 30,
+      "categories": [],
+      "source_api": "snowball",
+      "snowball_from": [
+        "W4313312338"
+      ],
+      "record_id": "cr_f6f5c77e232df44ab3df7948"
+    },
+    {
       "title": "Top-Down and Bottom-Up Attention to Memory Are Dissociated in Posterior Parietal Cortex: Neuroimaging and Neuropsychological Evidence",
       "authors": [
         "Elisa Ciaramelli",
@@ -2282,30 +2306,6 @@
         "W1980554723"
       ],
       "record_id": "cr_52fb6d6495134ba54428e655"
-    },
-    {
-      "title": "Evidence for impaired encoding and retrieval memory profiles in Parkinson disease.",
-      "authors": [
-        "Daniel A. Weintraub",
-        "Paul J. Moberg",
-        "William C Culbertson",
-        "John E. Duda",
-        "Matthew B. Stern"
-      ],
-      "year": 2004,
-      "venue": "PubMed",
-      "doi": null,
-      "citations": 162,
-      "abstract": "OBJECTIVE: The purpose of the study was to determine whether patients with Parkinson disease (PD) demonstrate different memory profiles. Specifically, we sought to ascertain whether the memory performance of PD patients can be categorized as fitting an unimpaired, an impaired retrieval, or an impaired encoding memory profile. BACKGROUND: Cognitive impairment in PD is usually described as subcortical-frontal in nature. However, neuropathophysiological changes consistent with diffuse cortical disease are also reported. Establishing memory subtypes in PD could potentially assist in reducing the observed heterogeneity of disease presentation, establishing prognosis, making clinical decisions, and defining endpoints in clinical trials. METHODS: : A sample of 63 PD patients was evaluated with the Hopkins Verbal Learning Test-Revised (HVLT-R). Cluster analysis was used to classify patients into three memory subgroups based on performance on free recall, intrusion errors, and recall enhancement with recognition. Subgroup comparisons were made for demographic and clinical characteristics. RESULTS: An \"unimpaired\" group (n = 30) demonstrated intact free recall and few intrusion errors. \"Impaired retrieval\" (n = 22) and \"impaired encoding\" (n = 11) subgroups with similar impairment on free recall were also identified, but the impaired retrieval group demonstrated greater memory improvement with recognition (P < 0.001) and had fewer intrusion errors (P < 0.001) than the impaired encoding group. CONCLUSIONS: A majority of PD patients demonstrate memory impairment, which can be categorized as either a primary retrieval or a primary encoding deficit. Further research is needed to confirm memory subtypes in PD and determine their diagnostic, prognostic, and therapeutic significance.",
-      "openalex_id": "W173154737",
-      "openalex_type": "article",
-      "referenced_works_count": 30,
-      "categories": [],
-      "source_api": "snowball",
-      "snowball_from": [
-        "W4313312338"
-      ],
-      "record_id": "cr_f6f5c77e232df44ab3df7948"
     },
     {
       "title": "Recognition and recall in amnesics.",
@@ -3649,6 +3649,27 @@
       "record_id": "cr_c702a0b18dbba056d7a0e1e1"
     },
     {
+      "title": "Why does saccade execution increase episodic memory retrieval? A test of the top-down attentional control hypothesis",
+      "authors": [
+        "Keith B. Lyle",
+        "James M. Edlin"
+      ],
+      "year": 2014,
+      "venue": "Memory",
+      "doi": "10.1080/09658211.2013.877487",
+      "citations": 39,
+      "abstract": "Making repetitive saccadic eye movements has been found to increase subsequent episodic memory retrieval and also to increase subsequent top-down attentional control. We theorise that these effects are related such that saccade-induced changes in attentional processing facilitate memory retrieval. We tested this idea by examining the effect of saccade execution on retrieval conditions that differed in relative ease of consciously accessing episodic memories. Based on recent theories of episodic retrieval, we reasoned that there is a larger role for top-down attention when memories are more difficult to access. Consequently, we expected saccade execution to have a greater facilitative effect on retrieval when memories were more difficult to access. We obtained the expected result in a recall procedure in Experiment 1 and in a recognition procedure in Experiment 2. We also examined an individual difference factor--consistency of handedness--as a possible moderator of saccade execution effects on retrieval. We discuss how our top-down attentional control hypothesis can be extended to explain beneficial effects of saccade execution on other types of cognition, as well as negative effects on retrieval in some cases.",
+      "openalex_id": "W2120698919",
+      "openalex_type": "article",
+      "referenced_works_count": 71,
+      "categories": [],
+      "source_api": "snowball",
+      "snowball_from": [
+        "W2015026115"
+      ],
+      "record_id": "cr_02357c24c312fb2aa7190aae"
+    },
+    {
       "title": "Effects of cognition demand, mode of interactivity and brand anthropomorphism on gamers' brand attention and memory in advergames",
       "authors": [
         "S. Sreejesh",
@@ -3668,27 +3689,6 @@
         "boundary"
       ],
       "record_id": "cr_65d45bf8d3aa22c0676e540d"
-    },
-    {
-      "title": "Why does saccade execution increase episodic memory retrieval? A test of the top-down attentional control hypothesis",
-      "authors": [
-        "Keith B. Lyle",
-        "James M. Edlin"
-      ],
-      "year": 2014,
-      "venue": "Memory",
-      "doi": "10.1080/09658211.2013.877487",
-      "citations": 38,
-      "abstract": "Making repetitive saccadic eye movements has been found to increase subsequent episodic memory retrieval and also to increase subsequent top-down attentional control. We theorise that these effects are related such that saccade-induced changes in attentional processing facilitate memory retrieval. We tested this idea by examining the effect of saccade execution on retrieval conditions that differed in relative ease of consciously accessing episodic memories. Based on recent theories of episodic retrieval, we reasoned that there is a larger role for top-down attention when memories are more difficult to access. Consequently, we expected saccade execution to have a greater facilitative effect on retrieval when memories were more difficult to access. We obtained the expected result in a recall procedure in Experiment 1 and in a recognition procedure in Experiment 2. We also examined an individual difference factor--consistency of handedness--as a possible moderator of saccade execution effects on retrieval. We discuss how our top-down attentional control hypothesis can be extended to explain beneficial effects of saccade execution on other types of cognition, as well as negative effects on retrieval in some cases.",
-      "openalex_id": "W2120698919",
-      "openalex_type": "article",
-      "referenced_works_count": 78,
-      "categories": [],
-      "source_api": "snowball",
-      "snowball_from": [
-        "W2015026115"
-      ],
-      "record_id": "cr_02357c24c312fb2aa7190aae"
     },
     {
       "title": "“Big Data” in Laboratory Medicine",
@@ -4387,6 +4387,38 @@
       "record_id": "cr_0a3d2220c52b297ec594f7e6"
     },
     {
+      "title": "Meaningful Memory in Acute Anorexia Nervosa Patients—Comparing Recall, Learning, and Recognition of Semantically Related and Semantically Unrelated Word Stimuli",
+      "authors": [
+        "Valentin Terhoeven",
+        "Ursula Kallen",
+        "Katrin Ingenerf",
+        "Steffen Aschenbrenner",
+        "Matthias Weisbrod",
+        "Wolfgang Herzog",
+        "Timo Brockmeyer",
+        "Hans‐Christoph Friederich",
+        "Christoph Nikendei"
+      ],
+      "year": 2016,
+      "venue": "European Eating Disorders Review",
+      "doi": "10.1002/erv.2496",
+      "citations": 19,
+      "abstract": "OBJECTIVE: It is unclear whether observed memory impairment in anorexia nervosa (AN) depends on the semantic structure (categorized words) of material to be encoded. We aimed to investigate the processing of semantically related information in AN. METHOD: Memory performance was assessed in a recall, learning, and recognition test in 27 adult women with AN (19 restricting, 8 binge-eating/purging subtype; average disease duration: 9.32 years) and 30 healthy controls using an extended version of the Rey Auditory Verbal Learning Test, applying semantically related and unrelated word stimuli. RESULTS: Short-term memory (immediate recall, learning), regardless of semantics of the words, was significantly worse in AN patients, whereas long-term memory (delayed recall, recognition) did not differ between AN patients and controls. DISCUSSION: Semantics of stimuli do not have a better effect on memory recall in AN compared to CO. Impaired short-term versus long-term memory is discussed in relation to dysfunctional working memory in AN. Copyright © 2016 John Wiley & Sons, Ltd and Eating Disorders Association.",
+      "openalex_id": "W2563923204",
+      "openalex_type": "article",
+      "referenced_works_count": 47,
+      "categories": [
+        "dissent"
+      ],
+      "source_api": "openalex",
+      "search_angles": [
+        "canon",
+        "recent",
+        "critique"
+      ],
+      "record_id": "cr_a6765fc7f8bc4ca4869e84a4"
+    },
+    {
       "title": "Neuropsychological outcome after subtemporal versus transsylvian approach for selective amygdalohippocampectomy in patients with mesial temporal lobe epilepsy: a randomised prospective clinical trial",
       "authors": [
         "Viola Lara Vogt",
@@ -4465,6 +4497,30 @@
       "record_id": "cr_222e2e9a0680bcd9d043c119"
     },
     {
+      "title": "The effects of different billboard advertisement language on TV sports audiences’ recognition, recall and search intention of the sponsor signage",
+      "authors": [
+        "Ziyuan Xu",
+        "Yuanyuan Cao",
+        "Hirotaka Matsuoka"
+      ],
+      "year": 2024,
+      "venue": "Asia Pacific Journal of Marketing and Logistics",
+      "doi": "10.1108/apjml-09-2023-0842",
+      "citations": 17,
+      "abstract": "Purpose The impact of various factors on how TV sports audiences perceive sport event sponsors’ billboards around sports facilities has been the subject of extensive research. Despite numerous factors that impact the effectiveness of sponsor signage at sporting events, there has been a lack of research regarding the language used for such signage around sports facilities’ billboards. Therefore, this study aims to investigate the effects of billboard advertisement language on TV sports audiences’ recognition, recall and search intention to sponsor signage. Design/methodology/approach This study employed an online experimental design. Participants (n = 925) were recruited from two linguistically different regions: Chinese and English. Participants were randomly assigned to one of two conditions: watching tennis video matches with billboard advertisements presented in either the Roman alphabet exclusively or in a combination of the Roman alphabet and Chinese characters. Findings This study revealed that although language cannot significantly impact audiences’ unaided recall of a brand, it does have a discernible effect on brand recognition and search intention among audiences. Additionally, people are more likely to search for brands in their native language. Participants from various regions tend to have different recognition rates and search intentions for sport sponsors. Originality/value This is the first manuscript examining the use of different languages in relation to audiences’ recognition and recall of sports sponsorship. It provides empirical evidence of the importance of carefully considering the language used in sponsor signage around stadium billboards to optimize the efficacy of sponsorships at sports events.",
+      "openalex_id": "W4391317806",
+      "openalex_type": "article",
+      "referenced_works_count": 47,
+      "categories": [
+        "recent"
+      ],
+      "source_api": "snowball",
+      "snowball_from": [
+        "W2028280316"
+      ],
+      "record_id": "cr_9cac563011c72b1404aa561d"
+    },
+    {
       "title": "CERAD Praxis Memory and Recognition in Relation to Other Measures of Memory",
       "authors": [
         "Robert L. Yuspeh",
@@ -4512,6 +4568,28 @@
       "record_id": "cr_92574ff9c628eb9cecaf5c5b"
     },
     {
+      "title": "Encoding-related brain activity dissociates between the recollective processes underlying successful recall and recognition: A subsequent-memory study",
+      "authors": [
+        "Talya Sadeh",
+        "Anat Maril",
+        "Yonatan Goshen‐Gottstein"
+      ],
+      "year": 2012,
+      "venue": "Neuropsychologia",
+      "doi": "10.1016/j.neuropsychologia.2012.05.035",
+      "citations": 16,
+      "abstract": null,
+      "openalex_id": "W2061465228",
+      "openalex_type": "article",
+      "referenced_works_count": 47,
+      "categories": [],
+      "source_api": "openalex",
+      "search_angles": [
+        "canon"
+      ],
+      "record_id": "cr_75b3ded5b72498cb57b22963"
+    },
+    {
       "title": "Memory During Anesthesia: Gone but Not Forgotten?",
       "authors": [
         "Peter S. Sebel"
@@ -4533,30 +4611,6 @@
         "replication"
       ],
       "record_id": "cr_b759b7f34a444647b635c0cb"
-    },
-    {
-      "title": "The effects of different billboard advertisement language on TV sports audiences’ recognition, recall and search intention of the sponsor signage",
-      "authors": [
-        "Ziyuan Xu",
-        "Yuanyuan Cao",
-        "Hirotaka Matsuoka"
-      ],
-      "year": 2024,
-      "venue": "Asia Pacific Journal of Marketing and Logistics",
-      "doi": "10.1108/apjml-09-2023-0842",
-      "citations": 16,
-      "abstract": "Purpose The impact of various factors on how TV sports audiences perceive sport event sponsors’ billboards around sports facilities has been the subject of extensive research. Despite numerous factors that impact the effectiveness of sponsor signage at sporting events, there has been a lack of research regarding the language used for such signage around sports facilities’ billboards. Therefore, this study aims to investigate the effects of billboard advertisement language on TV sports audiences’ recognition, recall and search intention to sponsor signage. Design/methodology/approach This study employed an online experimental design. Participants (n = 925) were recruited from two linguistically different regions: Chinese and English. Participants were randomly assigned to one of two conditions: watching tennis video matches with billboard advertisements presented in either the Roman alphabet exclusively or in a combination of the Roman alphabet and Chinese characters. Findings This study revealed that although language cannot significantly impact audiences’ unaided recall of a brand, it does have a discernible effect on brand recognition and search intention among audiences. Additionally, people are more likely to search for brands in their native language. Participants from various regions tend to have different recognition rates and search intentions for sport sponsors. Originality/value This is the first manuscript examining the use of different languages in relation to audiences’ recognition and recall of sports sponsorship. It provides empirical evidence of the importance of carefully considering the language used in sponsor signage around stadium billboards to optimize the efficacy of sponsorships at sports events.",
-      "openalex_id": "W4391317806",
-      "openalex_type": "article",
-      "referenced_works_count": 47,
-      "categories": [
-        "recent"
-      ],
-      "source_api": "snowball",
-      "snowball_from": [
-        "W2028280316"
-      ],
-      "record_id": "cr_9cac563011c72b1404aa561d"
     },
     {
       "title": "Neural Correlates of the In-Group Memory Advantage on the Encoding and Recognition of Faces",
@@ -4675,35 +4729,6 @@
         "critique"
       ],
       "record_id": "cr_eca73b6963bf508feb1693c5"
-    },
-    {
-      "title": "Meaningful Memory in Acute Anorexia Nervosa Patients—Comparing Recall, Learning, and Recognition of Semantically Related and Semantically Unrelated Word Stimuli",
-      "authors": [
-        "Valentin Terhoeven",
-        "U. Kallen",
-        "Katrin Ingenerf",
-        "S. Aschenbrenner",
-        "M. Weisbrod",
-        "W. Herzog",
-        "T. Brockmeyer",
-        "H. Friederich",
-        "C. Nikendei"
-      ],
-      "year": 2017,
-      "venue": "European eating disorders review",
-      "doi": "10.1002/erv.2496",
-      "citations": 13,
-      "abstract": null,
-      "openalex_id": null,
-      "openalex_type": null,
-      "referenced_works_count": null,
-      "categories": [],
-      "source_api": "semantic-scholar",
-      "search_angles": [
-        "recent",
-        "critique"
-      ],
-      "record_id": "cr_a6765fc7f8bc4ca4869e84a4"
     },
     {
       "title": "The relationship between noise and mode of delivery on recognition memory and working memory",
@@ -5376,6 +5401,29 @@
         "recent"
       ],
       "record_id": "cr_73e6967ade05a2a7a7dfa552"
+    },
+    {
+      "title": "Hippocampal Engagement During Recall Depends on Memory Content",
+      "authors": [
+        "David A. Ross",
+        "Patrick S. Sadil",
+        "D. Merika Wilson",
+        "Rosemary A. Cowell"
+      ],
+      "year": 2018,
+      "venue": "Cerebral Cortex",
+      "doi": "10.1093/cercor/bhy182",
+      "citations": 5,
+      "abstract": "Cereb. Cortex (2018) 28 (8): 2685–2698, https://doi.org/10.1093/cercor/bhx147 Parenthesis have been added around the following footnotes in the article. “We acknowledge that recollection may also contribute to recognition memory. Brain-based models positing distinct roles of HC versus PRC in episodic retrieval have built upon dual-process models of recognition memory in the cognitive psychology literature (Atkinson and Juola 1973; Mandler 1980; Jacoby 1991; Hintzman and Curran 1994; Yonelinas 1994). But whereas the cognitive dual-process models were originally applied to data from item-recognition memory tasks, the brain-based models that emerged subsequently have often been applied more broadly, for example, to item recognition versus source recollection (Davachi et al. 2003; Kahn et al. 2004) or to cued recall (Hannula et al. 2013). In this study, we assess the neural basis of recollection in the context of cued recall tasks only; we do not address item-recognition memory or associative recognition. Furthermore, our conclusions do not hinge upon confirmation (or refutation) of the dual-process theory of recognition memory.” “We refer to the ‘remember’ response as ‘recall-image’ and the ‘familiar’ response as ‘familiar-patch’ throughout, to avoid confusion between our cued recall paradigm and recognition memory paradigms. In the present study, at test, subjects were shown only the image patch, not the whole image.” “One sample t-tests performed on the univariate measure of recall activation (i.e., the difference between GLM estimates for Recall Image vs. Patch Familiar trials, as described above) confirmed that LO was involved in both object (t19 = 5.03, P < 0.001) and scene (t19 = 5.08, P < 0.001) recall, with no difference in recall activation between image type in LO (t19 = 0.129, P < 0.899).”",
+      "openalex_id": "W3125621781",
+      "openalex_type": "erratum",
+      "referenced_works_count": 0,
+      "categories": [],
+      "source_api": "openalex",
+      "search_angles": [
+        "canon"
+      ],
+      "record_id": "cr_2676ef145f06677f5bc09b84"
     },
     {
       "title": "Hungarian Structural Focus: Accessibility to Focused Elements and Their Alternatives in Working Memory and Delayed Recognition Memory",
@@ -6356,6 +6404,35 @@
       "record_id": "cr_32bdf4947022e9ec962af007"
     },
     {
+      "title": "No Incidental Memory Advantage for Mixed Handed vs. Consistent Right Handed Participants: Conflicting Results From Earlier Research",
+      "authors": [
+        "Halvor Johansen",
+        "Emilie H. Rusten",
+        "René Westerhausen"
+      ],
+      "year": 2024,
+      "venue": "Perceptual and Motor Skills",
+      "doi": "10.1177/00315125241291266",
+      "citations": 2,
+      "abstract": "Individuals who vary their preferred hand when performing different types of manual activities, so-called mixed handers (MH), have been frequently reported to outperform individuals with a consistent (right) hand preference (cRH) on tasks assessing declarative-memory functions. For example, in one influential study, this MH advantage extended to incidental learning from presumed \"deep\" semantic processing of verbal stimuli but not from \"shallow\" phonemic or structural processing. In the present study, we aimed to replicate this research finding in two separate participant samples. First, in a pre-registered and sample-size planned experiment we confronted 49 participants (23 MH; 26 cRH) with \"phonemic\" and \"semantic\" word evaluation tasks (using a within design), followed by a surprise delayed recognition test. In a second experiment, we repeated the same procedure with 65 other participants (31 MH, 34 cRH). A mixed-effect analyses of variance found a significant main effect of Encoding Condition (phonemic vs. semantic tasks) in both experiments (effect size: ηp2 = .81 to .85), indicating the classical level-of processing effect with higher recognition hits and sensitivity (d') for words that followed semantic versus phonemic encoding. However, the predicted interaction effect of Encoding Condition with Handedness Group was not statistically significant for either sample (all ηp2 < .03), nor was the main effect of Handedness Group. Thus, our findings conflicted with those of the original study in two independent samples. As we had sufficient statistical power to be confident in our failure to detect a genuine group difference, we cannot confirm the previously reported MH over cRH advantage in incidental learning of verbal material. We discuss possible reasons for these contradictory results and the theoretical implications of this discovery.",
+      "openalex_id": "W4403360527",
+      "openalex_type": "article",
+      "referenced_works_count": 79,
+      "categories": [
+        "replication",
+        "dissent",
+        "recent"
+      ],
+      "source_api": "snowball",
+      "snowball_from": [
+        "W2015026115"
+      ],
+      "search_angles": [
+        "replication"
+      ],
+      "record_id": "cr_7215336e0f0886096b3484fb"
+    },
+    {
       "title": "Not Cured … But Improved",
       "authors": [
         "Tammy L. Hopper"
@@ -7037,33 +7114,31 @@
       "record_id": "cr_9d380c4f6c1910248dfa564d"
     },
     {
-      "title": "No Incidental Memory Advantage for Mixed Handed vs. Consistent Right Handed Participants: Conflicting Results From Earlier Research",
+      "title": "Misinformation resistance in memory reports of one instance of a repeated event: Post-warnings reduce misinformation endorsement in recognition",
       "authors": [
-        "Halvor Johansen",
-        "Emilie H. Rusten",
-        "René Westerhausen"
+        "Ewa Smołka",
+        "Eva Rubínová"
       ],
-      "year": 2024,
-      "venue": "Perceptual and Motor Skills",
-      "doi": "10.1177/00315125241291266",
+      "year": 2026,
+      "venue": "Memory & Cognition",
+      "doi": "10.3758/s13421-026-01948-5",
       "citations": 1,
-      "abstract": "Individuals who vary their preferred hand when performing different types of manual activities, so-called mixed handers (MH), have been frequently reported to outperform individuals with a consistent (right) hand preference (cRH) on tasks assessing declarative-memory functions. For example, in one influential study, this MH advantage extended to incidental learning from presumed \"deep\" semantic processing of verbal stimuli but not from \"shallow\" phonemic or structural processing. In the present study, we aimed to replicate this research finding in two separate participant samples. First, in a pre-registered and sample-size planned experiment we confronted 49 participants (23 MH; 26 cRH) with \"phonemic\" and \"semantic\" word evaluation tasks (using a within design), followed by a surprise delayed recognition test. In a second experiment, we repeated the same procedure with 65 other participants (31 MH, 34 cRH). A mixed-effect analyses of variance found a significant main effect of Encoding Condition (phonemic vs. semantic tasks) in both experiments (effect size: ηp2 = .81 to .85), indicating the classical level-of processing effect with higher recognition hits and sensitivity (d') for words that followed semantic versus phonemic encoding. However, the predicted interaction effect of Encoding Condition with Handedness Group was not statistically significant for either sample (all ηp2 < .03), nor was the main effect of Handedness Group. Thus, our findings conflicted with those of the original study in two independent samples. As we had sufficient statistical power to be confident in our failure to detect a genuine group difference, we cannot confirm the previously reported MH over cRH advantage in incidental learning of verbal material. We discuss possible reasons for these contradictory results and the theoretical implications of this discovery.",
-      "openalex_id": "W4403360527",
+      "abstract": "Previous research shows that remembering repeated events differs from remembering single events, yet little research has examined suggestibility in adults' memory for repeated events. In the present experiment, we investigated the effects of eyewitness misinformation and the role of a warning against misinformation in a repeated-event scenario. We examined how different types of misinformation - entirely new items versus items present in non-target instances - influence reporting. Three hundred and nine participants watched four surveillance-mission videos that shared a general story structure but differed in key details. Participants were later exposed to pieces of misinformation in a video narrative of someone else reporting the first mission. Reporting was measured using free recall, cued recall, and recognition. We replicated the standard misinformation effect in the repeated-event context. We found that the warning reduced misinformation reporting, but the effect was present only in the recognition task. Based on the source-monitoring framework, we expected it would be easier to resist external (entirely new) misinformation than misinformation consistent with what was present in non-target instances, and this was also true. The warning's lack of efficacy may be accounted for in two ways. First, the inherent difficulty of attributing details to specific instances of repeated events may have overshadowed the potential effects of the warning. Second, ours was a general warning; it might not have been strong enough to restore an adequate understanding of a memory task distorted by misinformation.",
+      "openalex_id": "W7214710613",
       "openalex_type": "article",
-      "referenced_works_count": 80,
+      "referenced_works_count": 85,
       "categories": [
         "replication",
-        "dissent",
         "recent"
       ],
-      "source_api": "snowball",
-      "snowball_from": [
-        "W2015026115"
-      ],
+      "source_api": "openalex",
       "search_angles": [
+        "canon",
+        "recent",
+        "critique",
         "replication"
       ],
-      "record_id": "cr_7215336e0f0886096b3484fb"
+      "record_id": "cr_569807e97de7685b8da78e41"
     },
     {
       "title": "Not mine, it's yours: Liberal decision threshold underpins self-other memory prioritization.",
@@ -8252,6 +8327,28 @@
       "record_id": "cr_d512e0d7d15e89aca627da0a"
     },
     {
+      "title": "Cross-Model Persona Continuity and Stability in Large Language Models",
+      "authors": [
+        "Haojun Yang"
+      ],
+      "year": 2026,
+      "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+      "doi": "10.5281/zenodo.25627617",
+      "citations": 0,
+      "abstract": "As large language models (LLMs) evolve, persistent assistants and domain-specific agents may need to change underlying models while retaining their established persona data, factual records, and operating constraints. This exploratory case study examines whether shared persona specifications support cross-model consistency and how reliably such consistency can be assessed. Using a digital-companion and general-assistant persona (P01), the study assembles a reusable research corpus spanning nine recorded model configurations: 33 twenty-question sessions (660 answers), 24 essays assessed by six LLM judges (144 quality ratings), and 24 five-task response bundles assessed by five LLM judges (120 bundle-level assessments). Selected questionnaire indicators varied across the bare, original-profile, and revised-profile conditions; for instance, exact use of the Chinese term meaning \"digital partner\" increased from 0/9 to 4/9 and 9/9 configurations. In the first blind assessment, all six judges included all six target-conditioned essays among their broad persona candidates and none of the 18 controls. In the more demanding open-task assessment, target recognition occurred in 17/20 evaluations, while deliberately similar neighboring profiles received 25/25 positive evaluations; bare-model and other-role controls received none (0/75). Thus, strict target recognition had 85.0% recall and 40.5% precision in this dataset. The neighboring profiles also received a higher mean similarity score than the target (4.60 versus 4.40 on a five-point scale). These findings indicate that a common textual specification can steer recognizable expressions across model configurations, but similarity scores alone are insufficient to evaluate adherence precisely. We propose an unimplemented, fact-grounded design for shared persona state, evidence confidence, exemplar memories, and human-governed updates to support future LLM substitutions. The design also motivates potential applications in customer-service backend upgrades and multi-agent marketing analysis, where the stable role must be distinguished from changing execution models and incoming evidence. The corpus and reproducibility code are the principal research artifacts; sustained cross-session continuity, live model migration, and memory governance have not been validated, and the enterprise scenarios are illustrative rather than deployed evaluations.",
+      "openalex_id": "W7254733758",
+      "openalex_type": "preprint",
+      "referenced_works_count": 10,
+      "categories": [
+        "recent"
+      ],
+      "source_api": "openalex",
+      "search_angles": [
+        "canon"
+      ],
+      "record_id": "cr_4778cd5e29c00a7cd3d623ea"
+    },
+    {
       "title": "Decision letter: A task-general connectivity model reveals variation in convergence of cortical inputs to functional regions of the cerebellum",
       "authors": [],
       "year": 2022,
@@ -9293,33 +9390,6 @@
         "critique"
       ],
       "record_id": "cr_6ee1720074b78f0c8b9fb89e"
-    },
-    {
-      "title": "Misinformation resistance in memory reports of one instance of a repeated event: Post-warnings reduce misinformation endorsement in recognition",
-      "authors": [
-        "Ewa Smołka",
-        "Eva Rubínová"
-      ],
-      "year": 2026,
-      "venue": "Memory & Cognition",
-      "doi": "10.3758/s13421-026-01948-5",
-      "citations": 0,
-      "abstract": "Previous research shows that remembering repeated events differs from remembering single events, yet little research has examined suggestibility in adults' memory for repeated events. In the present experiment, we investigated the effects of eyewitness misinformation and the role of a warning against misinformation in a repeated-event scenario. We examined how different types of misinformation - entirely new items versus items present in non-target instances - influence reporting. Three hundred and nine participants watched four surveillance-mission videos that shared a general story structure but differed in key details. Participants were later exposed to pieces of misinformation in a video narrative of someone else reporting the first mission. Reporting was measured using free recall, cued recall, and recognition. We replicated the standard misinformation effect in the repeated-event context. We found that the warning reduced misinformation reporting, but the effect was present only in the recognition task. Based on the source-monitoring framework, we expected it would be easier to resist external (entirely new) misinformation than misinformation consistent with what was present in non-target instances, and this was also true. The warning's lack of efficacy may be accounted for in two ways. First, the inherent difficulty of attributing details to specific instances of repeated events may have overshadowed the potential effects of the warning. Second, ours was a general warning; it might not have been strong enough to restore an adequate understanding of a memory task distorted by misinformation.",
-      "openalex_id": "W7214710613",
-      "openalex_type": "article",
-      "referenced_works_count": 82,
-      "categories": [
-        "replication",
-        "recent"
-      ],
-      "source_api": "openalex",
-      "search_angles": [
-        "canon",
-        "recent",
-        "critique",
-        "replication"
-      ],
-      "record_id": "cr_569807e97de7685b8da78e41"
     },
     {
       "title": "Multifactor statistical analysis of order success as a tool for optimization of automated resource planning and control systems",
