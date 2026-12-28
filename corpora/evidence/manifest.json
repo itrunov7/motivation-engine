@@ -6,7 +6,7 @@
   ],
   "connector_version": "3.0.0",
   "last_run": {
-    "timestamp": "2026-12-28T05:24:14.132Z",
+    "timestamp": "2026-12-28T05:27:02.370Z",
     "status": "success",
     "params": {
       "mechanism": "RR-25",
@@ -14,19 +14,40 @@
     },
     "records_fetched": 395,
     "files_written": 1,
-    "duration_s": 48.48,
+    "duration_s": 48.28,
     "warnings": {
       "low_novelty": true
     },
     "cost": {
       "api_calls": 49,
-      "duration_s": 48.48,
+      "duration_s": 48.28,
       "tokens_in": null,
       "tokens_out": null,
       "estimated_usd": 0
     }
   },
   "run_history": [
+    {
+      "timestamp": "2026-12-28T05:27:02.370Z",
+      "status": "success",
+      "params": {
+        "mechanism": "RR-25",
+        "terms": ""
+      },
+      "records_fetched": 395,
+      "files_written": 1,
+      "duration_s": 48.28,
+      "warnings": {
+        "low_novelty": true
+      },
+      "cost": {
+        "api_calls": 49,
+        "duration_s": 48.28,
+        "tokens_in": null,
+        "tokens_out": null,
+        "estimated_usd": 0
+      }
+    },
     {
       "timestamp": "2026-12-28T05:24:14.132Z",
       "status": "success",
@@ -421,28 +442,6 @@
       "cost": {
         "api_calls": 48,
         "duration_s": 47.26,
-        "tokens_in": null,
-        "tokens_out": null,
-        "estimated_usd": 0
-      }
-    },
-    {
-      "timestamp": "2026-12-21T23:36:06.405Z",
-      "status": "partial",
-      "params": {
-        "mechanism": "RR-25",
-        "terms": ""
-      },
-      "records_fetched": 392,
-      "files_written": 1,
-      "duration_s": 10.32,
-      "error": "forward-citation openalex canon \"Modeling hippocampal and neocortical contributions to recognition memory: A complementary-learning-systems approach.\": api.openalex.org upstream cooldown is 6525s; checkpoint and resume later",
-      "warnings": {
-        "low_novelty": true
-      },
-      "cost": {
-        "api_calls": 11,
-        "duration_s": 10.32,
         "tokens_in": null,
         "tokens_out": null,
         "estimated_usd": 0
