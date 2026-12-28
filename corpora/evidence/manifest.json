@@ -6,28 +6,48 @@
   ],
   "connector_version": "3.0.0",
   "last_run": {
-    "timestamp": "2026-12-28T07:43:45.748Z",
-    "status": "partial",
+    "timestamp": "2026-12-28T07:46:18.022Z",
+    "status": "success",
     "params": {
       "mechanism": "RR-25",
       "terms": ""
     },
     "records_fetched": 396,
     "files_written": 1,
-    "duration_s": 53.65,
-    "error": "search openalex canon \"recognition versus recall memory\": api.openalex.org upstream cooldown is 20913s; checkpoint and resume later",
+    "duration_s": 61.4,
     "warnings": {
       "low_novelty": true
     },
     "cost": {
-      "api_calls": 51,
-      "duration_s": 53.65,
+      "api_calls": 50,
+      "duration_s": 61.4,
       "tokens_in": null,
       "tokens_out": null,
       "estimated_usd": 0
     }
   },
   "run_history": [
+    {
+      "timestamp": "2026-12-28T07:46:18.022Z",
+      "status": "success",
+      "params": {
+        "mechanism": "RR-25",
+        "terms": ""
+      },
+      "records_fetched": 396,
+      "files_written": 1,
+      "duration_s": 61.4,
+      "warnings": {
+        "low_novelty": true
+      },
+      "cost": {
+        "api_calls": 50,
+        "duration_s": 61.4,
+        "tokens_in": null,
+        "tokens_out": null,
+        "estimated_usd": 0
+      }
+    },
     {
       "timestamp": "2026-12-28T07:43:45.748Z",
       "status": "partial",
@@ -430,27 +450,6 @@
         "tokens_out": null,
         "estimated_usd": 0
       }
-    },
-    {
-      "timestamp": "2026-12-28T06:54:34.654Z",
-      "status": "success",
-      "params": {
-        "mechanism": "RR-25",
-        "terms": ""
-      },
-      "records_fetched": 395,
-      "files_written": 1,
-      "duration_s": 48.55,
-      "warnings": {
-        "low_novelty": true
-      },
-      "cost": {
-        "api_calls": 49,
-        "duration_s": 48.55,
-        "tokens_in": null,
-        "tokens_out": null,
-        "estimated_usd": 0
-      }
     }
   ],
   "data_files": [
@@ -721,7 +720,7 @@
     {
       "path": "RR-25.json",
       "records": 396,
-      "bytes": 1866637,
+      "bytes": 1865992,
       "categories": {
         "foundational": 13,
         "meta-analysis": 14,
