@@ -1,58 +1,58 @@
 {
-  "generated_at": "2026-12-27T18:05:18.867Z",
+  "generated_at": "2026-12-29T12:06:49.768Z",
   "entries": [
     {
       "source_id": "wayback-cdx",
-      "checked_at": "2026-12-27T18:05:09.367Z",
+      "checked_at": "2026-12-29T12:06:43.256Z",
       "status": "ok",
-      "latency_ms": 5471,
+      "latency_ms": 2170,
       "note": "GET /cdx/search/cdx limit=1 — HTTP 200"
     },
     {
       "source_id": "openalex",
-      "checked_at": "2026-12-27T18:05:15.842Z",
+      "checked_at": "2026-12-29T12:06:46.430Z",
       "status": "ok",
-      "latency_ms": 561,
+      "latency_ms": 934,
       "note": "GET /works search=motivation per-page=1 — HTTP 200"
     },
     {
       "source_id": "semantic-scholar",
-      "checked_at": "2026-12-27T18:05:17.431Z",
+      "checked_at": "2026-12-29T12:06:48.366Z",
       "status": "degraded",
-      "latency_ms": 269,
+      "latency_ms": 246,
       "note": "GET /graph/v1/paper/search limit=1 (keyed) — HTTP 429 (throttled)"
     },
     {
       "source_id": "pubmed-europepmc",
-      "checked_at": "2026-12-27T18:05:18.701Z",
+      "checked_at": "2026-12-29T12:06:49.612Z",
       "status": "ok",
-      "latency_ms": 164,
+      "latency_ms": 154,
       "note": "GET esearch.fcgi db=pubmed retmax=1 — HTTP 200"
     },
     {
       "source_id": "app-store-reviews",
-      "checked_at": "2026-12-27T18:05:18.867Z",
+      "checked_at": "2026-12-29T12:06:49.767Z",
       "status": "unknown",
       "latency_ms": null,
       "note": "no probe — host not in the D-011 whitelist (a probe arrives with this source's connector)"
     },
     {
       "source_id": "ventora-telemetry",
-      "checked_at": "2026-12-27T18:05:18.867Z",
+      "checked_at": "2026-12-29T12:06:49.767Z",
       "status": "n_a",
       "latency_ms": null,
       "note": "internal source — no external endpoint by design"
     },
     {
       "source_id": "sec-edgar",
-      "checked_at": "2026-12-27T18:05:18.867Z",
+      "checked_at": "2026-12-29T12:06:49.767Z",
       "status": "unknown",
       "latency_ms": null,
       "note": "no probe — host not in the D-011 whitelist (a probe arrives with this source's connector)"
     },
     {
       "source_id": "google-patents",
-      "checked_at": "2026-12-27T18:05:18.867Z",
+      "checked_at": "2026-12-29T12:06:49.767Z",
       "status": "unknown",
       "latency_ms": null,
       "note": "no probe — host not in the D-011 whitelist (a probe arrives with this source's connector)"
