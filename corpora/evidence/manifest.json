@@ -6,27 +6,50 @@
   ],
   "connector_version": "3.0.0",
   "last_run": {
-    "timestamp": "2026-12-29T04:42:08.169Z",
-    "status": "success",
+    "timestamp": "2026-12-29T04:44:48.133Z",
+    "status": "partial",
     "params": {
       "mechanism": "RR-25",
       "terms": ""
     },
     "records_fetched": 434,
-    "files_written": 1,
-    "duration_s": 48.3,
+    "files_written": 0,
+    "duration_s": 0.12,
+    "error": "upstream API quota requires a later continuation; logical run RR-25-my882emm checkpointed at query 1/1050",
     "warnings": {
-      "low_novelty": true
+      "resume_required": true
     },
     "cost": {
-      "api_calls": 49,
-      "duration_s": 48.3,
+      "api_calls": 1,
+      "duration_s": 0.12,
       "tokens_in": null,
       "tokens_out": null,
       "estimated_usd": 0
     }
   },
   "run_history": [
+    {
+      "timestamp": "2026-12-29T04:44:48.133Z",
+      "status": "partial",
+      "params": {
+        "mechanism": "RR-25",
+        "terms": ""
+      },
+      "records_fetched": 434,
+      "files_written": 0,
+      "duration_s": 0.12,
+      "error": "upstream API quota requires a later continuation; logical run RR-25-my882emm checkpointed at query 1/1050",
+      "warnings": {
+        "resume_required": true
+      },
+      "cost": {
+        "api_calls": 1,
+        "duration_s": 0.12,
+        "tokens_in": null,
+        "tokens_out": null,
+        "estimated_usd": 0
+      }
+    },
     {
       "timestamp": "2026-12-29T04:42:08.169Z",
       "status": "success",
@@ -423,29 +446,6 @@
       "cost": {
         "api_calls": 49,
         "duration_s": 48.47,
-        "tokens_in": null,
-        "tokens_out": null,
-        "estimated_usd": 0
-      }
-    },
-    {
-      "timestamp": "2026-12-29T03:04:00.590Z",
-      "status": "partial",
-      "params": {
-        "mechanism": "RR-25",
-        "terms": ""
-      },
-      "records_fetched": 434,
-      "files_written": 1,
-      "duration_s": 890.05,
-      "error": "search openalex canon \"recognition versus recall memory\": Request failed after 3 attempts: HTTP 429 Too Many Requests for api.openalex.org/works · search openalex canon \"recognition versus recall memory\": Request failed after 3 attempts: HTTP 429 Too Many Requests for api.openalex.org/works · search openalex canon \"recognition versus recall memory\": Request failed after 3 attempts: HTTP 429 Too Many Requests for api.openalex.org/works · search openalex recent \"recognition versus recall memory\": Request failed after 3 attempts: HTTP 429 Too Many Requests for api.openalex.org/works · search openalex recent \"recognition versus recall memory\": Request failed after 3 attempts: HTTP 429 Too Many Requests for api.openalex.org/works · search openalex application \"recognition versus recall memory applied intervention\": Request failed after 3 attempts: HTTP 429 Too Many Requests for api.openalex.org/works · search semantic-scholar critique \"recognition versus recall memory critique criticism\": Request failed after 3 attempts: HTTP 429  for api.semanticscholar.org/graph/v1/paper/search · search openalex critique \"recognition versus recall memory critique criticism\": Request failed after 3 attempts: HTTP 429 Too Many Requests for api.openalex.org/works · search openalex critique \"recognition versus recall memory critique criticism\": Request failed after 3 attempts: HTTP 429 Too Many Requests for api.openalex.org/works · search openalex replication \"recognition versus recall memory replication\": Request failed after 3 attempts: HTTP 429 Too Many Requests for api.openalex.org/works · search openalex replication \"recognition versus recall memory replication\": Request failed after 3 attempts: HTTP 429 Too Many Requests for api.openalex.org/works · search openalex boundary \"recognition versus recall memory boundary conditions moderators\": Request failed after 3 attempts: HTTP 429 Too Many Requests for api.openalex.org/works",
-      "warnings": {
-        "s2_throttled": true,
-        "low_novelty": true
-      },
-      "cost": {
-        "api_calls": 142,
-        "duration_s": 890.05,
         "tokens_in": null,
         "tokens_out": null,
         "estimated_usd": 0
